@@ -1,0 +1,9 @@
+---
+layout: default
+title: <%= site.data.seo.home.title %>
+description: <%= site.data.seo.home.description %>
+keywords: <%= site.data.seo.home.keywords %>
+image: <%= site.data.seo.site.image %>
+---
+
+<%= render Gallery.new(photos: site.data.gallery_photos) %>

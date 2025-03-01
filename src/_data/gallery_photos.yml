@@ -1,0 +1,79 @@
+- id: 1
+  title: Mountain Lake
+  description: Serene mountain lake at sunset
+  x: 1500
+  y: 1200
+  image: /api/placeholder/768/512
+  aspect_ratio: landscape # 3:2 ratio
+
+- id: 2
+  title: Forest Path
+  description: Misty morning in the forest
+  x: 3500
+  y: 1800
+  image: /api/placeholder/512/768
+  aspect_ratio: portrait # 2:3 ratio
+
+- id: 3
+  title: Ocean Waves
+  description: Powerful waves crashing on the shore
+  x: 5500
+  y: 1400
+  image: /api/placeholder/768/512
+  aspect_ratio: landscape # 3:2 ratio
+
+- id: 4
+  title: Desert Dunes
+  description: Golden sand dunes at dawn
+  x: 2000
+  y: 3000
+  image: /api/placeholder/768/512
+  aspect_ratio: landscape # 3:2 ratio
+
+- id: 5
+  title: City Lights
+  description: Urban landscape at night
+  x: 4500
+  y: 3500
+  image: /api/placeholder/512/768
+  aspect_ratio: portrait # 2:3 ratio
+
+- id: 6
+  title: Ancient Temple
+  description: Historic ruins at dawn
+  x: 7000
+  y: 3000
+  image: /api/placeholder/768/512
+  aspect_ratio: landscape # 3:2 ratio
+
+- id: 7
+  title: Northern Lights
+  description: Aurora borealis display
+  x: 1800
+  y: 5000
+  image: /api/placeholder/512/768
+  aspect_ratio: portrait # 2:3 ratio
+
+- id: 8
+  title: Tropical Beach
+  description: Paradise shore at sunset
+  x: 4000
+  y: 5500
+  image: /api/placeholder/768/512
+  aspect_ratio: landscape # 3:2 ratio
+
+- id: 9
+  title: Mountain Peak
+  description: Snow-capped summit
+  x: 6500
+  y: 5000
+  image: /api/placeholder/512/768
+  aspect_ratio: portrait # 2:3 ratio
+
+- id: 10
+  title: Autumn Forest
+  description: Vibrant fall colors
+  x: 3000
+  y: 7000
+  image: /api/placeholder/768/512
+  aspect_ratio: landscape # 3:2 ratio

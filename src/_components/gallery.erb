@@ -1,0 +1,24 @@
+<div
+  data-controller="gallery"
+  data-gallery-photos-value='<%= photos.to_json %>'
+  class="gallery-wrapper"
+>
+  <div class="canvas-container" data-gallery-target="canvas">
+    <div class="title-frame">
+      <h1>Caxitlán</h1>
+      <h2>Narrativa visual</h2>
+      <div class="mt-6">
+        <a
+          href="/sobre-el-proyecto/"
+          class="
+            inline-block px-4 py-2 bg-white border border-gray-900 text-gray-900
+            hover:bg-gray-100 transition duration-300
+          "
+        >
+          Sobre el proyecto
+        </a>
+      </div>
+    </div>
+    <!-- Photos will be dynamically inserted here -->
+  </div>
+</div>

@@ -1,0 +1,76 @@
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title><%= page.data.title || site.data.seo.site.title %></title>
+  <meta
+    name="description"
+    content="<%= page.data.description || site.data.seo.site.description %>"
+  >
+  <% if page.data.keywords %>
+    <meta name="keywords" content="<%= page.data.keywords %>">
+  <% end %>
+  <meta name="author" content="<%= site.data.seo.site.author %>">
+
+  <%# Open Graph / Facebook %>
+  <meta property="og:type" content="website">
+  <meta
+    property="og:url"
+    content="<%= site.data.seo.site.url %><%= page.relative_url %>"
+  >
+  <meta
+    property="og:title"
+    content="<%= page.data.title || site.data.seo.site.title %>"
+  >
+  <meta
+    property="og:description"
+    content="<%= page.data.description || site.data.seo.site.description %>"
+  >
+  <meta
+    property="og:image"
+    content="<%= site.data.seo.site.url %><%= page.data.image || site.data.seo.site.image %>"
+  >
+
+  <%# Twitter %>
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:site" content="<%= site.data.seo.site.twitter %>">
+  <meta
+    name="twitter:title"
+    content="<%= page.data.title || site.data.seo.site.title %>"
+  >
+  <meta
+    name="twitter:description"
+    content="<%= page.data.description || site.data.seo.site.description %>"
+  >
+  <meta
+    name="twitter:image"
+    content="<%= site.data.seo.site.url %><%= page.data.image || site.data.seo.site.image %>"
+  >
+
+  <%# Canonical Link %>
+  <link
+    rel="canonical"
+    href="<%= site.data.seo.site.url %><%= page.relative_url %>"
+  >
+
+  <%# Schema.org JSON-LD for structured data %>
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "<%= site.data.seo.schema_org.type %>",
+      "name": "<%= site.data.seo.schema_org.name %>",
+      "author": {
+        "@type": "Person",
+        "name": "<%= site.data.seo.schema_org.artist %>"
+      },
+      "artform": "<%= site.data.seo.schema_org.artform %>",
+      "description": "<%= site.data.seo.schema_org.description %>",
+      "keywords": "<%= site.data.seo.schema_org.keywords %>",
+      "url": "<%= site.data.seo.schema_org.url %>",
+      "dateCreated": "<%= site.data.seo.schema_org.dateCreated %>"
+    }
+  </script>
+
+  <link rel="stylesheet" href="<%= asset_path :css %>"/>
+  <script src="<%= asset_path :js %>" defer></script>
+  <%= live_reload_dev_js %>
+</head>
