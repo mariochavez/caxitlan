@@ -11,6 +11,19 @@ export default class extends Controller {
     this.createPhotoFrames()
     this.centerCanvas()
     this.setupInteractions()
+
+    // Handle page reloads and browser navigation (back button)
+    window.addEventListener('pageshow', (event) => {
+      // If the page is loaded from cache (back button navigation)
+      if (event.persisted) {
+        this.centerCanvas()
+      }
+    })
+
+    // Additional listener for Turbo navigation
+    document.addEventListener('turbo:load', () => {
+      this.centerCanvas()
+    })
   }
 
   createPhotoFrames() {
@@ -54,14 +67,22 @@ export default class extends Controller {
   }
 
   centerCanvas() {
-    // Calculate the center position
-    const canvasWidth = 10000
-    const canvasHeight = 10000
-    const centerX = (canvasWidth / 2) - (window.innerWidth / 2)
-    const centerY = (canvasHeight / 2) - (window.innerHeight / 2)
+    // Schedule the centering with a slight delay to ensure DOM is fully loaded
+    setTimeout(() => {
+      // Calculate the center position
+      const canvasWidth = 10000
+      const canvasHeight = 10000
+      const centerX = (canvasWidth / 2) - (window.innerWidth / 2)
+      const centerY = (canvasHeight / 2) - (window.innerHeight / 2)
 
-    // Scroll to center
-    window.scrollTo(centerX, centerY)
+      console.log(centerX, centerY)
+      // Scroll to center with smooth behavior
+      window.scrollTo({
+        left: centerX,
+        top: centerY,
+        behavior: 'auto' // Use 'auto' instead of 'smooth' to avoid animation conflicts
+      })
+    }, 100)
   }
 
   setupInteractions() {
@@ -69,6 +90,21 @@ export default class extends Controller {
     let startX, startY
     let scrollLeft, scrollTop
     let lastTouchDistance, currentScale = 1
+
+    // Handle orientation changes on mobile devices
+    window.addEventListener('orientationchange', () => {
+      // Wait for the orientation change to complete
+      setTimeout(() => {
+        this.centerCanvas()
+      }, 200)
+    })
+
+    // Also handle regular resize events for desktop
+    window.addEventListener('resize', this.debounce(() => {
+      if (!isInteracting) {
+        this.centerCanvas()
+      }
+    }, 250))
 
     // Mouse events
     document.addEventListener('mousedown', (e) => {
@@ -136,5 +172,18 @@ export default class extends Controller {
       touches[0].pageX - touches[1].pageX,
       touches[0].pageY - touches[1].pageY
     )
+  }
+
+  // Utility function to debounce frequent events like resize
+  debounce(func, wait) {
+    let timeout
+    return function executedFunction(...args) {
+      const later = () => {
+        clearTimeout(timeout)
+        func(...args)
+      }
+      clearTimeout(timeout)
+      timeout = setTimeout(later, wait)
+    }
   }
 }
