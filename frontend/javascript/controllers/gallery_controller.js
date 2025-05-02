@@ -21,12 +21,14 @@ export default class extends Controller {
     this.handleTouchEnd = this.handleTouchEnd.bind(this);
     this.handleTouchCancel = this.handleTouchCancel.bind(this);
     this.handleButtonClick = this.handleButtonClick.bind(this);
+    this.preventDefaultScroll = this.preventDefaultScroll.bind(this);
 
     // Initialize the component
     this.createPhotoFrames();
     this.centerCanvas();
     this.setupDragNavigation();
     this.setupInteractiveElements();
+    this.disableDefaultScrolling();
 
     // Add event listeners
     window.addEventListener('pageshow', this.pageshowHandler);
@@ -65,6 +67,11 @@ export default class extends Controller {
     document.removeEventListener('touchend', this.handleTouchEnd);
     document.removeEventListener('touchcancel', this.handleTouchCancel);
 
+    // Clean up scroll prevention
+    window.removeEventListener('wheel', this.preventDefaultScroll, { passive: false });
+    window.removeEventListener('touchmove', this.preventDefaultScroll, { passive: false });
+    window.removeEventListener('keydown', this.preventDefaultScroll);
+
     // Clean up button click handlers
     const buttons = this.canvasTarget.querySelectorAll('a, button, .title-frame a');
     buttons.forEach(button => {
@@ -89,6 +96,41 @@ export default class extends Controller {
       cancelAnimationFrame(this.smoothScrollFrameId);
       this.smoothScrollFrameId = null;
     }
+  }
+
+  // New method to disable default scrolling
+  disableDefaultScrolling() {
+    // Prevent wheel scrolling
+    window.addEventListener('wheel', this.preventDefaultScroll, { passive: false });
+
+    // Prevent keyboard scrolling (arrow keys, space, page up/down)
+    window.addEventListener('keydown', this.preventDefaultScroll);
+
+    // Prevent touchmove scrolling (for mobile)
+    window.addEventListener('touchmove', this.preventDefaultScroll, { passive: false });
+  }
+
+  // Handler to prevent default scroll behavior
+  preventDefaultScroll(e) {
+    // Allow scrolling on form elements and interactive elements
+    const isFormElement = e.target.closest('input, textarea, select');
+    const isInteractive = e.target.closest('a, button, .title-frame a, [data-interactive="true"]');
+
+    if (isFormElement || isInteractive) {
+      return;
+    }
+
+    // For arrow key scrolling
+    if (e.type === 'keydown') {
+      const scrollKeys = ['ArrowUp', 'ArrowDown', 'ArrowLeft', 'ArrowRight', 'Space', 'PageUp', 'PageDown', 'Home', 'End'];
+      if (scrollKeys.includes(e.code)) {
+        e.preventDefault();
+      }
+      return;
+    }
+
+    // For wheel and touchmove
+    e.preventDefault();
   }
 
   createPhotoFrames() {
