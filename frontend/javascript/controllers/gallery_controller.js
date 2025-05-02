@@ -20,11 +20,13 @@ export default class extends Controller {
     this.handleTouchMove = this.handleTouchMove.bind(this);
     this.handleTouchEnd = this.handleTouchEnd.bind(this);
     this.handleTouchCancel = this.handleTouchCancel.bind(this);
+    this.handleButtonClick = this.handleButtonClick.bind(this);
 
     // Initialize the component
     this.createPhotoFrames();
     this.centerCanvas();
     this.setupDragNavigation();
+    this.setupInteractiveElements();
 
     // Add event listeners
     window.addEventListener('pageshow', this.pageshowHandler);
@@ -62,6 +64,12 @@ export default class extends Controller {
     document.removeEventListener('touchmove', this.handleTouchMove);
     document.removeEventListener('touchend', this.handleTouchEnd);
     document.removeEventListener('touchcancel', this.handleTouchCancel);
+
+    // Clean up button click handlers
+    const buttons = this.canvasTarget.querySelectorAll('a, button, .title-frame a');
+    buttons.forEach(button => {
+      button.removeEventListener('click', this.handleButtonClick);
+    });
 
     // Reset cursor style if needed
     document.body.classList.remove('cursor-grabbing');
@@ -142,10 +150,43 @@ export default class extends Controller {
     }, 100)
   }
 
+  setupInteractiveElements() {
+    // Find all interactive elements inside the canvas
+    const buttons = this.canvasTarget.querySelectorAll('a, button, .title-frame a');
+
+    // Add click handlers to ensure they work properly
+    buttons.forEach(button => {
+      button.addEventListener('click', this.handleButtonClick);
+
+      // Add a data attribute to mark as interactive element
+      button.setAttribute('data-interactive', 'true');
+
+      // Make sure cursor is pointer
+      button.style.cursor = 'pointer';
+    });
+  }
+
+  handleButtonClick(e) {
+    // If we were dragging (past threshold), prevent click on the first mouseup
+    if (this.wasDragging) {
+      this.wasDragging = false;
+      e.preventDefault();
+      e.stopPropagation();
+      return false;
+    }
+
+    // Ensure event propagation stops here
+    e.stopPropagation();
+
+    // Allow the click to proceed naturally
+    return true;
+  }
+
   setupDragNavigation() {
     // We'll use the document as our draggable area
     this.isDragging = false;
     this.isThresholdMet = false; // Flag to check if movement threshold is met
+    this.wasDragging = false; // Flag to track if we were dragging (for click prevention)
     this.startX = 0;
     this.startY = 0;
     this.scrollStartX = 0;
@@ -214,14 +255,19 @@ export default class extends Controller {
 
   // Mouse event handlers
   handleMouseDown(e) {
+    // Check if target is or is inside an interactive element
+    const isInteractive = e.target.closest('a, button, .title-frame a, [data-interactive="true"]');
+
     // Avoid dragging when clicking on interactive elements
-    if (e.target.closest('a, button, .title-frame, .photo-content')) {
+    if (isInteractive) {
+      // Don't call preventDefault() for interactive elements
       return;
     }
 
     // Only initialize dragging state, don't start drag yet
     this.isDragging = true;
     this.isThresholdMet = false;
+    this.wasDragging = false;
 
     this.startX = e.clientX;
     this.startY = e.clientY;
@@ -251,6 +297,7 @@ export default class extends Controller {
     if (!this.isThresholdMet) {
       if (dx > this.moveThreshold || dy > this.moveThreshold) {
         this.isThresholdMet = true;
+        this.wasDragging = true;
         document.body.classList.remove('cursor-grab');
         document.body.classList.add('cursor-grabbing');
       } else {
@@ -278,7 +325,7 @@ export default class extends Controller {
     e.preventDefault();
   }
 
-  handleMouseUp() {
+  handleMouseUp(e) {
     if (this.isDragging) {
       this.isDragging = false;
       document.body.classList.remove('cursor-grabbing');
@@ -301,8 +348,12 @@ export default class extends Controller {
 
   // Touch event handlers
   handleTouchStart(e) {
+    // Check if target is or is inside an interactive element
+    const isInteractive = e.target.closest('a, button, .title-frame a, [data-interactive="true"]');
+
     // Don't handle multi-touch or touches on interactive elements
-    if (e.touches.length !== 1 || e.target.closest('a, button, .title-frame, .photo-content')) {
+    if (e.touches.length !== 1 || isInteractive) {
+      // Don't call preventDefault for interactive elements
       return;
     }
 
@@ -310,6 +361,7 @@ export default class extends Controller {
 
     this.isDragging = true;
     this.isThresholdMet = false;
+    this.wasDragging = false;
     this.startX = touch.clientX;
     this.startY = touch.clientY;
     this.scrollStartX = window.scrollX;
@@ -323,6 +375,9 @@ export default class extends Controller {
       cancelAnimationFrame(this.animationFrameId);
       this.animationFrameId = null;
     }
+
+    // Call preventDefault only for non-interactive elements
+    e.preventDefault();
   }
 
   handleTouchMove(e) {
@@ -338,6 +393,7 @@ export default class extends Controller {
     if (!this.isThresholdMet) {
       if (dx > this.moveThreshold || dy > this.moveThreshold) {
         this.isThresholdMet = true;
+        this.wasDragging = true;
       } else {
         // Don't scroll yet if threshold not met
         return;
