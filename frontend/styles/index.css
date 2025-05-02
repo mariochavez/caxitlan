@@ -32,30 +32,83 @@
     @apply cursor-grabbing;
   }
 
+  /* Old map background styles */
   .canvas-container {
-    @apply absolute w-[10000px] h-[10000px] bg-gray-100;
-    background-image: linear-gradient(rgba(0, 0, 0, 0.1) 1px, transparent 1px),
-                      linear-gradient(90deg, rgba(0, 0, 0, 0.1) 1px, transparent 1px);
-    background-size: 100px 100px;
+    @apply absolute w-[3000px] h-[2160px];
+    background-color: #f5e9c9; /* Base parchment color */
+    
+    /* Create old map grid pattern */
+    background-image: 
+      /* Main grid lines */
+      linear-gradient(rgba(101, 67, 33, 0.1) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(101, 67, 33, 0.1) 1px, transparent 1px),
+      /* Longitude/latitude lines */
+      linear-gradient(rgba(101, 67, 33, 0.05) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(101, 67, 33, 0.05) 1px, transparent 1px),
+      /* Coffee stain effect */
+      radial-gradient(circle at 15% 15%, rgba(101, 67, 33, 0.05) 0%, transparent 20%),
+      radial-gradient(circle at 85% 85%, rgba(101, 67, 33, 0.08) 0%, transparent 25%),
+      radial-gradient(circle at 70% 25%, rgba(101, 67, 33, 0.03) 0%, transparent 15%);
+    
+    /* Grid dimensions */
+    background-size: 
+      100px 100px, /* Main grid */
+      100px 100px, /* Main grid */
+      20px 20px, /* Minor grid */
+      20px 20px, /* Minor grid */
+      1000px 1000px, /* Stain 1 */
+      1500px 1500px, /* Stain 2 */
+      800px 800px; /* Stain 3 */
+    
+    /* Grain effect with noise */
+    position: relative;
+  }
+  
+  /* Aged vignette effect */
+  .canvas-container::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: radial-gradient(ellipse at center, transparent 50%, rgba(101, 67, 33, 0.2) 100%);
+    pointer-events: none;
+  }
+  
+  /* Paper grain texture */
+  .canvas-container::after {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noiseFilter'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.65' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noiseFilter)' opacity='0.05'/%3E%3C/svg%3E");
+    opacity: 0.3;
+    pointer-events: none;
   }
 
   .photo-frame {
-    @apply absolute bg-white shadow overflow-hidden transition-transform duration-300 ease-in-out;
+    @apply absolute bg-white shadow-md overflow-hidden transition-transform duration-300 ease-in-out rounded-3xl;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.2), 0 10px 20px rgba(0, 0, 0, 0.1);
     /* Default dimensions are set dynamically in the JS controller based on aspect_ratio */
   }
 
   @media (max-width: 768px) {
-    .photo-frame[style*="width: 768px"] {
-      @apply w-[300px] h-[200px];
+    .photo-frame[style*="width: 360px"] {
+      @apply w-[280px] h-[230px];
     }
     
-    .photo-frame[style*="width: 512px"] {
-      @apply w-[200px] h-[300px];
+    .photo-frame[style*="width: 290px"] {
+      @apply w-[230px] h-[280px];
     }
   }
 
   .photo-frame:hover {
     @apply z-10;
+    transform: scale(1.05);
+    box-shadow: 0 0 15px rgba(0, 0, 0, 0.3), 0 15px 30px rgba(0, 0, 0, 0.15);
   }
 
   .photo-frame img {
@@ -92,6 +145,8 @@
   .title-frame {
     @apply absolute left-1/2 top-1/2 transform -translate-x-1/2 -translate-y-1/2 p-10 bg-white shadow-lg z-100 text-center border-2 border-solid border-gray-900;
     min-width: 300px;
+    background-color: rgba(245, 233, 201, 0.95);
+    box-shadow: 0 0 20px rgba(0, 0, 0, 0.3), 0 0 40px rgba(101, 67, 33, 0.1) inset;
   }
 
   .title-frame::before {
@@ -100,15 +155,15 @@
   }
 
   .title-frame h1 {
-    @apply text-5xl mb-4 font-serif relative z-10;
+    @apply text-5xl mb-4 font-serif relative z-10 text-gray-900;
   }
 
   .title-frame h2 {
-    @apply text-2xl m-0 font-normal italic text-gray-600 relative z-10;
+    @apply text-2xl m-0 font-normal italic text-gray-700 relative z-10;
   }
 
   .title-frame a {
-    @apply relative z-10;
+    @apply relative z-10 border border-gray-800 bg-[#f5e9c9] text-gray-900 hover:bg-[#eddeb8] transition-colors;
   }
 
   @media (max-width: 768px) {

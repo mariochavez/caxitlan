@@ -10,20 +10,39 @@ export default class extends Controller {
     console.log("Photo controller connected")
     this.createPhotoFrames()
     this.centerCanvas()
-    this.setupInteractions()
+    this.setupDragNavigation()
 
     // Handle page reloads and browser navigation (back button)
-    window.addEventListener('pageshow', (event) => {
+    this.pageshowHandler = (event) => {
       // If the page is loaded from cache (back button navigation)
       if (event.persisted) {
         this.centerCanvas()
       }
-    })
+    };
+    window.addEventListener('pageshow', this.pageshowHandler);
 
     // Additional listener for Turbo navigation
-    document.addEventListener('turbo:load', () => {
+    this.turboLoadHandler = () => {
       this.centerCanvas()
-    })
+    };
+    document.addEventListener('turbo:load', this.turboLoadHandler);
+  }
+
+  disconnect() {
+    console.log("Photo controller disconnected");
+
+    // Clean up event listeners
+    window.removeEventListener('pageshow', this.pageshowHandler);
+    document.removeEventListener('turbo:load', this.turboLoadHandler);
+
+    // Clean up animation frames
+    if (this.smoothScrollCleanup) {
+      this.smoothScrollCleanup();
+    }
+
+    if (this.animationFrameId) {
+      cancelAnimationFrame(this.animationFrameId);
+    }
   }
 
   createPhotoFrames() {
@@ -35,11 +54,12 @@ export default class extends Controller {
 
       // Set dimensions based on aspect ratio
       if (photo.aspect_ratio === 'portrait') {
-        frame.style.width = '512px'
-        frame.style.height = '768px'
+        frame.style.width = '290px'
+        frame.style.height = '360px'
       } else {
-        frame.style.width = '768px'
-        frame.style.height = '512px'
+        // For landscape photos
+        frame.style.width = '360px'
+        frame.style.height = '290px'
       }
 
       const img = document.createElement('img')
@@ -70,120 +90,296 @@ export default class extends Controller {
     // Schedule the centering with a slight delay to ensure DOM is fully loaded
     setTimeout(() => {
       // Calculate the center position
-      const canvasWidth = 10000
-      const canvasHeight = 10000
+      const canvasWidth = 3000
+      const canvasHeight = 2160
       const centerX = (canvasWidth / 2) - (window.innerWidth / 2)
       const centerY = (canvasHeight / 2) - (window.innerHeight / 2)
 
-      console.log(centerX, centerY)
-      // Scroll to center with smooth behavior
+      // Scroll to center with auto behavior to avoid animation conflicts
       window.scrollTo({
         left: centerX,
         top: centerY,
-        behavior: 'auto' // Use 'auto' instead of 'smooth' to avoid animation conflicts
+        behavior: 'auto'
       })
     }, 100)
   }
 
-  setupInteractions() {
-    let isInteracting = false
-    let startX, startY
-    let scrollLeft, scrollTop
-    let lastTouchDistance, currentScale = 1
+  setupDragNavigation() {
+    // We'll use the document as our draggable area
+    this.isDragging = false;
+    this.isThresholdMet = false; // Flag to check if movement threshold is met
+    this.startX = 0;
+    this.startY = 0;
+    this.scrollStartX = 0;
+    this.scrollStartY = 0;
+    this.lastX = 0;
+    this.lastY = 0;
+    this.lastTimestamp = 0;
+    this.velocityX = 0;
+    this.velocityY = 0;
+    this.animationFrameId = null;
+    this.smoothScrollFrameId = null;
+    this.damping = 0.95;
+    this.moveThreshold = 5; // Pixel threshold before confirming drag
+    this.smoothingFactor = 0.3; // Adjust this value between 0 and 1 (higher = smoother but less responsive)
 
-    // Handle orientation changes on mobile devices
-    window.addEventListener('orientationchange', () => {
-      // Wait for the orientation change to complete
-      setTimeout(() => {
-        this.centerCanvas()
-      }, 200)
-    })
+    // Track the current target position
+    this.currentTargetX = 0;
+    this.currentTargetY = 0;
 
-    // Also handle regular resize events for desktop
-    window.addEventListener('resize', this.debounce(() => {
-      if (!isInteracting) {
-        this.centerCanvas()
+    // Animation loop for continuous smooth scrolling
+    const smoothScrollLoop = () => {
+      if (this.isDragging && this.isThresholdMet) {
+        // Get current position
+        const currentX = window.scrollX;
+        const currentY = window.scrollY;
+
+        // Calculate the distance to move with smoothing
+        const moveX = (this.currentTargetX - currentX) * this.smoothingFactor;
+        const moveY = (this.currentTargetY - currentY) * this.smoothingFactor;
+
+        // Apply the scroll if there's any significant movement
+        if (Math.abs(moveX) > 0.1 || Math.abs(moveY) > 0.1) {
+          window.scrollBy(moveX, moveY);
+        }
       }
-    }, 250))
+
+      // Continue the animation loop
+      this.smoothScrollFrameId = requestAnimationFrame(smoothScrollLoop);
+    };
+
+    // Start the animation loop
+    this.smoothScrollFrameId = requestAnimationFrame(smoothScrollLoop);
+
+    // Clean up animation when component disconnects
+    this.smoothScrollCleanup = () => {
+      if (this.smoothScrollFrameId) {
+        cancelAnimationFrame(this.smoothScrollFrameId);
+        this.smoothScrollFrameId = null;
+      }
+    };
+
+    // Grab cursor styling
+    document.body.classList.add('cursor-grab');
 
     // Mouse events
-    document.addEventListener('mousedown', (e) => {
-      isInteracting = true
-      startX = e.pageX + window.scrollX
-      startY = e.pageY + window.scrollY
-      document.body.style.cursor = 'grabbing'
-    })
+    document.addEventListener('mousedown', this.handleMouseDown = (e) => {
+      // Avoid dragging when clicking on interactive elements
+      if (e.target.closest('a, button, .title-frame, .photo-content')) {
+        return;
+      }
 
-    document.addEventListener('mousemove', (e) => {
-      if (!isInteracting) return
-      e.preventDefault()
-      window.scrollTo(startX - e.pageX, startY - e.pageY)
-    })
+      // Only initialize dragging state, don't start drag yet
+      this.isDragging = true;
+      this.isThresholdMet = false;
+
+      this.startX = e.clientX;
+      this.startY = e.clientY;
+      this.scrollStartX = window.scrollX;
+      this.scrollStartY = window.scrollY;
+
+      this.lastX = e.clientX;
+      this.lastY = e.clientY;
+      this.lastTimestamp = Date.now();
+
+      if (this.animationFrameId) {
+        cancelAnimationFrame(this.animationFrameId);
+        this.animationFrameId = null;
+      }
+
+      e.preventDefault();
+    });
+
+    document.addEventListener('mousemove', this.handleMouseMove = (e) => {
+      if (!this.isDragging) return;
+
+      // Calculate distance moved
+      const dx = Math.abs(e.clientX - this.startX);
+      const dy = Math.abs(e.clientY - this.startY);
+
+      // Check if movement threshold is met
+      if (!this.isThresholdMet) {
+        if (dx > this.moveThreshold || dy > this.moveThreshold) {
+          this.isThresholdMet = true;
+          document.body.classList.remove('cursor-grab');
+          document.body.classList.add('cursor-grabbing');
+        } else {
+          // Don't scroll yet if threshold not met
+          return;
+        }
+      }
+
+      const now = Date.now();
+      const timeElapsed = now - this.lastTimestamp;
+
+      if (timeElapsed > 0) {
+        this.velocityX = (this.lastX - e.clientX) / timeElapsed * 15;
+        this.velocityY = (this.lastY - e.clientY) / timeElapsed * 15;
+      }
+
+      this.lastX = e.clientX;
+      this.lastY = e.clientY;
+      this.lastTimestamp = now;
+
+      // Update target position - the animation loop will handle the actual scrolling
+      this.currentTargetX = this.scrollStartX - (e.clientX - this.startX);
+      this.currentTargetY = this.scrollStartY - (e.clientY - this.startY);
+
+      e.preventDefault();
+    });
+
+    document.addEventListener('mouseup', this.handleMouseUp = () => {
+      if (this.isDragging) {
+        this.isDragging = false;
+        document.body.classList.remove('cursor-grabbing');
+        document.body.classList.add('cursor-grab');
+
+        // Only apply inertia if threshold was met
+        if (this.isThresholdMet) {
+          this.applyInertia(this.velocityX, this.velocityY, this.damping);
+        }
+      }
+    });
+
+    document.addEventListener('mouseleave', this.handleMouseLeave = () => {
+      if (this.isDragging) {
+        this.isDragging = false;
+        document.body.classList.remove('cursor-grabbing');
+        document.body.classList.add('cursor-grab');
+      }
+    });
 
     // Touch events
-    document.addEventListener('touchstart', (e) => {
-      if (e.touches.length === 2) {
-        lastTouchDistance = this.getTouchDistance(e.touches)
-      } else {
-        isInteracting = true
-        startX = e.touches[0].pageX - window.scrollX
-        startY = e.touches[0].pageY - window.scrollY
-        scrollLeft = window.scrollX
-        scrollTop = window.scrollY
+    document.addEventListener('touchstart', this.handleTouchStart = (e) => {
+      // Don't handle multi-touch or touches on interactive elements
+      if (e.touches.length !== 1 || e.target.closest('a, button, .title-frame, .photo-content')) {
+        return;
       }
-    })
 
-    document.addEventListener('touchmove', (e) => {
-      e.preventDefault()
-      if (e.touches.length === 2) {
-        const distance = this.getTouchDistance(e.touches)
-        const scale = distance / lastTouchDistance
-        lastTouchDistance = distance
-        currentScale = Math.min(Math.max(currentScale * scale, 0.5), 2)
-        this.canvasTarget.style.transform = `scale(${currentScale})`
-      } else if (isInteracting) {
-        const x = e.touches[0].pageX - window.scrollX
-        const y = e.touches[0].pageY - window.scrollY
-        const walkX = (x - startX) * 2
-        const walkY = (y - startY) * 2
-        window.scrollTo({
-          left: scrollLeft - walkX,
-          top: scrollTop - walkY,
-          behavior: 'auto'
-        })
+      const touch = e.touches[0];
+
+      this.isDragging = true;
+      this.isThresholdMet = false;
+      this.startX = touch.clientX;
+      this.startY = touch.clientY;
+      this.scrollStartX = window.scrollX;
+      this.scrollStartY = window.scrollY;
+
+      this.lastX = touch.clientX;
+      this.lastY = touch.clientY;
+      this.lastTimestamp = Date.now();
+
+      if (this.animationFrameId) {
+        cancelAnimationFrame(this.animationFrameId);
+        this.animationFrameId = null;
       }
-    })
+    }, { passive: false });
 
-    // End interaction events
-    const endInteraction = () => {
-      isInteracting = false
-      document.body.style.cursor = 'grab'
-    }
+    document.addEventListener('touchmove', this.handleTouchMove = (e) => {
+      if (!this.isDragging || e.touches.length !== 1) return;
 
-    document.addEventListener('mouseup', endInteraction)
-    document.addEventListener('mouseleave', endInteraction)
-    document.addEventListener('touchend', endInteraction)
-    document.addEventListener('touchcancel', endInteraction)
+      const touch = e.touches[0];
+
+      // Calculate distance moved
+      const dx = Math.abs(touch.clientX - this.startX);
+      const dy = Math.abs(touch.clientY - this.startY);
+
+      // Check if movement threshold is met
+      if (!this.isThresholdMet) {
+        if (dx > this.moveThreshold || dy > this.moveThreshold) {
+          this.isThresholdMet = true;
+        } else {
+          // Don't scroll yet if threshold not met
+          return;
+        }
+      }
+
+      const now = Date.now();
+      const timeElapsed = now - this.lastTimestamp;
+
+      if (timeElapsed > 0) {
+        this.velocityX = (this.lastX - touch.clientX) / timeElapsed * 15;
+        this.velocityY = (this.lastY - touch.clientY) / timeElapsed * 15;
+      }
+
+      this.lastX = touch.clientX;
+      this.lastY = touch.clientY;
+      this.lastTimestamp = now;
+
+      // Update target position - the animation loop will handle the actual scrolling
+      this.currentTargetX = this.scrollStartX - (touch.clientX - this.startX);
+      this.currentTargetY = this.scrollStartY - (touch.clientY - this.startY);
+
+      e.preventDefault();
+    }, { passive: false });
+
+    document.addEventListener('touchend', this.handleTouchEnd = () => {
+      if (this.isDragging) {
+        this.isDragging = false;
+
+        // Only apply inertia if threshold was met
+        if (this.isThresholdMet) {
+          this.applyInertia(this.velocityX, this.velocityY, this.damping);
+        }
+      }
+    });
+
+    document.addEventListener('touchcancel', this.handleTouchCancel = () => {
+      this.isDragging = false;
+    });
   }
 
-  // Helper function for touch distance
-  getTouchDistance(touches) {
-    return Math.hypot(
-      touches[0].pageX - touches[1].pageX,
-      touches[0].pageY - touches[1].pageY
-    )
-  }
+  applyInertia(velocityX, velocityY, damping) {
+    // Reset the dragging state
+    this.isThresholdMet = false;
 
-  // Utility function to debounce frequent events like resize
-  debounce(func, wait) {
-    let timeout
-    return function executedFunction(...args) {
-      const later = () => {
-        clearTimeout(timeout)
-        func(...args)
+    // Set initial velocity
+    let currentVelocityX = velocityX;
+    let currentVelocityY = velocityY;
+
+    // Store current position
+    let lastScrollX = window.scrollX;
+    let lastScrollY = window.scrollY;
+
+    const animate = () => {
+      // Apply damping to slow down the velocity
+      currentVelocityX *= damping;
+      currentVelocityY *= damping;
+
+      // Stop when velocity is negligible
+      if (Math.abs(currentVelocityX) < 0.2 && Math.abs(currentVelocityY) < 0.2) {
+        if (this.animationFrameId) {
+          cancelAnimationFrame(this.animationFrameId);
+          this.animationFrameId = null;
+        }
+        return;
       }
-      clearTimeout(timeout)
-      timeout = setTimeout(later, wait)
-    }
+
+      // Apply smooth scroll with inertia
+      window.scrollBy(currentVelocityX, currentVelocityY);
+
+      // Detect if we actually moved (hitting boundaries will prevent movement)
+      const newScrollX = window.scrollX;
+      const newScrollY = window.scrollY;
+
+      // Check if we've hit boundaries
+      if (newScrollX === lastScrollX || newScrollX <= 0 || newScrollX >= document.documentElement.scrollWidth - window.innerWidth) {
+        currentVelocityX = 0;
+      }
+
+      if (newScrollY === lastScrollY || newScrollY <= 0 || newScrollY >= document.documentElement.scrollHeight - window.innerHeight) {
+        currentVelocityY = 0;
+      }
+
+      // Update last position
+      lastScrollX = newScrollX;
+      lastScrollY = newScrollY;
+
+      // Continue animation
+      this.animationFrameId = requestAnimationFrame(animate);
+    };
+
+    // Start the inertia animation
+    this.animationFrameId = requestAnimationFrame(animate);
   }
 }
