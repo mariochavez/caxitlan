@@ -1,79 +1,79 @@
 - id: 1
   title: Mountain Lake
   description: Serene mountain lake at sunset
-  x: 139
-  y: 114
+  x: 174
+  y: 143
   image: /images/home/photo-1.jpg
   aspect_ratio: portrait # 290×360 pixels
 
 - id: 2
   title: Forest Path
   description: Misty morning in the forest
-  x: 1593
-  y: 204
+  x: 1991
+  y: 255
   image: /images/home/photo-2.jpg
   aspect_ratio: portrait # 290×360 pixels
 
 - id: 3
   title: Ocean Waves
   description: Powerful waves crashing on the shore
-  x: 2067
-  y: 786
+  x: 2584
+  y: 983
   image: /images/home/photo-3.jpg
   aspect_ratio: portrait # 290×360 pixels
 
 - id: 4
   title: Desert Dunes
   description: Golden sand dunes at dawn
-  x: 2551
-  y: 408
+  x: 3189
+  y: 510
   image: /images/home/photo-4.jpg
   aspect_ratio: portrait # 290×360 pixels
 
 - id: 5
   title: City Lights
   description: Urban landscape at night
-  x: 1159
-  y: 1530
+  x: 1449
+  y: 1913
   image: /images/home/photo-5.jpg
   aspect_ratio: portrait # 290×360 pixels
 
 - id: 6
   title: Ancient Temple
   description: Historic ruins at dawn
-  x: 403
-  y: 1679
+  x: 504
+  y: 2099
   image: /images/home/photo-6.jpg
   aspect_ratio: portrait # 290×360 pixels
 
 - id: 7
   title: Northern Lights
   description: Aurora borealis display
-  x: 145
-  y: 959
+  x: 181
+  y: 1199
   image: /images/home/photo-7.jpg
   aspect_ratio: landscape # 360×290 pixels
 
 - id: 8
   title: Tropical Beach
   description: Paradise shore at sunset
-  x: 538
-  y: 387
+  x: 673
+  y: 484
   image: /images/home/photo-8.jpg
   aspect_ratio: landscape # 360×290 pixels
 
 - id: 9
   title: Mountain Peak
   description: Snow-capped summit
-  x: 2313
-  y: 1184
+  x: 2891
+  y: 1480
   image: /images/home/photo-9.jpg
   aspect_ratio: landscape # 360×290 pixels
 
 - id: 10
   title: Autumn Forest
   description: Vibrant fall colors
-  x: 1811
-  y: 1561
+  x: 2264
+  y: 1951
   image: /images/home/photo-10.jpg
   aspect_ratio: landscape # 360×290 pixels

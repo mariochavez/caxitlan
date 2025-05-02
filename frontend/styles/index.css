@@ -32,9 +32,9 @@
     @apply cursor-grabbing;
   }
 
-  /* Old map background styles */
+  /* Old map background styles - updated to 25% larger dimensions */
   .canvas-container {
-    @apply absolute w-[3000px] h-[2160px];
+    @apply absolute w-[3750px] h-[2700px]; /* 25% increase from 3000×2160 */
     background-color: #f5e9c9; /* Base parchment color */
     
     /* Create old map grid pattern */
@@ -50,15 +50,15 @@
       radial-gradient(circle at 85% 85%, rgba(101, 67, 33, 0.08) 0%, transparent 25%),
       radial-gradient(circle at 70% 25%, rgba(101, 67, 33, 0.03) 0%, transparent 15%);
     
-    /* Grid dimensions */
+    /* Grid dimensions - increased proportionally */
     background-size: 
-      100px 100px, /* Main grid */
-      100px 100px, /* Main grid */
-      20px 20px, /* Minor grid */
-      20px 20px, /* Minor grid */
-      1000px 1000px, /* Stain 1 */
-      1500px 1500px, /* Stain 2 */
-      800px 800px; /* Stain 3 */
+      125px 125px, /* Main grid - increased from 100px */
+      125px 125px, /* Main grid - increased from 100px */
+      25px 25px, /* Minor grid - increased from 20px */
+      25px 25px, /* Minor grid - increased from 20px */
+      1250px 1250px, /* Stain 1 - increased from 1000px */
+      1875px 1875px, /* Stain 2 - increased from 1500px */
+      1000px 1000px; /* Stain 3 - increased from 800px */
     
     /* Grain effect with noise */
     position: relative;
