@@ -1,0 +1,86 @@
+<%# Viewport component template %>
+<div class="viewport-container" data-controller="viewport">
+  <div
+    class="viewport-canvas"
+    data-viewport-target="canvas"
+    style="width: <%= viewport[:width] %>px; height: <%= viewport[:height] %>px;"
+  >
+
+    <%# SVG background with gradients from original design %>
+    <svg
+      class="viewport-background"
+      width="<%= viewport[:width] %>"
+      height="<%= viewport[:height] %>"
+      xmlns="http://www.w3.org/2000/svg"
+    >
+      <defs>
+        <%# Green gradient for right side %>
+        <radialGradient cx="1.90103215%" cy="1.46024816%" fx="1.90103215%"
+        fy="1.46024816%" r="100.054099%" gradientTransform="translate(0.019,
+        0.0146), scale(1, 0.9967), rotate(45.1572), scale(1, 0.9905),
+        translate(-0.019, -0.0146)" id="greenGradient">
+        <stop stop-color="#0BA85E" offset="0%"></stop>
+        <stop stop-color="#006837" offset="100%"></stop>
+
+        </radialGradient>
+        <%# Gray gradient for left side %>
+        <radialGradient cx="96.2720379%" cy="3.35592831%" fx="96.2720379%"
+        fy="3.35592831%" r="128.00652%" gradientTransform="translate(0.9627,
+        0.0336), scale(1, 0.8487), rotate(127.986), scale(1, 1.0112),
+        translate(-0.9627, -0.0336)" id="grayGradient">
+        <stop stop-color="#F3F3F3" offset="0%"></stop>
+        <stop stop-color="#E1E1E1" offset="100%"></stop>
+        </radialGradient>
+      </defs>
+
+      <%# Background split - gray on left, green on right %>
+      <rect
+        x="0"
+        y="0"
+        width="<%= viewport[:split_x] %>"
+        height="<%= viewport[:height] %>"
+        fill="url(#grayGradient)"
+      />
+      <rect
+        x="<%= viewport[:split_x] %>"
+        y="0"
+        width="<%= viewport[:width] - viewport[:split_x] %>"
+        height="<%= viewport[:height] %>"
+        fill="url(#greenGradient)"
+      />
+    </svg>
+
+    <%# Position boxes/rectangles %>
+    <% boxes.each do |box| %>
+      <div
+        class="viewport-box"
+        id="<%= box[:id] %>"
+        data-viewport-target="box"
+        data-box-id="<%= box[:id] %>"
+        data-content-type="<%= box[:content_type] %>"
+        style="position: absolute; left: <%= box[:x] %>px; top: <%= box[:y] %>px; width: <%= box[:width] %>px; height: <%= box[:height] %>px; transform: rotate(<%= box[:rotation] %>deg);"
+      >
+
+        <div class="box-content">
+          <% if box[:content_type] == 'photo' %>
+            <%# Photo placeholder - will be replaced with actual photos %>
+            <div class="photo-placeholder">
+              <h3><%= box[:name] %></h3>
+            </div>
+          <% elsif box[:content_type] == 'text' %>
+            <div class="text-content">
+              <h3><%= box[:name] %></h3>
+              <p>Contenido textual aquí...</p>
+            </div>
+          <% else %>
+            <div class="mixed-content">
+              <h3><%= box[:name] %></h3>
+              <div class="photo-area"></div>
+              <p>Descripción...</p>
+            </div>
+          <% end %>
+        </div>
+      </div>
+    <% end %>
+  </div>
+</div>

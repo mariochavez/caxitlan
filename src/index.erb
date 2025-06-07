@@ -6,5 +6,7 @@ keywords: <%= site.data.seo.home.keywords %>
 image: <%= site.data.seo.site.image %>
 ---
 
-<%= render TopNav.new %>
-<%= render Gallery.new(photos: site.data.gallery_photos) %>
+<%= render Viewport.new(
+  boxes: site.data.viewport_boxes.boxes,
+  viewport: site.data.viewport_boxes.viewport,
+) %>

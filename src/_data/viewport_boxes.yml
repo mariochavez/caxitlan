@@ -1,0 +1,98 @@
+# Viewport configuration based on SVG dimensions
+viewport:
+  width: 4964
+  height: 2690
+  # Background split at x=2283
+  split_x: 2283
+
+# Box positions extracted from SVG (with 207,138 offset from Frames group)
+boxes:
+  - id: "box-1"
+    name: "Frame 1"
+    x: 1833 # 1626 + 207
+    y: 138 # 0 + 138
+    width: 896
+    height: 717
+    rotation: 0
+    content_type: "photo"
+
+  - id: "box-2"
+    name: "Frame 2"
+    x: 1974 # 1767 + 207
+    y: 1103 # 965 + 138
+    width: 615
+    height: 768
+    rotation: 0
+    content_type: "photo"
+
+  - id: "box-3"
+    name: "Frame 3"
+    x: 1023 # 816 + 207
+    y: 1556 # 1418 + 138
+    width: 615
+    height: 768
+    rotation: 0
+    content_type: "photo"
+
+  - id: "box-4"
+    name: "Frame 4"
+    x: 4014 # 3807 + 207
+    y: 533 # 395 + 138
+    width: 615
+    height: 768
+    rotation: 0
+    content_type: "photo"
+
+  - id: "box-5"
+    name: "Frame 5"
+    x: 2025 # 1818 + 207
+    y: 2119 # 1981 + 138
+    width: 512
+    height: 410
+    rotation: 0
+    content_type: "photo"
+
+  - id: "box-6"
+    name: "Frame 6"
+    x: 4389 # 4182 + 207
+    y: 2001 # 1863 + 138
+    width: 384
+    height: 307
+    rotation: 0
+    content_type: "photo"
+
+  - id: "box-7"
+    name: "Frame 7"
+    x: 1137 # 930 + 207
+    y: 695 # 557 + 138
+    width: 384
+    height: 307
+    rotation: 0
+    content_type: "photo"
+
+  - id: "box-8"
+    name: "Frame 8"
+    x: 3003 # 2796 + 207
+    y: 712 # 574 + 138
+    width: 512
+    height: 410
+    rotation: 0
+    content_type: "photo"
+
+  - id: "box-9"
+    name: "Frame 9"
+    x: 207 # 0 + 207
+    y: 946 # 808 + 138
+    width: 640
+    height: 512
+    rotation: 0
+    content_type: "photo"
+
+  - id: "box-10"
+    name: "Frame 10"
+    x: 3161 # 2954 + 207
+    y: 1579 # 1441 + 138
+    width: 768
+    height: 615
+    rotation: 0
+    content_type: "photo"
