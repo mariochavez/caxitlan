@@ -16,7 +16,7 @@
 
 Bridgetown.configure do |config|
   # The base hostname & protocol for your site, e.g. https://example.com
-  url ""
+  url "https://caxitlan.org"
 
   # Available options are `erb` (default), `serbea`, or `liquid`
   template_engine "erb"
@@ -78,6 +78,9 @@ Bridgetown.configure do |config|
   #
   # init :"bridgetown-routes"
   #
+
+  # SEO plugin
+  init :"bridgetown-seo-tag"
 
   # We also recommend that if you're using Roda routes you include this plugin
   # so you can get a generated routes list in `.routes.json`. You can then run

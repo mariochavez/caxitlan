@@ -2,72 +2,34 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="view-transition" content="same-origin">
-  <title><%= page.data.title || site.data.seo.site.title %></title>
-  <meta
-    name="description"
-    content="<%= page.data.description || site.data.seo.site.description %>"
-  >
-  <% if page.data.keywords %>
-    <meta name="keywords" content="<%= page.data.keywords %>">
-  <% end %>
-  <meta name="author" content="<%= site.data.seo.site.author %>">
 
-  <%# Open Graph / Facebook %>
-  <meta property="og:type" content="website">
-  <meta
-    property="og:url"
-    content="<%= site.data.seo.site.url %><%= page.relative_url %>"
-  >
-  <meta
-    property="og:title"
-    content="<%= page.data.title || site.data.seo.site.title %>"
-  >
-  <meta
-    property="og:description"
-    content="<%= page.data.description || site.data.seo.site.description %>"
-  >
-  <meta
-    property="og:image"
-    content="<%= site.data.seo.site.url %><%= page.data.image || site.data.seo.site.image %>"
-  >
-
-  <%# Twitter %>
-  <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:site" content="<%= site.data.seo.site.twitter %>">
-  <meta
-    name="twitter:title"
-    content="<%= page.data.title || site.data.seo.site.title %>"
-  >
-  <meta
-    name="twitter:description"
-    content="<%= page.data.description || site.data.seo.site.description %>"
-  >
-  <meta
-    name="twitter:image"
-    content="<%= site.data.seo.site.url %><%= page.data.image || site.data.seo.site.image %>"
-  >
-
-  <%# Canonical Link %>
-  <link
-    rel="canonical"
-    href="<%= site.data.seo.site.url %><%= page.relative_url %>"
-  >
+  <%= seo %>
 
   <%# Schema.org JSON-LD for structured data %>
   <script type="application/ld+json">
     {
       "@context": "https://schema.org",
-      "@type": "<%= site.data.seo.schema_org.type %>",
-      "name": "<%= site.data.seo.schema_org.name %>",
+      "@type": "VisualArtwork",
+      "name": "Caxitlán",
+      "alternateName": "Narrativa visual de la sociedad Colimense contemporánea",
       "author": {
         "@type": "Person",
-        "name": "<%= site.data.seo.schema_org.artist %>"
+        "name": "<%= site.metadata.author.name %>",
+        "url": "<%= site.metadata.author.url %>",
+        "sameAs": "https://x.com/<%= site.metadata.twitter.username %>"
       },
-      "artform": "<%= site.data.seo.schema_org.artform %>",
-      "description": "<%= site.data.seo.schema_org.description %>",
-      "keywords": "<%= site.data.seo.schema_org.keywords %>",
-      "url": "<%= site.data.seo.schema_org.url %>",
-      "dateCreated": "<%= site.data.seo.schema_org.dateCreated %>"
+      "artform": "Photography",
+      "artMedium": "Digital and film photography",
+      "description": "<%= site.metadata.description %>",
+      "keywords": "fotografía documental, identidad colimense, mestizaje cultural, historia colonial, formato medio, Colima México",
+      "url": "<%= site.config.url %>",
+      "dateCreated": "<%= site.metadata.project.year %>",
+      "locationCreated": {
+        "@type": "Place",
+        "name": "<%= site.metadata.project.location %>"
+      },
+      "genre": "Documentary Photography",
+      "artworkSurface": "Formato medio digital y película 6x9"
     }
   </script>
 
