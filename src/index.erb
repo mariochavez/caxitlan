@@ -6,6 +6,20 @@ keywords: <%= site.data.seo.home.keywords %>
 image: <%= site.data.seo.site.image %>
 ---
 
+<header
+  class="
+    fixed top-4 right-4 z-50 bg-white bg-opacity-80 p-2 rounded shadow text-xs
+  "
+>
+  <a
+    href="/sobre-el-proyecto"
+    class="
+      text-gray-800 hover:text-gray-600 no-underline hover:underline
+      hover:underline-offset-4
+    "
+  >Acerca del proyecto</a>
+</header>
+
 <%= render Viewport.new(
   boxes: site.data.viewport_boxes.boxes,
   viewport: site.data.viewport_boxes.viewport,

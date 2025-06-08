@@ -1,5 +1,16 @@
+@import "../fonts/fonts.css";
+
 @import "tailwindcss" source("../../src");
 @plugin "@tailwindcss/typography";
+
+@theme {
+  --font-sora: "Sora", var(--font-serif);
+  --font-manrope: "Manrope", var(--font-default);
+}
+
+body {
+  @apply font-sora;
+}
 
 /* Viewport container styles */
 .viewport-container {
@@ -65,7 +76,7 @@
 
 /* Box content styles */
 .box-content {
-  @apply w-full h-full p-6;
+  @apply w-full h-full;
   
   h3 {
     @apply text-xl font-bold mb-4 text-gray-800;

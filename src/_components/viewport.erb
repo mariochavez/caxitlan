@@ -21,7 +21,6 @@
         translate(-0.019, -0.0146)" id="greenGradient">
         <stop stop-color="#0BA85E" offset="0%"></stop>
         <stop stop-color="#006837" offset="100%"></stop>
-
         </radialGradient>
         <%# Gray gradient for left side %>
         <radialGradient cx="96.2720379%" cy="3.35592831%" fx="96.2720379%"
@@ -65,7 +64,7 @@
           <% if box[:content_type] == 'photo' %>
             <%# Photo placeholder - will be replaced with actual photos %>
             <div class="photo-placeholder">
-              <h3><%= box[:name] %></h3>
+              <img src="<%= box[:url] %>" alt="<%= box[:name] %>" class=""/>
             </div>
           <% elsif box[:content_type] == 'text' %>
             <div class="text-content">
