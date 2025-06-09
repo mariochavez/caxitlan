@@ -26,26 +26,34 @@ jobs:
       - name: Build
         env:
           BRIDGETOWN_ENV: production
+          BRIDGETWON_BASE_URL: https://caxitlan.org
         run: bin/bridgetown deploy
 
       - name: Upload build artifact
-        uses: actions/upload-pages-artifact@v3
+        uses: actions/upload-artifact@v4
         with:
+          name: caxitlan-site
           path: ./output
+          retention-days: 1
 
   deploy:
     needs: build
-
-    permissions:
-      pages: write
-      id-token: write
-
-    environment:
-      name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
-
     runs-on: ubuntu-latest
     steps:
-      - name: Deploy to GitHub Pages
-        id: deployment
-        uses: actions/deploy-pages@v4
+      - name: Download build artifact
+        uses: actions/download-artifact@v4
+        with:
+          name: caxitlan-site
+          path: ./output
+
+      - name: Deploy to caxitlan-public repository
+        uses: peaceiris/actions-gh-pages@v3
+        with:
+          personal_token: ${{ secrets.CAXITLAN_PUBLIC_TOKEN }}
+          external_repository: mariochavez/caxitlan-public
+          publish_branch: gh-pages
+          publish_dir: ./output
+          commit_message: "Deploy caxitlan.org - ${{ github.sha }}"
+          keep_files: false
+          # Add CNAME file for custom domain
+          cname: caxitlan.org
