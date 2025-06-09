@@ -117,9 +117,27 @@
 
         <div class="box-content">
           <% if box[:content_type] == 'photo' %>
-            <%# Photo placeholder - will be replaced with actual photos %>
+            <%# Photo with lazy loading - prioritize box-2 for immediate loading %>
             <div class="photo-placeholder">
-              <img src="<%= box[:url] %>" alt="<%= box[:name] %>" class=""/>
+              <% if box[:id] == 'box-2' %>
+                <%# Load box-2 immediately since we'll center on it %>
+                <img
+                  src="<%= box[:url] %>"
+                  alt="<%= box[:name] %>"
+                  class="w-full h-full object-cover"
+                  data-loaded="true"
+                />
+              <% else %>
+                <%# All other images get lazy loaded %>
+                <img
+                  data-src="<%= box[:url] %>"
+                  src="data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMzAwIiBoZWlnaHQ9IjIwMCIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48cmVjdCB3aWR0aD0iMzAwIiBoZWlnaHQ9IjIwMCIgZmlsbD0iI2YwZjBmMCIvPjx0ZXh0IHg9IjUwJSIgeT0iNTAlIiBmb250LXNpemU9IjE2IiBmb250LWZhbWlseT0ic2Fucy1zZXJpZiIgZmlsbD0iI2MwYzBjMCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZHk9Ii4zZW0iPkxvYWRpbmcuLi48L3RleHQ+PC9zdmc+"
+                  alt="<%= box[:name] %>"
+                  class="w-full h-full object-cover"
+                  data-lazy="true"
+                  loading="lazy"
+                />
+              <% end %>
             </div>
           <% elsif box[:content_type] == 'text' %>
             <div class="text-content">

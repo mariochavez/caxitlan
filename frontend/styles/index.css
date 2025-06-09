@@ -15,7 +15,6 @@ body {
 /* Viewport container styles */
 .viewport-container {
   @apply relative w-full h-screen overflow-auto;
-  /* cursor-grab; */
   
   /* Hide scrollbars but keep functionality */
   scrollbar-width: none;
@@ -28,15 +27,6 @@ body {
   &::-webkit-scrollbar {
     display: none;
   }
-  
-  /* Disable user selection during drag */
-  /* &.is-dragging { */
-  /*   @apply cursor-grabbing; */
-  /*   user-select: none; */
-  /*   -webkit-user-select: none; */
-  /*   -moz-user-select: none; */
-  /*   -ms-user-select: none; */
-  /* } */
 }
 
 /* Viewport canvas - the large scrollable area */
@@ -88,12 +78,49 @@ body {
   }
 }
 
-/* Photo placeholder */
+/* Photo placeholder and image styles */
 .photo-placeholder {
-  @apply w-full h-full flex items-center justify-center bg-gray-100 rounded;
+  @apply w-full h-full flex items-center justify-center bg-gray-100 rounded relative overflow-hidden;
+  
+  img {
+    @apply w-full h-full object-cover transition-opacity duration-300;
+    
+    /* Lazy loading states */
+    &[data-lazy="true"] {
+      @apply bg-gray-200;
+    }
+    
+    &.loading {
+      @apply opacity-75;
+      
+      /* Loading animation */
+      &::after {
+        content: '';
+        @apply absolute top-0 left-0 w-full h-full;
+        background: linear-gradient(
+          90deg,
+          transparent,
+          rgba(255, 255, 255, 0.4),
+          transparent
+        );
+        transform: translateX(-100%);
+        animation: loading-shimmer 1.5s infinite;
+      }
+    }
+  }
   
   h3 {
     @apply text-center text-gray-500;
+  }
+}
+
+/* Loading shimmer animation */
+@keyframes loading-shimmer {
+  0% {
+    transform: translateX(-100%);
+  }
+  100% {
+    transform: translateX(100%);
   }
 }
 
@@ -112,11 +139,57 @@ body {
   }
 }
 
+/* Performance optimizations for smooth scrolling */
+.viewport-container * {
+  /* Enable hardware acceleration for smooth transforms */
+  will-change: transform;
+  /* transform: translateZ(0); */
+}
+
+/* Reduce motion for users who prefer it */
+@media (prefers-reduced-motion: reduce) {
+  .viewport-container {
+    scroll-behavior: auto !important;
+  }
+  
+  .viewport-box {
+    transition: none !important;
+  }
+  
+  .photo-placeholder img {
+    transition: none !important;
+  }
+  
+  @keyframes loading-shimmer {
+    0%, 100% {
+      transform: translateX(-100%);
+    }
+  }
+}
+
+/* Focus states for accessibility */
+.viewport-box:focus-visible {
+  @apply outline-2 outline-blue-500 outline-offset-2;
+}
+
 /* Responsive adjustments */
 @media (max-width: 768px) {
   .viewport-box {
     /* Keep boxes readable on mobile */
     min-width: 200px;
     min-height: 150px;
+  }
+  
+  /* Adjust touch targets for mobile */
+  .viewport-container {
+    touch-action: pan-x pan-y;
+  }
+}
+
+/* High DPI display optimizations */
+@media (-webkit-min-device-pixel-ratio: 2), (min-resolution: 192dpi) {
+  .photo-placeholder img {
+    image-rendering: -webkit-optimize-contrast;
+    image-rendering: crisp-edges;
   }
 }
