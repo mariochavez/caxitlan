@@ -20,11 +20,15 @@ twitter:
   username: mario_chavez
   card: summary_large_image
 
-image: /images/caxitlan-cover.jpg
-
 project:
   photographer: Mario Alberto Chávez Cárdenas
   year: 2025
   location: Colima, México
   technique: Formato medio digital
   theme: Identidad colimense, mestizaje cultural y historia colonial
+
+defaults:
+  - scope:
+      path: ""
+    values:
+      image: /images/caxitlan-cover.jpg
