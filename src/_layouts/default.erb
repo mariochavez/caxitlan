@@ -5,23 +5,5 @@
     <main>
       <%= yield %>
     </main>
-
-    <%# Footer information about the photographer %>
-    <footer
-      class="
-        fixed bottom-4 right-4 z-50 bg-white bg-opacity-80 p-2 rounded shadow text-xs
-      "
-    >
-      ©
-      <%= Time.now.year %>
-      <a
-        href="https://foto.mariochavez.io"
-        class="
-          text-gray-800 hover:text-gray-600 no-underline hover:underline
-          hover:underline-offset-4
-        "
-        target="_blank"
-      >Mario Alberto Chávez Cárdenas</a>
-    </footer>
   </body>
 </html>
