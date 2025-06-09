@@ -14,7 +14,8 @@ body {
 
 /* Viewport container styles */
 .viewport-container {
-  @apply relative w-full h-screen overflow-auto cursor-grab;
+  @apply relative w-full h-screen overflow-auto;
+  /* cursor-grab; */
   
   /* Hide scrollbars but keep functionality */
   scrollbar-width: none;
@@ -29,13 +30,13 @@ body {
   }
   
   /* Disable user selection during drag */
-  &.is-dragging {
-    @apply cursor-grabbing;
-    user-select: none;
-    -webkit-user-select: none;
-    -moz-user-select: none;
-    -ms-user-select: none;
-  }
+  /* &.is-dragging { */
+  /*   @apply cursor-grabbing; */
+  /*   user-select: none; */
+  /*   -webkit-user-select: none; */
+  /*   -moz-user-select: none; */
+  /*   -ms-user-select: none; */
+  /* } */
 }
 
 /* Viewport canvas - the large scrollable area */
