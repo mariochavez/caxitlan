@@ -64,7 +64,7 @@ export default class extends Controller {
         this.intersectionObserver.disconnect()
 
         // Dispatch loaded event
-        this.dispatch('loaded')
+        this.dispatch('loaded', { bubbles: true })
       }, 50)
     }
 

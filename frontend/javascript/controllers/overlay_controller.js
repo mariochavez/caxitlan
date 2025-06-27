@@ -4,7 +4,7 @@ export default class extends Controller {
   static targets = ["text"]
   static values = {
     textFillDelay: { type: Number, default: 3500 },
-    fadeOutDelay: { type: Number, default: 5000 },
+    minDisplayTime: { type: Number, default: 3000 },
     fadeOutDuration: { type: Number, default: 2000 }
   }
 
@@ -12,9 +12,19 @@ export default class extends Controller {
     // Force browser to recognize initial state
     this.element.offsetHeight;
 
-    // Start the animation sequence
+    // Track when we started
+    this.startTime = Date.now();
+
+    // Start the text animation
     this.animateText()
-    this.scheduleFadeOut()
+
+    // Listen for content loaded event
+    this.handleContentLoaded = this.handleContentLoaded.bind(this)
+    document.addEventListener('viewport:content-ready', this.handleContentLoaded)
+  }
+
+  disconnect() {
+    document.removeEventListener('viewport:content-ready', this.handleContentLoaded)
   }
 
   animateText() {
@@ -26,19 +36,29 @@ export default class extends Controller {
     }, this.textFillDelayValue)
   }
 
-  scheduleFadeOut() {
-    // Start fade out after specified delay
-    setTimeout(() => {
-      this.element.classList.add('fade-out')
+  handleContentLoaded(event) {
+    // Calculate how long we've been displaying
+    const displayTime = Date.now() - this.startTime;
+    const remainingMinTime = Math.max(0, this.minDisplayTimeValue - displayTime);
 
-      // Remove element after fade completes
-      this.element.addEventListener('transitionend', (event) => {
-        if (event.propertyName === 'opacity' && event.target === this.element) {
-          this.element.remove()
-          // Dispatch event that overlay is gone
-          this.dispatch('removed')
-        }
-      })
-    }, this.fadeOutDelayValue)
+    // Ensure we show for at least the minimum time
+    setTimeout(() => {
+      this.startFadeOut()
+    }, remainingMinTime)
+  }
+
+  startFadeOut() {
+    // Add fade-out class to trigger the CSS transition
+    this.element.classList.add('fade-out')
+
+    // Remove element after fade completes
+    this.element.addEventListener('transitionend', (event) => {
+      // Make sure we're listening to the opacity transition on the overlay itself
+      if (event.propertyName === 'opacity' && event.target === this.element) {
+        this.element.remove()
+        // Dispatch event that overlay is gone
+        this.dispatch('removed')
+      }
+    })
   }
 }

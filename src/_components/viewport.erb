@@ -1,16 +1,18 @@
 <%# Viewport component template %>
 <div
   class="viewport-container"
-  data-controller="viewport-navigation"
+  data-controller="viewport-navigation viewport-content-monitor"
   data-viewport-navigation-initial-box-value="box-2"
+  data-viewport-content-monitor-target-box-value="box-2"
+  data-viewport-content-monitor-nearby-threshold-value="600"
 >
 
-  <%# White overlay that fades out after 5 seconds %>
+  <%# White overlay that fades out when content is ready %>
   <div
     class="viewport-overlay"
     data-controller="overlay"
-    data-overlay-text-fill-delay-value="3500"
-    data-overlay-fade-out-delay-value="5000"
+    data-overlay-text-fill-delay-value="2000"
+    data-overlay-min-display-time-value="3000"
   >
     <h1 class="viewport-overlay-text" data-overlay-target="text">
       CAXITLÁN
