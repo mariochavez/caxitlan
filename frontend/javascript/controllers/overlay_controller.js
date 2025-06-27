@@ -5,10 +5,18 @@ export default class extends Controller {
   static values = {
     textFillDelay: { type: Number, default: 3500 },
     minDisplayTime: { type: Number, default: 3000 },
-    fadeOutDuration: { type: Number, default: 2000 }
+    fadeOutDuration: { type: Number, default: 2000 },
+    skipForInternalNavigation: { type: Boolean, default: true }
   }
 
   connect() {
+    // Check if we should skip the animation
+    if (this.skipForInternalNavigationValue && this.shouldSkipAnimation()) {
+      // Remove overlay immediately
+      this.element.remove()
+      return
+    }
+
     // Force browser to recognize initial state
     this.element.offsetHeight;
 
@@ -25,6 +33,49 @@ export default class extends Controller {
 
   disconnect() {
     document.removeEventListener('viewport:content-ready', this.handleContentLoaded)
+  }
+
+  shouldSkipAnimation() {
+    // Method 1: Check Turbo visit type
+    // Turbo adds data attributes during navigation
+    const turboVisitAction = document.documentElement.getAttribute('data-turbo-visit-action');
+    if (turboVisitAction === 'advance' || turboVisitAction === 'restore') {
+      // This is internal Turbo navigation
+      return true;
+    }
+
+    // Method 2: Check if this is a Turbo cache preview
+    if (document.documentElement.hasAttribute('data-turbo-preview')) {
+      return true;
+    }
+
+    // Method 3: Check session storage for a flag
+    // This is more reliable for detecting internal navigation
+    const isInternalNav = sessionStorage.getItem('internal-navigation');
+    if (isInternalNav === 'true') {
+      // Clear the flag
+      sessionStorage.removeItem('internal-navigation');
+      return true;
+    }
+
+    // Method 4: Fallback to referrer check
+    const referrer = document.referrer;
+
+    // If no referrer, it's a direct visit, bookmark, or external link
+    if (!referrer) {
+      return false;
+    }
+
+    try {
+      const referrerUrl = new URL(referrer);
+      const currentUrl = new URL(window.location.href);
+
+      // Check if same origin
+      return referrerUrl.origin === currentUrl.origin;
+    } catch (e) {
+      // If URL parsing fails, assume external
+      return false;
+    }
   }
 
   animateText() {
@@ -62,3 +113,28 @@ export default class extends Controller {
     })
   }
 }
+
+// Set up Turbo event listeners to track internal navigation
+document.addEventListener('turbo:before-visit', (event) => {
+  // Set a flag in session storage before navigating
+  sessionStorage.setItem('internal-navigation', 'true');
+});
+
+// Clear the flag on external navigation or page unload
+window.addEventListener('beforeunload', (event) => {
+  // Only clear if navigating away from the site
+  const activeElement = document.activeElement;
+  if (activeElement && activeElement.tagName === 'A') {
+    try {
+      const linkUrl = new URL(activeElement.href);
+      const currentUrl = new URL(window.location.href);
+
+      if (linkUrl.origin !== currentUrl.origin) {
+        sessionStorage.removeItem('internal-navigation');
+      }
+    } catch (e) {
+      // Invalid URL, clear the flag
+      sessionStorage.removeItem('internal-navigation');
+    }
+  }
+});

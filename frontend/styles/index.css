@@ -27,6 +27,18 @@ body {
   &::-webkit-scrollbar {
     display: none;
   }
+
+  visibility: hidden;
+}
+
+.viewport-container[data-viewport-navigation-ready] {
+  visibility: visible;
+}
+
+/* For Turbo cache - maintain scroll position */
+.turbo-progress-bar {
+  /* Ensure progress bar is above viewport overlay */
+  z-index: 60;
 }
 
 /* Viewport canvas - the large scrollable area */
