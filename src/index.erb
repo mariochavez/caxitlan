@@ -5,7 +5,7 @@ image: /images/caxitlan-cover.jpg
 
 <header
   class="
-    fixed top-4 right-4 z-50 bg-white bg-opacity-80 p-2 rounded shadow text-xs
+    fixed top-4 right-4 z-[60] bg-white bg-opacity-80 p-2 rounded shadow text-xs
   "
 >
   <a
@@ -18,8 +18,8 @@ image: /images/caxitlan-cover.jpg
 </header>
 
 <%= render Viewport.new(
-  boxes: site.data.viewport_boxes.boxes,
-  viewport: site.data.viewport_boxes.viewport,
+  boxes: site.data.home.boxes,
+  viewport: site.data.home.viewport,
 ) %>
 
 <%# Footer information about the photographer %>

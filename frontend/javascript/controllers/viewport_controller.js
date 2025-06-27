@@ -1,7 +1,7 @@
 import { Controller } from "@hotwired/stimulus"
 
 export default class extends Controller {
-  static targets = ["canvas", "box"]
+  static targets = ["canvas", "box", "overlay"]
 
   connect() {
     this.animationId = null
@@ -13,8 +13,11 @@ export default class extends Controller {
     // Set up lazy loading for images
     this.setupLazyLoading()
 
-    // Center viewport on load
-    // this.centerViewport()
+    // Handle the white overlay fade-out
+    this.handleOverlayFadeOut()
+
+    // Center viewport on load immediately (while overlay is still visible)
+    // This happens behind the overlay
     this.centerOnBox2()
   }
 
@@ -28,6 +31,24 @@ export default class extends Controller {
     if (this.animationId) {
       cancelAnimationFrame(this.animationId)
     }
+  }
+
+  handleOverlayFadeOut() {
+    if (!this.hasOverlayTarget) return
+
+    // The viewport continues loading behind this overlay
+    // We're just controlling the visual layer on top
+
+    // Wait 5 seconds, then start the fade-out animation
+    setTimeout(() => {
+      // Set opacity to 0 using inline style to trigger the transition
+      this.overlayTarget.style.opacity = '0'
+
+      // Listen for the transition to complete before removing
+      this.overlayTarget.addEventListener('transitionend', () => {
+        this.overlayTarget.remove()
+      }, { once: true })
+    }, 5000)
   }
 
   setupLazyLoading() {

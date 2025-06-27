@@ -5,7 +5,7 @@
 
 @theme {
   --font-sora: "Sora", var(--font-serif);
-  --font-manrope: "Manrope", var(--font-default);
+  --font-manrope: "Manrope", var(--font-sans);
 }
 
 body {

@@ -1,5 +1,14 @@
 <%# Viewport component template %>
 <div class="viewport-container" data-controller="viewport">
+  <%# White overlay that fades out after 5 seconds %>
+  <div
+    class="
+      fixed inset-0 bg-white z-50 opacity-100 transition-opacity duration-[2000ms]
+      ease-in-out
+    "
+    data-viewport-target="overlay"
+  ></div>
+
   <div
     class="viewport-canvas"
     data-viewport-target="canvas"
