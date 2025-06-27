@@ -7,16 +7,18 @@ export default class extends Controller {
   }
 
   connect() {
-    // Check if we need to restore scroll position
+    // Check if we have a saved position
     const savedPosition = this.getSavedScrollPosition();
 
     if (savedPosition) {
-      // Restore saved position immediately
+      // Always restore saved position if it exists
       this.element.scrollLeft = savedPosition.left;
       this.element.scrollTop = savedPosition.top;
     } else {
-      // Center on initial box immediately (no delay)
-      this.centerOnInitialBox();
+      // Only center on initial box if no saved position
+      setTimeout(() => {
+        this.centerOnInitialBox();
+      }, 100);
     }
 
     // Mark as ready to show
@@ -25,10 +27,29 @@ export default class extends Controller {
     // Save scroll position before navigation
     this.saveScrollPosition = this.saveScrollPosition.bind(this);
     document.addEventListener('turbo:before-cache', this.saveScrollPosition);
+
+    // Also save on scroll with debouncing
+    this.saveScrollDebounced = this.debounce(() => {
+      this.saveScrollPosition();
+    }, 300);
+    this.element.addEventListener('scroll', this.saveScrollDebounced);
   }
 
   disconnect() {
     document.removeEventListener('turbo:before-cache', this.saveScrollPosition);
+    this.element.removeEventListener('scroll', this.saveScrollDebounced);
+  }
+
+  debounce(func, wait) {
+    let timeout;
+    return function executedFunction(...args) {
+      const later = () => {
+        clearTimeout(timeout);
+        func(...args);
+      };
+      clearTimeout(timeout);
+      timeout = setTimeout(later, wait);
+    };
   }
 
   centerOnInitialBox() {

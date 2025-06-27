@@ -32,3 +32,29 @@ Object.entries(controllers).forEach(([filename, controller]) => {
     Stimulus.register(identifier, controller.default)
   }
 })
+
+
+// Set up Turbo event listeners to track internal navigation
+document.addEventListener('turbo:before-visit', (event) => {
+  // Set a flag in session storage before navigating
+  sessionStorage.setItem('internal-navigation', 'true');
+});
+
+// Clear the flag on external navigation or page unload
+window.addEventListener('beforeunload', (event) => {
+  // Only clear if navigating away from the site
+  const activeElement = document.activeElement;
+  if (activeElement && activeElement.tagName === 'A') {
+    try {
+      const linkUrl = new URL(activeElement.href);
+      const currentUrl = new URL(window.location.href);
+
+      if (linkUrl.origin !== currentUrl.origin) {
+        sessionStorage.removeItem('internal-navigation');
+      }
+    } catch (e) {
+      // Invalid URL, clear the flag
+      sessionStorage.removeItem('internal-navigation');
+    }
+  }
+});

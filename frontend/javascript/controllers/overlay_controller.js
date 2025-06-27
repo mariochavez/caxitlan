@@ -1,3 +1,4 @@
+// frontend/javascript/controllers/overlay_controller.js
 import { Controller } from "@hotwired/stimulus"
 
 export default class extends Controller {
@@ -81,6 +82,12 @@ export default class extends Controller {
   animateText() {
     if (!this.hasTextTarget) return
 
+    // Split text into individual letters for wave animation
+    const text = this.textTarget.textContent
+    this.textTarget.innerHTML = text.split('').map((letter, index) =>
+      `<span style="animation-delay: ${index * 0.1}s">${letter}</span>`
+    ).join('')
+
     // Fill text after specified delay
     setTimeout(() => {
       this.textTarget.classList.add('filled')
@@ -113,28 +120,3 @@ export default class extends Controller {
     })
   }
 }
-
-// Set up Turbo event listeners to track internal navigation
-document.addEventListener('turbo:before-visit', (event) => {
-  // Set a flag in session storage before navigating
-  sessionStorage.setItem('internal-navigation', 'true');
-});
-
-// Clear the flag on external navigation or page unload
-window.addEventListener('beforeunload', (event) => {
-  // Only clear if navigating away from the site
-  const activeElement = document.activeElement;
-  if (activeElement && activeElement.tagName === 'A') {
-    try {
-      const linkUrl = new URL(activeElement.href);
-      const currentUrl = new URL(window.location.href);
-
-      if (linkUrl.origin !== currentUrl.origin) {
-        sessionStorage.removeItem('internal-navigation');
-      }
-    } catch (e) {
-      // Invalid URL, clear the flag
-      sessionStorage.removeItem('internal-navigation');
-    }
-  }
-});

@@ -220,14 +220,12 @@ body {
 /* CAXITLÁN text animation */
 .viewport-overlay-text {
   @apply font-manrope text-6xl md:text-8xl font-bold tracking-wider;
-  color: transparent;
-  -webkit-text-stroke: 2px #000;
-  text-stroke: 2px #000;
+  color: rgb(59, 132, 79);
   transition: color 1.5s ease-in-out;
 }
 
 .viewport-overlay-text.filled {
-  color: #000;
+  color: rgb(80, 180, 100);
 }
 
 /* Ensure smooth animations */
@@ -236,4 +234,24 @@ body {
   .viewport-overlay-text {
     will-change: opacity, color;
   }
+}
+
+/* Wave animation for individual letters */
+.viewport-overlay-text span {
+  display: inline-block;
+  animation: wave 2s ease-in-out infinite;
+}
+
+@keyframes wave {
+  0%, 100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-30px);
+  }
+}
+
+/* Make sure the wave animation continues even when filled */
+.viewport-overlay-text.filled span {
+  animation: wave 2s ease-in-out infinite;
 }
