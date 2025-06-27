@@ -1,17 +1,25 @@
 <%# Viewport component template %>
-<div class="viewport-container" data-controller="viewport">
+<div
+  class="viewport-container"
+  data-controller="viewport-navigation"
+  data-viewport-navigation-initial-box-value="box-2"
+>
+
   <%# White overlay that fades out after 5 seconds %>
   <div
-    class="
-      fixed inset-0 bg-white z-50 opacity-100 transition-opacity duration-[2000ms]
-      ease-in-out
-    "
-    data-viewport-target="overlay"
-  ></div>
+    class="viewport-overlay"
+    data-controller="overlay"
+    data-overlay-text-fill-delay-value="3500"
+    data-overlay-fade-out-delay-value="5000"
+  >
+    <h1 class="viewport-overlay-text" data-overlay-target="text">
+      CAXITLÁN
+    </h1>
+  </div>
 
   <div
     class="viewport-canvas"
-    data-viewport-target="canvas"
+    data-viewport-navigation-target="canvas"
     style="width: <%= viewport[:width] %>px; height: <%= viewport[:height] %>px;"
   >
 
@@ -22,36 +30,43 @@
       <div
         class="viewport-box"
         id="<%= box[:id] %>"
-        data-viewport-target="box"
-        data-box-id="<%= box[:id] %>"
-        data-content-type="<%= box[:content_type] %>"
+        data-controller="viewport-box"
+        data-viewport-box-box-id-value="<%= box[:id] %>"
+        data-viewport-box-content-type-value="<%= box[:content_type] %>"
+        data-viewport-box-rotation-value="<%= box[:rotation] %>"
+        data-action="
+          click->viewport-box#click
+          mouseenter->viewport-box#mouseEnter
+          mouseleave->viewport-box#mouseLeave
+        "
         style="position: absolute; left: <%= box[:x] %>px; top: <%= box[:y] %>px; width: <%= box[:width] %>px; height: <%= box[:height] %>px; transform: rotate(<%= box[:rotation] %>deg);"
       >
 
         <div class="box-content">
           <% if box[:content_type] == 'photo' %>
             <%# Photo with lazy loading - prioritize box-2 for immediate loading %>
-            <div class="photo-placeholder">
-              <% if box[:id] == 'box-2' %>
-                <%# Load box-2 immediately since we'll center on it %>
+            <% if box[:id] == 'box-2' %>
+              <div class="photo-placeholder">
                 <img
                   src="<%= box[:url] %>"
                   alt="<%= box[:name] %>"
                   class="w-full h-full object-cover"
-                  data-loaded="true"
                 />
-              <% else %>
-                <%# All other images get lazy loaded %>
+              </div>
+            <% else %>
+              <div
+                class="photo-placeholder"
+                data-controller="lazy-image"
+                data-lazy-image-src-value="<%= box[:url] %>"
+              >
                 <img
-                  data-src="<%= box[:url] %>"
                   src="data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMzAwIiBoZWlnaHQ9IjIwMCIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48cmVjdCB3aWR0aD0iMzAwIiBoZWlnaHQ9IjIwMCIgZmlsbD0iI2YwZjBmMCIvPjx0ZXh0IHg9IjUwJSIgeT0iNTAlIiBmb250LXNpemU9IjE2IiBmb250LWZhbWlseT0ic2Fucy1zZXJpZiIgZmlsbD0iI2MwYzBjMCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZHk9Ii4zZW0iPkxvYWRpbmcuLi48L3RleHQ+PC9zdmc+"
                   alt="<%= box[:name] %>"
                   class="w-full h-full object-cover"
-                  data-lazy="true"
                   loading="lazy"
                 />
-              <% end %>
-            </div>
+              </div>
+            <% end %>
           <% elsif box[:content_type] == 'text' %>
             <div class="text-content">
               <h3><%= box[:name] %></h3>

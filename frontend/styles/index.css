@@ -193,3 +193,35 @@ body {
     image-rendering: crisp-edges;
   }
 }
+
+/* Viewport overlay styles */
+.viewport-overlay {
+  @apply fixed inset-0 bg-white z-50 flex items-center justify-center;
+  opacity: 1;
+  transition: opacity 2s ease-in-out;
+}
+
+.viewport-overlay.fade-out {
+  opacity: 0;
+}
+
+/* CAXITLÁN text animation */
+.viewport-overlay-text {
+  @apply font-manrope text-6xl md:text-8xl font-bold tracking-wider;
+  color: transparent;
+  -webkit-text-stroke: 2px #000;
+  text-stroke: 2px #000;
+  transition: color 1.5s ease-in-out;
+}
+
+.viewport-overlay-text.filled {
+  color: #000;
+}
+
+/* Ensure smooth animations */
+@media (prefers-reduced-motion: no-preference) {
+  .viewport-overlay,
+  .viewport-overlay-text {
+    will-change: opacity, color;
+  }
+}
