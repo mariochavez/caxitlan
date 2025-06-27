@@ -7,10 +7,12 @@ export default class extends Controller {
   }
 
   connect() {
+    const internalNavigation = sessionStorage.getItem('internal-navigation');
+
     // Check if we have a saved position
     const savedPosition = this.getSavedScrollPosition();
 
-    if (savedPosition) {
+    if (savedPosition && internalNavigation == "true") {
       // Always restore saved position if it exists
       this.element.scrollLeft = savedPosition.left;
       this.element.scrollTop = savedPosition.top;
