@@ -208,7 +208,7 @@ body {
 
 /* Viewport overlay styles */
 .viewport-overlay {
-  @apply fixed inset-0 bg-white z-50 flex items-center justify-center;
+  @apply fixed inset-0 bg-white z-50 flex items-center justify-center flex-col;
   opacity: 1;
   transition: opacity 2s ease-in-out;
 }
