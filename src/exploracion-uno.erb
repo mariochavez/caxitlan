@@ -1,0 +1,18 @@
+---
+layout: exploration
+title: "Exploración Uno| Caxitlán"
+body_class: about-page bg-white
+image: /images/caxitlan-cover.jpg
+---
+
+<% 8.times do |i| %>
+  <div
+    data-scroll-highlight-target="item"
+    class="
+      flex-none h-full <%= i.even? ? 'aspect-[4/5]' : 'aspect-[5/4]' %> bg-white rounded-lg
+      shadow-md flex items-center justify-center snap-center
+    "
+  >
+    <span class="text-xl sm:text-2xl font-bold text-gray-700"><%= i + 1 %></span>
+  </div>
+<% end %>

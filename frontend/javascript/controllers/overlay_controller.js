@@ -1,4 +1,3 @@
-// frontend/javascript/controllers/overlay_controller.js
 import { Controller } from "@hotwired/stimulus"
 
 export default class extends Controller {
@@ -7,7 +6,8 @@ export default class extends Controller {
     textFillDelay: { type: Number, default: 3500 },
     minDisplayTime: { type: Number, default: 3000 },
     fadeOutDuration: { type: Number, default: 2000 },
-    skipForInternalNavigation: { type: Boolean, default: true }
+    skipForInternalNavigation: { type: Boolean, default: true },
+    autoFadeOutDelay: { type: Number, default: 5000 }
   }
 
   connect() {
@@ -30,10 +30,21 @@ export default class extends Controller {
     // Listen for content loaded event
     this.handleContentLoaded = this.handleContentLoaded.bind(this)
     document.addEventListener('viewport:content-ready', this.handleContentLoaded)
+
+    // Set up auto fade-out timeout as a fallback
+    this.autoFadeOutTimeout = setTimeout(() => {
+      console.log('Auto fade-out triggered after timeout')
+      this.handleContentLoaded({ detail: { source: 'timeout' } })
+    }, this.autoFadeOutDelayValue)
   }
 
   disconnect() {
     document.removeEventListener('viewport:content-ready', this.handleContentLoaded)
+
+    // Clear the timeout if it hasn't fired yet
+    if (this.autoFadeOutTimeout) {
+      clearTimeout(this.autoFadeOutTimeout)
+    }
   }
 
   shouldSkipAnimation() {
@@ -95,9 +106,25 @@ export default class extends Controller {
   }
 
   handleContentLoaded(event) {
+    // Prevent multiple fade-outs
+    if (this.fadeOutStarted) return
+    this.fadeOutStarted = true
+
+    // Clear the auto fade-out timeout since we received the event
+    if (this.autoFadeOutTimeout) {
+      clearTimeout(this.autoFadeOutTimeout)
+    }
+
     // Calculate how long we've been displaying
     const displayTime = Date.now() - this.startTime;
     const remainingMinTime = Math.max(0, this.minDisplayTimeValue - displayTime);
+
+    // Log the source of the fade-out trigger
+    if (event.detail && event.detail.source === 'timeout') {
+      console.log('Overlay fading out due to timeout')
+    } else {
+      console.log('Overlay fading out due to content-ready event')
+    }
 
     // Ensure we show for at least the minimum time
     setTimeout(() => {

@@ -1,0 +1,85 @@
+---
+layout: default
+---
+
+<div
+  data-controller="fade-in"
+  class="min-h-screen h-dvh bg-[rgb(247,247,247)] flex items-center"
+>
+  <!-- Project Title - Hidden on mobile, centered -->
+  <h1
+    class="
+      hidden md:block absolute top-6 left-1/2 transform -translate-x-1/2 text-4xl
+      font-manrope font-bold text-gray-700 tracking-[0.25rem]
+    "
+  >
+    CAXITLÁN
+  </h1>
+
+  <div
+    data-fade-in-target="content"
+    data-controller="scroll-highlight"
+    data-scroll-highlight-active-class="opacity-100"
+    data-scroll-highlight-inactive-class="opacity-30 transition-opacity duration-300"
+    class="
+      bg-white h-full md:h-4/5 w-full overflow-x-auto scrollbar-hide snap-x
+      snap-mandatory scroll-smooth focus:outline-none focus:ring-2 focus:ring-white/50
+    "
+  >
+    <div class="flex gap-4 sm:gap-6 md:gap-48 p-2 sm:p-4 h-full">
+      <!-- Spacer to allow first item to center -->
+      <div class="flex-none w-[calc(50%-2rem)]"></div>
+      <%= yield %>
+      <!-- Spacer to allow last item to center -->
+      <div class="flex-none w-[calc(50%-2rem)]"></div>
+    </div>
+  </div>
+  <div
+    class="
+      absolute bottom-4 left-1/2 transform -translate-x-1/2 text-gray-700 text-sm
+      text-center
+    "
+  >
+    <span class="hidden md:inline text-gray-700">Haz clic para enfocar •
+    </span>
+    <span class="text-gray-700">Usa las flechas ← → para navegar</span>
+  </div>
+
+  <div
+    class="
+      fixed top-6 right-8 z-50 opacity-75 hover:opacity-100 transition duration-300
+    "
+  >
+    <a href="/" class="text-gray-700">
+      <svg
+        xmlns="http://www.w3.org/2000/svg"
+        width="24"
+        height="24"
+        viewBox="0 0 24 24"
+        fill="none"
+        stroke="currentColor"
+        stroke-width="2"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+        class="size-10"
+      ><circle cx="12" cy="12" r="10"/><path d="m15 9-6 6"/><path d="m9 9 6 6"/></svg>
+    </a>
+  </div>
+</div>
+
+<footer
+  class="
+    fixed bottom-4 right-4 z-50 bg-white bg-opacity-80 p-2 rounded shadow text-xs
+  "
+>
+  ©
+  <%= Time.now.year %>
+  <a
+    href="https://foto.mariochavez.io"
+    class="
+      text-gray-800 hover:text-gray-600 no-underline hover:underline
+      hover:underline-offset-4 z-40
+    "
+    target="_blank"
+  >Mario Alberto Chávez Cárdenas</a>
+</footer>
