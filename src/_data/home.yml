@@ -16,6 +16,7 @@ boxes:
     rotation: 0
     content_type: "photo"
     url: "/images/caxitlán-39.webp"
+    link: "/exploracion-uno"
 
   - id: "box-2"
     name: "Caxitlán"
@@ -26,6 +27,7 @@ boxes:
     rotation: 0
     content_type: "photo"
     url: "/images/caxitlán-51.webp"
+    link: "/exploracion-dos"
 
   - id: "box-3"
     name: "Frame 3"
@@ -36,6 +38,7 @@ boxes:
     rotation: 0
     content_type: "photo"
     url: "/images/caxitlán-49.webp"
+    link: "/exploracion-tres"
 
   - id: "box-4"
     name: "Caxitlán"
@@ -46,6 +49,7 @@ boxes:
     rotation: 0
     content_type: "photo"
     url: "/images/caxitlán-61.webp"
+    link: "/exploracion-cuatro"
 
   - id: "box-5"
     name: "Caxitlán"
@@ -56,6 +60,7 @@ boxes:
     rotation: 0
     content_type: "photo"
     url: "/images/caxitlán-87.webp"
+    link: "/exploracion-cinco"
 
   - id: "box-6"
     name: "Caxitlán"
@@ -66,6 +71,7 @@ boxes:
     rotation: 0
     content_type: "photo"
     url: "/images/caxitlán-9.webp"
+    link: "/exploracion-seis"
 
   - id: "box-7"
     name: "Caxitlán"
@@ -76,6 +82,7 @@ boxes:
     rotation: 0
     content_type: "photo"
     url: "/images/caxitlán-98.webp"
+    link: "/exploracion-siete"
 
   - id: "box-8"
     name: "Caxitlán"
@@ -86,6 +93,7 @@ boxes:
     rotation: 0
     content_type: "photo"
     url: "/images/caxitlán-12.webp"
+    link: "/exploracion-ocho"
 
   - id: "box-9"
     name: "Caxitlán"
@@ -96,6 +104,7 @@ boxes:
     rotation: 0
     content_type: "photo"
     url: "/images/caxitlán-18.webp"
+    link: "/exploracion-nueve"
 
   - id: "box-10"
     name: "Caxitlán"
@@ -106,3 +115,4 @@ boxes:
     rotation: 0
     content_type: "photo"
     url: "/images/caxitlán-126.webp"
+    link: "/exploracion-diez"

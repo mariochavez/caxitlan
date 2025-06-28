@@ -72,26 +72,22 @@
           <% if box[:content_type] == 'photo' %>
             <%# Photo with lazy loading - prioritize box-2 for immediate loading %>
             <% if box[:id] == 'box-2' %>
-              <div class="photo-placeholder">
+              <%= link_to box[:link], class: "photo-placeholder" do %>
                 <img
                   src="<%= box[:url] %>"
                   alt="<%= box[:name] %>"
                   class="w-full h-full object-cover"
                 />
-              </div>
+              <% end %>
             <% else %>
-              <div
-                class="photo-placeholder"
-                data-controller="lazy-image"
-                data-lazy-image-src-value="<%= box[:url] %>"
-              >
+              <%= link_to box[:link], class: "photo-placeholder", data: {controller: "lazy-image", lazy_image_src_value:  box[:url] } do %>
                 <img
                   src="data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMzAwIiBoZWlnaHQ9IjIwMCIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48cmVjdCB3aWR0aD0iMzAwIiBoZWlnaHQ9IjIwMCIgZmlsbD0iI2YwZjBmMCIvPjx0ZXh0IHg9IjUwJSIgeT0iNTAlIiBmb250LXNpemU9IjE2IiBmb250LWZhbWlseT0ic2Fucy1zZXJpZiIgZmlsbD0iI2MwYzBjMCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZHk9Ii4zZW0iPkxvYWRpbmcuLi48L3RleHQ+PC9zdmc+"
                   alt="<%= box[:name] %>"
                   class="w-full h-full object-cover"
                   loading="lazy"
                 />
-              </div>
+              <% end %>
             <% end %>
           <% elsif box[:content_type] == 'text' %>
             <div class="text-content">
