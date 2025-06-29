@@ -28,18 +28,17 @@ export default class extends Controller {
     this.animateText()
 
     // Listen for content loaded event
-    this.handleContentLoaded = this.handleContentLoaded.bind(this)
-    document.addEventListener('viewport:content-ready', this.handleContentLoaded)
+    this.handleContentLoadedEvent = this.handleContentLoaded.bind(this)
+    document.addEventListener('viewport:content-ready', this.handleContentLoadedEvent)
 
     // Set up auto fade-out timeout as a fallback
     this.autoFadeOutTimeout = setTimeout(() => {
-      console.log('Auto fade-out triggered after timeout')
       this.handleContentLoaded({ detail: { source: 'timeout' } })
     }, this.autoFadeOutDelayValue)
   }
 
   disconnect() {
-    document.removeEventListener('viewport:content-ready', this.handleContentLoaded)
+    document.removeEventListener('viewport:content-ready', this.handleContentLoadedEvent)
 
     // Clear the timeout if it hasn't fired yet
     if (this.autoFadeOutTimeout) {
@@ -48,32 +47,15 @@ export default class extends Controller {
   }
 
   shouldSkipAnimation() {
-    // Method 1: Check Turbo visit type
-    // Turbo adds data attributes during navigation
-    const turboVisitAction = document.documentElement.getAttribute('data-turbo-visit-action');
-    if (turboVisitAction === 'advance' || turboVisitAction === 'restore') {
-      // This is internal Turbo navigation
-      return true;
-    }
-
-    // Method 2: Check if this is a Turbo cache preview
-    if (document.documentElement.hasAttribute('data-turbo-preview')) {
-      return true;
-    }
-
-    // Method 3: Check session storage for a flag
-    // This is more reliable for detecting internal navigation
+    // Keep only the most reliable method
     const isInternalNav = sessionStorage.getItem('internal-navigation');
     if (isInternalNav === 'true') {
-      // Clear the flag
       sessionStorage.removeItem('internal-navigation');
       return true;
     }
 
-    // Method 4: Fallback to referrer check
+    // Fallback to referrer check
     const referrer = document.referrer;
-
-    // If no referrer, it's a direct visit, bookmark, or external link
     if (!referrer) {
       return false;
     }
@@ -81,11 +63,8 @@ export default class extends Controller {
     try {
       const referrerUrl = new URL(referrer);
       const currentUrl = new URL(window.location.href);
-
-      // Check if same origin
       return referrerUrl.origin === currentUrl.origin;
     } catch (e) {
-      // If URL parsing fails, assume external
       return false;
     }
   }
@@ -93,15 +72,15 @@ export default class extends Controller {
   animateText() {
     if (!this.hasTextTarget) return
 
-    // Split text into individual letters for wave animation
     const text = this.textTarget.textContent
+    // Wave animation is handled by CSS .wave-text span
     this.textTarget.innerHTML = text.split('').map((letter, index) =>
       `<span style="animation-delay: ${index * 0.1}s">${letter}</span>`
     ).join('')
 
-    // Fill text after specified delay
     setTimeout(() => {
-      this.textTarget.classList.add('filled')
+      // Use data attribute for filled state
+      this.textTarget.setAttribute('data-filled', 'true')
     }, this.textFillDelayValue)
   }
 
@@ -119,13 +98,6 @@ export default class extends Controller {
     const displayTime = Date.now() - this.startTime;
     const remainingMinTime = Math.max(0, this.minDisplayTimeValue - displayTime);
 
-    // Log the source of the fade-out trigger
-    if (event.detail && event.detail.source === 'timeout') {
-      console.log('Overlay fading out due to timeout')
-    } else {
-      console.log('Overlay fading out due to content-ready event')
-    }
-
     // Ensure we show for at least the minimum time
     setTimeout(() => {
       this.startFadeOut()
@@ -133,16 +105,13 @@ export default class extends Controller {
   }
 
   startFadeOut() {
-    // Add fade-out class to trigger the CSS transition
-    this.element.classList.add('fade-out')
+    // Simply add opacity-0 class, transition is already set
+    this.element.classList.add('opacity-0')
+    this.element.classList.remove('opacity-100')
 
-    // Remove element after fade completes
     this.element.addEventListener('transitionend', (event) => {
-      // Make sure we're listening to the opacity transition on the overlay itself
       if (event.propertyName === 'opacity' && event.target === this.element) {
         this.element.remove()
-        // Dispatch event that overlay is gone
-        this.dispatch('removed')
       }
     })
   }

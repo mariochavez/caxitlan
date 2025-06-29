@@ -1,28 +1,35 @@
 import { Controller } from "@hotwired/stimulus"
 
 export default class extends Controller {
+  static targets = ["overlay", "image", "placeholder"]
   static values = {
     src: String,
     loaded: { type: Boolean, default: false }
   }
 
   connect() {
-    if (this.loadedValue) return
-
-    // Set up intersection observer
     this.setupIntersectionObserver()
+
+    // Add context menu prevention to the overlay
+    if (this.hasOverlayTarget) {
+      this.overlayTarget.addEventListener('contextmenu', this.preventContextMenu)
+    }
   }
 
   disconnect() {
     if (this.intersectionObserver) {
       this.intersectionObserver.disconnect()
     }
+
+    if (this.hasOverlayTarget) {
+      this.overlayTarget.removeEventListener('contextmenu', this.preventContextMenu)
+    }
   }
 
   setupIntersectionObserver() {
     const options = {
-      root: null, // Use viewport as root
-      rootMargin: '50px',
+      root: null,
+      rootMargin: '100px',
       threshold: 0.01
     }
 
@@ -40,41 +47,49 @@ export default class extends Controller {
   loadImage() {
     if (this.loadedValue) return
 
-    const img = this.element.querySelector('img')
-    if (!img) return
+    const container = this.element.querySelector('div')
+    if (!container || !this.hasImageTarget) return
 
-    // Create new image to preload
     const tempImg = new Image()
 
-    // Add loading class
-    img.classList.add('loading')
+    // Add loading state
+    container.classList.add('loading')
+    if (this.hasPlaceholderTarget) {
+      this.placeholderTarget.setAttribute('data-loading', 'true')
+    }
 
     tempImg.onload = () => {
-      // Fade transition
-      img.style.transition = 'opacity 0.3s ease-in-out'
-      img.style.opacity = '0'
+      container.classList.remove('loading')
 
-      setTimeout(() => {
-        img.src = this.srcValue
-        img.style.opacity = '1'
-        img.classList.remove('loading')
-        this.loadedValue = true
+      // Update placeholder state
+      if (this.hasPlaceholderTarget) {
+        this.placeholderTarget.removeAttribute('data-loading')
+        this.placeholderTarget.setAttribute('data-loaded', 'true')
+      }
 
-        // Stop observing
-        this.intersectionObserver.disconnect()
+      // Fade in image
+      this.imageTarget.src = this.srcValue
+      this.imageTarget.classList.remove('opacity-0')
+      this.imageTarget.classList.add('opacity-100')
 
-        // Dispatch loaded event
-        this.dispatch('loaded', { bubbles: true })
-      }, 50)
+      this.loadedValue = true
+      this.intersectionObserver.disconnect()
+      this.dispatch('loaded', { bubbles: true })
     }
 
     tempImg.onerror = () => {
       console.warn(`Failed to load image: ${this.srcValue}`)
-      img.classList.remove('loading')
-      this.dispatch('error', { detail: { src: this.srcValue } })
+      container.classList.remove('loading')
+      if (this.hasPlaceholderTarget) {
+        this.placeholderTarget.removeAttribute('data-loading')
+      }
     }
 
-    // Start loading
     tempImg.src = this.srcValue
+  }
+
+  preventContextMenu(event) {
+    event.preventDefault()
+    return false
   }
 }

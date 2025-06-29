@@ -4,6 +4,10 @@ layout: default
 
 <div
   data-controller="fade-in"
+  data-fade-in-target="content"
+  data-controller="scroll-highlight"
+  data-scroll-highlight-active-class="opacity-100"
+  data-scroll-highlight-inactive-class="opacity-30 transition-opacity duration-300"
   class="min-h-screen h-dvh bg-[rgb(247,247,247)] flex items-center"
 >
   <!-- Project Title - Hidden on mobile, centered -->
@@ -17,10 +21,6 @@ layout: default
   </h1>
 
   <div
-    data-fade-in-target="content"
-    data-controller="scroll-highlight"
-    data-scroll-highlight-active-class="opacity-100"
-    data-scroll-highlight-inactive-class="opacity-30 transition-opacity duration-300"
     class="
       bg-white h-full md:h-4/5 w-full overflow-x-auto scrollbar-hide snap-x
       snap-mandatory scroll-smooth focus:outline-none focus:ring-2 focus:ring-white/50

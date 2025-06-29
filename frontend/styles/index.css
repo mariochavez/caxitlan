@@ -1,6 +1,6 @@
 @import "../fonts/fonts.css";
 
-@import "tailwindcss" source("../../src");
+@import "tailwindcss" source("../../src") source("../javascript/controllers/");
 @plugin "@tailwindcss/typography";
 
 @theme {
@@ -12,257 +12,101 @@ body {
   @apply font-sora;
 }
 
-/* Hide scrollbar for Chrome, Safari and Opera */
-.scrollbar-hide::-webkit-scrollbar {
-  display: none;
-}
-
-/* Hide scrollbar for IE, Edge and Firefox */
-.scrollbar-hide {
-  -ms-overflow-style: none;  /* IE and Edge */
-  scrollbar-width: none;  /* Firefox */
-}
-
-/* Viewport container styles */
-.viewport-container {
-  @apply relative w-full h-screen overflow-auto;
-  
-  /* Hide scrollbars but keep functionality */
+/* Custom utility for hiding scrollbars */
+@utility scrollbar-hide {
   scrollbar-width: none;
   -ms-overflow-style: none;
-  
-  /* Performance optimizations */
-  -webkit-overflow-scrolling: touch;
-  overscroll-behavior: contain;
   
   &::-webkit-scrollbar {
     display: none;
   }
-
-  visibility: hidden;
 }
 
-.viewport-container[data-viewport-navigation-ready] {
-  visibility: visible;
+/* Viewport container - minimal styles that can't be inline */
+.viewport-container {
+  -webkit-overflow-scrolling: touch;
+  overscroll-behavior: contain;
 }
 
-/* For Turbo cache - maintain scroll position */
-.turbo-progress-bar {
-  /* Ensure progress bar is above viewport overlay */
-  z-index: 60;
-}
-
-/* Viewport canvas - the large scrollable area */
+/* Viewport canvas - prevent drag */
 .viewport-canvas {
-  @apply relative;
-  min-width: 4964px;
-  min-height: 2690px;
-  
-  /* Prevent image drag ghost */
   -webkit-user-drag: none;
-  -khtml-user-drag: none;
-  -moz-user-drag: none;
-  -o-user-drag: none;
   user-drag: none;
 }
 
-/* SVG background */
-.viewport-background {
-  @apply absolute top-0 left-0 w-full h-full;
-  z-index: 0;
+/* Image protection styles */
+.no-drag {
+  -webkit-user-select: none;
+  -webkit-user-drag: none;
+  user-select: none;
+  user-drag: none;
 }
 
-/* Box styles - matching SVG shadow specs */
-.viewport-box {
-  @apply absolute bg-white overflow-hidden transition-all duration-300 ease-out;
-  z-index: 1;
-  border-radius: 10px; /* Matching SVG rx="10" */
-  background-color: #D8D8D8; /* Matching SVG fill */
-  
-  /* Shadow matching SVG filter: offset dx="5" dy="4", blur="7.5", opacity="0.254807692" */
-  box-shadow: 5px 4px 15px rgba(0, 0, 0, 0.255);
-  
-  &:hover {
-    transform: scale(1.02);
-    box-shadow: 5px 4px 20px rgba(0, 0, 0, 0.35);
-  }
-}
-
-/* Box content styles */
-.box-content {
-  @apply w-full h-full;
-  
-  h3 {
-    @apply text-xl font-bold mb-4 text-gray-800;
-  }
-  
-  p {
-    @apply text-gray-600;
-  }
-}
-
-/* Photo placeholder and image styles */
-.photo-placeholder {
-  @apply w-full h-full flex items-center justify-center bg-gray-100 rounded relative overflow-hidden;
-  
-  img {
-    @apply w-full h-full object-cover transition-opacity duration-300;
-    
-    /* Lazy loading states */
-    &[data-lazy="true"] {
-      @apply bg-gray-200;
-    }
-    
-    &.loading {
-      @apply opacity-75;
-      
-      /* Loading animation */
-      &::after {
-        content: '';
-        @apply absolute top-0 left-0 w-full h-full;
-        background: linear-gradient(
-          90deg,
-          transparent,
-          rgba(255, 255, 255, 0.4),
-          transparent
-        );
-        transform: translateX(-100%);
-        animation: loading-shimmer 1.5s infinite;
-      }
-    }
-  }
-  
-  h3 {
-    @apply text-center text-gray-500;
-  }
+/* Turbo progress bar z-index */
+.turbo-progress-bar {
+  z-index: 60;
 }
 
 /* Loading shimmer animation */
-@keyframes loading-shimmer {
-  0% {
-    transform: translateX(-100%);
+.loading-shimmer {
+  @apply hidden;
+}
+
+.loading .loading-shimmer {
+  @apply block;
+  background: linear-gradient(
+    90deg,
+    transparent,
+    rgba(255, 255, 255, 0.4),
+    transparent
+  );
+  animation: shimmer 1.5s infinite;
+}
+
+/* Wave animation for overlay text */
+.wave-text span {
+  @apply inline-block;
+  animation: wave 2s ease-in-out infinite;
+}
+
+/* Keyframe animations */
+@keyframes shimmer {
+  0% { transform: translateX(-100%); }
+  100% { transform: translateX(100%); }
+}
+
+@keyframes wave {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-30px); }
+}
+
+/* Performance optimizations */
+@media (prefers-reduced-motion: no-preference) {
+  .viewport-container * {
+    will-change: transform;
   }
-  100% {
-    transform: translateX(100%);
-  }
 }
 
-/* Text content */
-.text-content {
-  @apply prose prose-sm max-w-none;
-}
-
-/* Mixed content */
-.mixed-content {
-  @apply flex flex-col h-full;
-  
-  .photo-area {
-    @apply flex-1 bg-gray-100 rounded mb-4;
-    min-height: 200px;
-  }
-}
-
-/* Performance optimizations for smooth scrolling */
-.viewport-container * {
-  /* Enable hardware acceleration for smooth transforms */
-  will-change: transform;
-  /* transform: translateZ(0); */
-}
-
-/* Reduce motion for users who prefer it */
+/* Reduced motion support */
 @media (prefers-reduced-motion: reduce) {
   .viewport-container {
     scroll-behavior: auto !important;
   }
   
-  .viewport-box {
+  .viewport-box,
+  .lazy-image img {
     transition: none !important;
   }
   
-  .photo-placeholder img {
-    transition: none !important;
-  }
-  
-  @keyframes loading-shimmer {
-    0%, 100% {
-      transform: translateX(-100%);
-    }
+  .wave-text span {
+    animation: none !important;
   }
 }
 
-/* Focus states for accessibility */
-.viewport-box:focus-visible {
-  @apply outline-2 outline-blue-500 outline-offset-2;
-}
-
-/* Responsive adjustments */
-@media (max-width: 768px) {
-  .viewport-box {
-    /* Keep boxes readable on mobile */
-    min-width: 200px;
-    min-height: 150px;
-  }
-  
-  /* Adjust touch targets for mobile */
-  .viewport-container {
-    touch-action: pan-x pan-y;
-  }
-}
-
-/* High DPI display optimizations */
+/* High DPI optimizations */
 @media (-webkit-min-device-pixel-ratio: 2), (min-resolution: 192dpi) {
-  .photo-placeholder img {
+  .lazy-image img {
     image-rendering: -webkit-optimize-contrast;
     image-rendering: crisp-edges;
   }
-}
-
-/* Viewport overlay styles */
-.viewport-overlay {
-  @apply fixed inset-0 bg-white z-50 flex items-center justify-center flex-col;
-  opacity: 1;
-  transition: opacity 2s ease-in-out;
-}
-
-.viewport-overlay.fade-out {
-  opacity: 0;
-}
-
-/* CAXITLÁN text animation */
-.viewport-overlay-text {
-  @apply font-manrope text-6xl md:text-8xl font-bold tracking-wider;
-  color: rgb(59, 132, 79);
-  transition: color 1.5s ease-in-out;
-}
-
-.viewport-overlay-text.filled {
-  color: rgb(80, 180, 100);
-}
-
-/* Ensure smooth animations */
-@media (prefers-reduced-motion: no-preference) {
-  .viewport-overlay,
-  .viewport-overlay-text {
-    will-change: opacity, color;
-  }
-}
-
-/* Wave animation for individual letters */
-.viewport-overlay-text span {
-  display: inline-block;
-  animation: wave 2s ease-in-out infinite;
-}
-
-@keyframes wave {
-  0%, 100% {
-    transform: translateY(0);
-  }
-  50% {
-    transform: translateY(-30px);
-  }
-}
-
-/* Make sure the wave animation continues even when filled */
-.viewport-overlay-text.filled span {
-  animation: wave 2s ease-in-out infinite;
 }
