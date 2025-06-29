@@ -22,18 +22,24 @@
   >
     <h1
       class="
-        font-manrope text-6xl md:text-8xl font-bold tracking-wider text-green-800
-        transition-colors duration-[2.5s] ease-in-out wave-text
-        data-[filled]:text-green-600
+        font-manrope text-4xl sm:text-5xl md:text-6xl lg:text-7xl xl:text-8xl font-bold
+        tracking-[0.3rem] sm:tracking-[0.5rem] md:tracking-[0.7rem] lg:tracking-[0.9rem]
+        xl:tracking-[1.1rem] text-green-800 transition-colors duration-[2.5s]
+        ease-in-out wave-text data-[filled]:text-green-600
       "
       data-overlay-target="text"
     >
       CAXITLÁN
     </h1>
     <div class="px-4 py-3">
-      <div class="flex items-center justify-center gap-3 max-w-screen-md mx-auto">
+      <div
+        class="
+          flex flex-col sm:flex-row items-center justify-center gap-2 sm:gap-3
+          max-w-screen-md mx-auto
+        "
+      >
         <svg
-          class="w-6 h-6 flex-shrink-0 text-gray-500"
+          class="w-8 h-8 sm:w-6 sm:h-6 flex-shrink-0 text-gray-500"
           xmlns="http://www.w3.org/2000/svg"
           width="24"
           height="24"
@@ -48,9 +54,14 @@
           <line x1="8" y1="21" x2="16" y2="21"></line>
           <line x1="12" y1="15" x2="12" y2="21"></line>
         </svg>
-        <p class="text-sm text-center leading-relaxed font-light text-gray-500 m-0">
+        <p
+          class="
+            text-xs sm:text-sm text-center leading-relaxed font-light text-gray-500 m-0
+          "
+        >
           Caxitlán está optimizado para tablets y computadoras.
-          <br/>Disfruta la experiencia completa en una pantalla más grande.
+          <br class="sm:hidden"/>
+          <span class="sm:block">Disfruta la experiencia completa en una pantalla más grande.</span>
         </p>
       </div>
     </div>
@@ -147,7 +158,8 @@
     <div class="absolute" style="left: 2700px; top: 1400px;">
       <h1
         class="
-          font-manrope text-8xl font-extrabold tracking-wider text-white uppercase m-0 p-0
+          font-manrope text-6xl md:text-7xl lg:text-8xl font-extrabold tracking-[0.7rem]
+          md:tracking-[0.9rem] lg:tracking-[1.1rem] text-white uppercase m-0 p-0
           whitespace-nowrap
         "
       >

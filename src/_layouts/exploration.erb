@@ -10,11 +10,11 @@ layout: default
   data-scroll-highlight-inactive-class="opacity-30 transition-opacity duration-300"
   class="min-h-screen h-dvh bg-[rgb(247,247,247)] flex items-center"
 >
-  <!-- Project Title - Hidden on mobile, centered -->
   <h1
     class="
-      hidden md:block absolute top-6 left-1/2 transform -translate-x-1/2 text-4xl
-      font-manrope font-bold text-gray-700 tracking-[0.25rem]
+      hidden md:block absolute top-4 md:top-6 left-1/2 transform -translate-x-1/2
+      text-2xl md:text-3xl lg:text-4xl font-manrope font-bold text-gray-700
+      tracking-[0.15rem] md:tracking-[0.2rem] lg:tracking-[0.25rem]
     "
   >
     CAXITLÁN
@@ -36,8 +36,8 @@ layout: default
   </div>
   <div
     class="
-      absolute bottom-4 left-1/2 transform -translate-x-1/2 text-gray-700 text-sm
-      text-center
+      absolute hidden sm:block sm:bottom-10 left-1/2 transform -translate-x-1/2
+      text-gray-700 text-xs sm:text-sm text-center
     "
   >
     <span class="hidden md:inline text-gray-700">Haz clic para enfocar •
@@ -47,7 +47,8 @@ layout: default
 
   <div
     class="
-      fixed top-6 right-8 z-50 opacity-75 hover:opacity-100 transition duration-300
+      fixed top-4 right-4 sm:top-6 sm:right-6 md:top-8 md:right-8 z-50 opacity-75
+      hover:opacity-100 transition duration-300
     "
   >
     <a href="/" class="text-gray-700">
@@ -61,15 +62,20 @@ layout: default
         stroke-width="2"
         stroke-linecap="round"
         stroke-linejoin="round"
-        class="size-10"
-      ><circle cx="12" cy="12" r="10"/><path d="m15 9-6 6"/><path d="m9 9 6 6"/></svg>
+        class="size-8 sm:size-9 md:size-10"
+      >
+        <circle cx="12" cy="12" r="10"/>
+        <path d="m15 9-6 6"/>
+        <path d="m9 9 6 6"/>
+      </svg>
     </a>
   </div>
 </div>
 
 <footer
   class="
-    fixed bottom-4 right-4 z-50 bg-white bg-opacity-80 p-2 rounded shadow text-xs
+    fixed bottom-2 right-2 sm:bottom-4 sm:right-4 z-50 bg-white bg-opacity-80 p-1.5
+    sm:p-2 rounded shadow text-[10px] sm:text-xs
   "
 >
   ©
