@@ -1,0 +1,43 @@
+<%= link_to @box[:link], class: "w-full h-full flex items-center justify-center bg-gray-100 rounded relative overflow-hidden" do %>
+  <% if @lazy_load %>
+    <div
+      class="relative w-full h-full bg-gray-200"
+      data-controller="lazy-image"
+      data-lazy-image-src-value="<%= @box[:url] %>"
+    >
+      <!-- Lucide image icon placeholder -->
+      <div
+        class="
+          absolute inset-0 flex items-center justify-center transition-opacity
+          duration-500 data-[loading]:opacity-100 data-[loaded]:opacity-0
+        "
+        data-lazy-image-target="placeholder"
+      >
+        <%= render ImagePlaceholderIcon.new %>
+      </div>
+      <!-- Actual image -->
+      <img
+        alt="<%= @box[:name] %>"
+        class="
+          w-full h-full object-cover opacity-0 transition-opacity duration-[2s] ease-out
+          absolute inset-0 select-none no-drag
+        "
+        loading="lazy"
+        data-lazy-image-target="image"
+      />
+      <!-- Shimmer effect overlay -->
+      <div class="loading-shimmer absolute inset-0 pointer-events-none"></div>
+      <!-- Transparent overlay -->
+      <div class="absolute inset-0 z-10" data-lazy-image-target="overlay"></div>
+    </div>
+  <% else %>
+    <div class="relative w-full h-full">
+      <img
+        src="<%= @box[:url] %>"
+        alt="<%= @box[:name] %>"
+        class="w-full h-full object-cover select-none no-drag"
+      />
+      <div class="absolute inset-0 z-10" oncontextmenu="return false;"></div>
+    </div>
+  <% end %>
+<% end %>

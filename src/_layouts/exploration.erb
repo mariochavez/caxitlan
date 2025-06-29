@@ -10,15 +10,13 @@ layout: default
   data-scroll-highlight-inactive-class="opacity-30 transition-opacity duration-300"
   class="min-h-screen h-dvh bg-[rgb(247,247,247)] flex items-center"
 >
-  <h1
+  <div
     class="
       hidden md:block absolute top-4 md:top-6 left-1/2 transform -translate-x-1/2
-      text-2xl md:text-3xl lg:text-4xl font-manrope font-bold text-gray-700
-      tracking-[0.15rem] md:tracking-[0.2rem] lg:tracking-[0.25rem]
     "
   >
-    CAXITLÁN
-  </h1>
+    <%= render ProjectTitle.new(size: "small") %>
+  </div>
 
   <div
     class="
@@ -45,47 +43,7 @@ layout: default
     <span class="text-gray-700">Usa las flechas ← → para navegar</span>
   </div>
 
-  <div
-    class="
-      fixed top-4 right-4 sm:top-6 sm:right-6 md:top-8 md:right-8 z-50 opacity-75
-      hover:opacity-100 transition duration-300
-    "
-  >
-    <a href="/" class="text-gray-700">
-      <svg
-        xmlns="http://www.w3.org/2000/svg"
-        width="24"
-        height="24"
-        viewBox="0 0 24 24"
-        fill="none"
-        stroke="currentColor"
-        stroke-width="2"
-        stroke-linecap="round"
-        stroke-linejoin="round"
-        class="size-8 sm:size-9 md:size-10"
-      >
-        <circle cx="12" cy="12" r="10"/>
-        <path d="m15 9-6 6"/>
-        <path d="m9 9 6 6"/>
-      </svg>
-    </a>
-  </div>
+  <%= render BackButton.new %>
 </div>
 
-<footer
-  class="
-    fixed bottom-2 right-2 sm:bottom-4 sm:right-4 z-50 bg-white bg-opacity-80 p-1.5
-    sm:p-2 rounded shadow text-[10px] sm:text-xs
-  "
->
-  ©
-  <%= Time.now.year %>
-  <a
-    href="https://foto.mariochavez.io"
-    class="
-      text-gray-800 hover:text-gray-600 no-underline hover:underline
-      hover:underline-offset-4 z-40
-    "
-    target="_blank"
-  >Mario Alberto Chávez Cárdenas</a>
-</footer>
+<%= render FooterCredit.new %>
