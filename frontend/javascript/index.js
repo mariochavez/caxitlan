@@ -33,17 +33,16 @@ Object.entries(controllers).forEach(([filename, controller]) => {
   }
 })
 
-// Fix HTTP URLs in production
-if (window.location.protocol === 'https:') {
-  document.addEventListener('turbo:before-fetch-request', (event) => {
-    console.log(event.detail)
-    const url = new URL(event.detail.url.href);
-    if (url.protocol === 'http:' && url.hostname === window.location.hostname) {
-      url.protocol = 'https:';
-      event.detail.fetchOptions.url = url.toString();
-    }
-  });
-}
+// Configure Turbo to avoid CORS issues
+document.addEventListener("turbo:before-fetch-request", (event) => {
+  // Remove any headers that might trigger CORS preflight
+  if (event.detail.fetchOptions.headers) {
+    delete event.detail.fetchOptions.headers["X-Sec-Purpose"];
+  }
+
+  // Ensure credentials are not sent
+  event.detail.fetchOptions.credentials = 'same-origin';
+});
 
 // Set up Turbo event listeners to track internal navigation
 document.addEventListener('turbo:before-visit', (event) => {
