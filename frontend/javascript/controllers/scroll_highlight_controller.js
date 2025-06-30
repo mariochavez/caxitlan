@@ -1,10 +1,19 @@
 import { Controller } from "@hotwired/stimulus"
 
 export default class extends Controller {
-  static targets = ["item"]
+  static targets = ["item", "scrollContainer"]
   static classes = ["active", "inactive"]
 
   connect() {
+    // Find the scrollable container - if we have a target, use it, otherwise look for the scrollable child
+    this.scrollContainer = this.hasScrollContainerTarget
+      ? this.scrollContainerTarget
+      : this.element.querySelector('.overflow-x-auto, .overflow-y-auto, [class*="overflow-"]');
+
+    if (!this.scrollContainer) {
+      this.scrollContainer = this.element;
+    }
+
     // Set initial state for all items
     this.itemTargets.forEach(item => {
       if (this.hasInactiveClass) {
@@ -19,12 +28,12 @@ export default class extends Controller {
     this.handleScrollHandler = this.throttle(this.updateOpacity.bind(this), 50)
     this.handleKeydownHandler = this.handleKeydown.bind(this)
 
-    // Add event listeners
-    this.element.addEventListener('scroll', this.handleScrollHandler)
-    this.element.addEventListener('keydown', this.handleKeydownHandler)
+    // Add event listeners to the correct scrollable element
+    this.scrollContainer.addEventListener('scroll', this.handleScrollHandler)
+    this.scrollContainer.addEventListener('keydown', this.handleKeydownHandler)
 
     // Make the container focusable
-    this.element.setAttribute('tabindex', '0')
+    this.scrollContainer.setAttribute('tabindex', '0')
 
     // Initial update
     setTimeout(() => {
@@ -33,8 +42,10 @@ export default class extends Controller {
   }
 
   disconnect() {
-    this.element.removeEventListener('scroll', this.handleScrollHandler)
-    this.element.removeEventListener('keydown', this.handleKeydownHandler)
+    if (this.scrollContainer) {
+      this.scrollContainer.removeEventListener('scroll', this.handleScrollHandler)
+      this.scrollContainer.removeEventListener('keydown', this.handleKeydownHandler)
+    }
   }
 
   handleKeydown(event) {
@@ -67,14 +78,6 @@ export default class extends Controller {
   scrollToItem(index) {
     const item = this.itemTargets[index]
     if (item) {
-      this.itemTargets.forEach((itm) => {
-        itm.classList.remove(this.activeClass)
-        itm.classList.add(this.inactiveClass)
-      });
-
-      item.classList.remove(this.inactiveClass)
-      item.classList.add(this.activeClass)
-
       item.scrollIntoView({
         behavior: 'smooth',
         inline: 'center',
@@ -84,14 +87,14 @@ export default class extends Controller {
   }
 
   updateOpacity() {
-    const containerRect = this.element.getBoundingClientRect()
+    const containerRect = this.scrollContainer.getBoundingClientRect()
     const containerCenter = containerRect.left + containerRect.width / 2
 
     let closestItem = null
     let closestDistance = Infinity
     let closestIndex = 0
 
-    // First pass: find the closest item
+    // First pass: find the closest item to center
     this.itemTargets.forEach((item, index) => {
       const itemRect = item.getBoundingClientRect()
       const itemCenter = itemRect.left + itemRect.width / 2
@@ -115,7 +118,8 @@ export default class extends Controller {
       }
 
       // Apply appropriate classes
-      if (index === closestIndex && closestDistance < 200) {
+      // Consider an item "centered" if it's within 100px of center
+      if (index === closestIndex && closestDistance < 100) {
         if (this.hasActiveClass) {
           item.classList.add(...this.activeClasses)
         }
@@ -132,13 +136,28 @@ export default class extends Controller {
 
   throttle(func, wait) {
     let timeout
+    let lastTime = 0
+
     return function executedFunction(...args) {
+      const now = Date.now()
+      const remaining = wait - (now - lastTime)
+
       const later = () => {
-        clearTimeout(timeout)
+        lastTime = Date.now()
+        timeout = null
         func(...args)
       }
-      clearTimeout(timeout)
-      timeout = setTimeout(later, wait)
+
+      if (remaining <= 0 || remaining > wait) {
+        if (timeout) {
+          clearTimeout(timeout)
+          timeout = null
+        }
+        lastTime = now
+        func(...args)
+      } else if (!timeout) {
+        timeout = setTimeout(later, remaining)
+      }
     }
   }
 }
