@@ -7,7 +7,7 @@ layout: default
   data-fade-in-target="content"
   data-scroll-highlight-active-class="opacity-100"
   data-scroll-highlight-inactive-class="opacity-30"
-  class="min-h-screen h-dvh flex items-center"
+  class="min-h-screen h-dvh flex items-center exploration"
 >
   <!-- Add mobile title -->
   <div class="md:hidden absolute top-2 left-4 z-20">
@@ -35,12 +35,14 @@ layout: default
       snap-mandatory scroll-smooth focus:outline-none focus:ring-2 focus:ring-white/50
     "
   >
-    <div class="flex gap-4 sm:gap-6 md:gap-48 p-2 sm:p-4 h-full">
-      <!-- Spacer to allow first item to center -->
-      <div class="flex-none w-[calc(50%-2rem)]"></div>
+    <div class="flex gap-2 sm:gap-6 md:gap-48 p-2 sm:p-4 h-full">
+      <!-- Spacer to allow first item to center - now visible on mobile with
+      smaller width -->
+      <div class="flex-none w-8 sm:w-[calc(50%-2rem)]"></div>
       <%= yield %>
-      <!-- Spacer to allow last item to center -->
-      <div class="flex-none w-[calc(50%-2rem)]"></div>
+      <!-- Spacer to allow last item to center - now visible on mobile with
+      bigger width for extra space -->
+      <div class="flex-none w-16 sm:w-[calc(50%-2rem)]"></div>
     </div>
   </div>
 
