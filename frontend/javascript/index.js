@@ -33,6 +33,16 @@ Object.entries(controllers).forEach(([filename, controller]) => {
   }
 })
 
+// Fix HTTP URLs in production
+if (window.location.protocol === 'https:') {
+  document.addEventListener('turbo:before-fetch-request', (event) => {
+    const url = new URL(event.detail.fetchOptions.url);
+    if (url.protocol === 'http:' && url.hostname === window.location.hostname) {
+      url.protocol = 'https:';
+      event.detail.fetchOptions.url = url.toString();
+    }
+  });
+}
 
 // Set up Turbo event listeners to track internal navigation
 document.addEventListener('turbo:before-visit', (event) => {
