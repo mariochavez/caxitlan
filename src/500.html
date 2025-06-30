@@ -1,10 +1,65 @@
 ---
-permalink: /500.html
 layout: default
+title: "500 - Error del servidor | Caxitlán"
+permalink: /500.html
+body_class: error-page bg-[rgb(247,247,247)]
 ---
 
-<h1>500</h1>
+<div data-controller="fade-in" class="min-h-screen h-dvh flex items-center justify-center">
+  <div data-fade-in-target="content" class="text-center px-4">
+    <!-- Large 500 number with shimmer effect overlay -->
+    <div class="relative mb-12">
+      <h1 class="font-manrope font-bold text-[10rem] md:text-[15rem] text-gray-200 leading-none relative overflow-hidden">
+        500
+        <!-- Shimmer effect mimicking the loading state -->
+        <div class="absolute inset-0 loading">
+          <div class="loading-shimmer"></div>
+        </div>
+      </h1>
+      <!-- Overlaying text -->
+      <div class="absolute inset-0 flex items-center justify-center">
+        <span class="font-sora text-2xl md:text-3xl text-gray-700 tracking-wider">
+          REVELANDO...
+        </span>
+      </div>
+    </div>
 
-<h2>Internal Server Error :(</h2>
+    <!-- Error message -->
+    <div class="max-w-md mx-auto space-y-6">
+      <p class="font-sora text-gray-600 text-lg">
+        La imagen aún se está revelando.<br>
+        Como las memorias, algunas cosas toman tiempo.
+      </p>
+      
+      <p class="font-sora text-gray-500 text-sm">
+        Ha ocurrido un error temporal. Por favor, intenta nuevamente.
+      </p>
+      
+      <!-- Navigation options -->
+      <div class="flex flex-col sm:flex-row gap-4 justify-center items-center mt-8">
+        <a 
+          href="/" 
+          class="font-manrope text-gray-700 hover:text-gray-900 underline underline-offset-4 transition-colors"
+        >
+          Volver al inicio
+        </a>
+        <span class="text-gray-400 hidden sm:inline">•</span>
+        <button 
+          onclick="location.reload()"
+          class="font-manrope text-gray-700 hover:text-gray-900 underline underline-offset-4 transition-colors cursor-pointer"
+        >
+          Intentar de nuevo
+        </button>
+      </div>
+    </div>
 
-<p>The requested page could not be delivered.</p>
+    <!-- Decorative element with opacity animation -->
+    <div class="mt-16 flex justify-center items-center gap-4">
+      <div class="w-16 h-20 bg-gray-300 rounded opacity-30 animate-pulse"></div>
+      <div class="w-20 h-16 bg-gray-300 rounded opacity-60 animate-pulse" style="animation-delay: 0.2s"></div>
+      <div class="w-16 h-20 bg-gray-300 rounded opacity-30 animate-pulse" style="animation-delay: 0.4s"></div>
+    </div>
+  </div>
+</div>
+
+<%= render FooterCredit.new %>
