@@ -36,7 +36,8 @@ Object.entries(controllers).forEach(([filename, controller]) => {
 // Fix HTTP URLs in production
 if (window.location.protocol === 'https:') {
   document.addEventListener('turbo:before-fetch-request', (event) => {
-    const url = new URL(event.detail.fetchOptions.url);
+    console.log(event.detail)
+    const url = new URL(event.detail.url.href);
     if (url.protocol === 'http:' && url.hostname === window.location.hostname) {
       url.protocol = 'https:';
       event.detail.fetchOptions.url = url.toString();
