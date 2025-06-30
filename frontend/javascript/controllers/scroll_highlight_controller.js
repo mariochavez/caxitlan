@@ -16,12 +16,12 @@ export default class extends Controller {
     this.currentIndex = 0
 
     // Bind handlers
-    this.handleScroll = this.throttle(this.updateOpacity.bind(this), 50)
-    this.handleKeydown = this.handleKeydown.bind(this)
+    this.handleScrollHandler = this.throttle(this.updateOpacity.bind(this), 50)
+    this.handleKeydownHandler = this.handleKeydown.bind(this)
 
     // Add event listeners
-    this.element.addEventListener('scroll', this.handleScroll)
-    this.element.addEventListener('keydown', this.handleKeydown)
+    this.element.addEventListener('scroll', this.handleScrollHandler)
+    this.element.addEventListener('keydown', this.handleKeydownHandler)
 
     // Make the container focusable
     this.element.setAttribute('tabindex', '0')
@@ -33,8 +33,8 @@ export default class extends Controller {
   }
 
   disconnect() {
-    this.element.removeEventListener('scroll', this.handleScroll)
-    this.element.removeEventListener('keydown', this.handleKeydown)
+    this.element.removeEventListener('scroll', this.handleScrollHandler)
+    this.element.removeEventListener('keydown', this.handleKeydownHandler)
   }
 
   handleKeydown(event) {
@@ -67,6 +67,14 @@ export default class extends Controller {
   scrollToItem(index) {
     const item = this.itemTargets[index]
     if (item) {
+      this.itemTargets.forEach((itm) => {
+        itm.classList.remove(this.activeClass)
+        itm.classList.add(this.inactiveClass)
+      });
+
+      item.classList.remove(this.inactiveClass)
+      item.classList.add(this.activeClass)
+
       item.scrollIntoView({
         behavior: 'smooth',
         inline: 'center',
