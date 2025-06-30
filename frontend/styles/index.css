@@ -110,3 +110,104 @@ body {
     image-rendering: crisp-edges;
   }
 }
+
+/* Mobile improvements for exploration pages */
+@media (max-width: 640px) {
+  /* Make the container full height on mobile */
+  [data-controller*="scroll-highlight"] .h-full.md\:h-4\/5 {
+    height: 60vh !important;
+  }
+  
+  /* Adjust gaps for mobile */
+  [data-controller*="scroll-highlight"] .flex.gap-4 {
+    gap: 0.5rem;
+  }
+  
+  /* Make images larger on mobile */
+  [data-scroll-highlight-target="item"] {
+    min-width: 85vw;
+    max-width: 85vw;
+  }
+  
+  /* Remove side spacers on mobile */
+  [data-controller*="scroll-highlight"] .w-\[calc\(50\%-2rem\)\] {
+    width: 1rem;
+  }
+  
+  /* Hide project title on very small screens */
+  .exploration .absolute.top-4 {
+    display: none;
+  }
+  
+  /* Remove shadow on mobile for cleaner look */
+  [data-scroll-highlight-target="item"] {
+    box-shadow: none !important;
+  }
+  
+  /* Ensure landscape images show complete without cropping */
+  [data-scroll-highlight-target="item"] img {
+    object-fit: contain !important;
+  }
+  
+  /* For mobile, adjust the container background */
+  [data-scroll-highlight-target="item"] [data-controller="lazy-image"] {
+    background-color: white !important;
+  }
+  
+  /* Ensure the image placeholder is subtle */
+  [data-scroll-highlight-target="item"] [data-lazy-image-target="placeholder"] svg {
+    opacity: 0.3;
+  }
+  
+  /* Adjust aspect ratio containers for better mobile viewing */
+  [data-scroll-highlight-target="item"] .aspect-\[5\/4\] {
+    aspect-ratio: unset;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  
+  /* Ensure portrait images also fit well */
+  [data-scroll-highlight-target="item"] .aspect-\[4\/5\] {
+    max-height: 55vh;
+  }
+}
+
+/* Improve scroll snap on mobile */
+@media (max-width: 640px) {
+  [data-scroll-highlight-target="scrollContainer"] {
+    scroll-snap-type: x mandatory;
+    -webkit-overflow-scrolling: touch;
+  }
+  
+  [data-scroll-highlight-target="item"] {
+    scroll-snap-align: center;
+    scroll-snap-stop: always;
+  }
+}
+
+/* Add mobile-specific navigation hint */
+@media (max-width: 640px) {
+  .exploration::before {
+    content: "Desliza para navegar";
+    position: fixed;
+    bottom: 2rem;
+    left: 50%;
+    transform: translateX(-50%);
+    background: rgba(255, 255, 255, 0.9);
+    padding: 0.5rem 1rem;
+    border-radius: 2rem;
+    font-size: 0.75rem;
+    color: #374151;
+    z-index: 10;
+    animation: fadeInOut 5s ease-in-out;
+  }
+}
+
+@keyframes fadeInOut {
+  0% { opacity: 0; }
+  20% { opacity: 1; }
+  80% { opacity: 1; }
+  100% { opacity: 0; }
+}
