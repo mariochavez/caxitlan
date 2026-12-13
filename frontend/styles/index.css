@@ -1,4 +1,221 @@
-@import "../fonts/fonts.css";
+@import "./fonts.css";
 
 @import "tailwindcss" source("../../src") source("../javascript/controllers/");
 @plugin "@tailwindcss/typography";
+
+/* Palette: "Blanco y negro". Swap these values to try Noche or Sal
+   (see the spec's color table); everything else reads from them. */
+:root {
+  --bg: #ffffff;
+  --band: #f4f4f4;
+  --slot: #eeeeee;
+  --rule: #e2e2e2;
+  --ink: #111111;
+  --quiet: #666666;
+  --soft: #555555;
+}
+
+@theme inline {
+  --color-bg: var(--bg);
+  --color-band: var(--band);
+  --color-slot: var(--slot);
+  --color-rule: var(--rule);
+  --color-ink: var(--ink);
+  --color-quiet: var(--quiet);
+  --color-soft: var(--soft);
+}
+
+@theme {
+  --font-serif: "Newsreader", "Newsreader Fallback", Georgia, serif;
+  --font-mono: "IBM Plex Mono", "IBM Plex Mono Fallback", ui-monospace, Menlo, monospace;
+
+  /* Type scale (spec: Typography). clamp() floors are the phone sizes. */
+  --text-display: clamp(64px, 12vw, 132px);
+  --text-display--line-height: 0.95;
+  --text-display--letter-spacing: -0.02em;
+  --text-h1: clamp(44px, 11vw, 80px);
+  --text-h1--line-height: 1;
+  --text-title: 44px;
+  --text-title--line-height: 1;
+  --text-feature: clamp(34px, 6vw, 64px);
+  --text-feature--line-height: 1;
+  --text-h2: 28px;
+  --text-h2--line-height: 1.2;
+  --text-menu: 28px;
+  --text-menu--line-height: 1.2;
+  --text-long: clamp(19px, 1.4vw + 12px, 21px);
+  --text-long--line-height: 1.6;
+  --text-body: clamp(17px, 0.6vw + 14px, 20px);
+  --text-body--line-height: 1.5;
+  --text-eyebrow: 12.5px;
+  --text-eyebrow--line-height: 1.6;
+  --text-eyebrow--letter-spacing: 0.06em;
+  --text-wordmark: 13px;
+  --text-wordmark--line-height: 1;
+  --text-wordmark--letter-spacing: 0.24em;
+  --text-nav: 13px;
+  --text-nav--line-height: 1;
+  --text-nav--letter-spacing: 0.04em;
+  --text-data: 12.5px;
+  --text-data--line-height: 1.65;
+  --text-action: 14px;
+  --text-action--line-height: 1;
+  --text-footer: clamp(11px, 0.3vw + 10px, 12px);
+  --text-footer--line-height: 1.7;
+
+  /* Layout */
+  --container-page: 1280px;
+  --container-reading: 760px;
+  --spacing-gutter: clamp(20px, 5vw, 40px);
+  --spacing-section: clamp(64px, 10vw, 104px);
+  --spacing-target: 44px;
+  --spacing-target-phone: 48px;
+
+  --ease-out-soft: cubic-bezier(0.2, 0.7, 0.2, 1);
+}
+
+@layer base {
+  html {
+    background: var(--bg);
+    color: var(--ink);
+    -webkit-text-size-adjust: 100%;
+    text-rendering: optimizeLegibility;
+  }
+
+  body {
+    @apply font-serif text-body antialiased;
+    font-optical-sizing: auto;
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--ink);
+    outline-offset: 3px;
+  }
+
+  ::selection {
+    background: var(--ink);
+    color: var(--bg);
+  }
+}
+
+@layer components {
+  /* Page frame: 1280 max, fluid side padding */
+  .frame {
+    @apply mx-auto w-full max-w-page px-gutter;
+  }
+
+  .eyebrow {
+    @apply font-mono text-eyebrow uppercase text-quiet;
+  }
+
+  .data {
+    @apply font-mono text-data;
+  }
+
+  /* "Ver la exposición →" style links: mono, underlined by a rule, 44px+ tall */
+  .action {
+    @apply inline-flex min-h-target-phone items-center gap-2 border-b border-ink font-mono text-action md:min-h-target;
+    transition: opacity 200ms var(--ease-out-soft);
+  }
+  .action:hover {
+    opacity: 0.6;
+  }
+
+  .link-rule {
+    @apply underline decoration-1 underline-offset-4;
+    text-decoration-color: color-mix(in srgb, currentColor 45%, transparent);
+    transition: text-decoration-color 200ms var(--ease-out-soft);
+  }
+  .link-rule:hover {
+    text-decoration-color: currentColor;
+  }
+
+  .skip-link {
+    @apply absolute left-gutter top-2 z-50 -translate-y-24 bg-ink px-4 py-3 font-mono text-action text-bg;
+  }
+  .skip-link:focus {
+    @apply translate-y-0;
+  }
+
+  /* Image box: shows the photo's dominant color until the file arrives */
+  .photo-box {
+    @apply block overflow-hidden bg-slot;
+  }
+  .photo-box img {
+    @apply block h-auto w-full;
+  }
+}
+
+/* --- Motion ------------------------------------------------------------- */
+
+/* Turbo view transitions: header and notice line stay put, content fades in
+   with a slight rise. */
+.site-header {
+  view-transition-name: site-header;
+}
+.notice-line {
+  view-transition-name: notice-line;
+}
+
+::view-transition-old(root) {
+  animation: 160ms var(--ease-out-soft) both vt-fade-out;
+}
+::view-transition-new(root) {
+  animation: 240ms var(--ease-out-soft) both vt-rise-in;
+}
+::view-transition-group(foto) {
+  animation-duration: 380ms;
+  animation-timing-function: var(--ease-out-soft);
+}
+
+@keyframes vt-fade-out {
+  to { opacity: 0; }
+}
+@keyframes vt-rise-in {
+  from { opacity: 0; transform: translateY(8px); }
+}
+
+/* reveal controller: items start hidden only once JS has connected */
+[data-reveal-state="hidden"] {
+  opacity: 0;
+  transform: translateY(8px);
+}
+[data-reveal-state="shown"] {
+  opacity: 1;
+  transform: none;
+  transition:
+    opacity 400ms var(--ease-out-soft) var(--reveal-delay, 0ms),
+    transform 400ms var(--ease-out-soft) var(--reveal-delay, 0ms);
+}
+
+/* image-fade controller */
+[data-image-fade-state="loading"] {
+  opacity: 0;
+}
+[data-image-fade-state="loaded"] {
+  opacity: 1;
+  transition: opacity 400ms var(--ease-out-soft);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+  ::view-transition-group(*),
+  ::view-transition-old(*),
+  ::view-transition-new(*) {
+    animation: none !important;
+  }
+  [data-reveal-state="hidden"] {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+.turbo-progress-bar {
+  height: 2px;
+  background-color: var(--ink);
+}

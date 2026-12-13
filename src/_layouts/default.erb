@@ -1,9 +1,13 @@
 <!doctype html>
 <html lang="<%= site.locale %>">
   <%= render "head" %>
-  <body class="<%= page.data.body_class %>">
-    <main>
+  <body class="flex min-h-dvh flex-col bg-bg text-ink <%= resource.data.body_class %>">
+    <a class="skip-link" href="#contenido"><%= t "site.skip" %></a>
+    <%= render "notice" %>
+    <%= render "header" %>
+    <main id="contenido" class="flex-1" tabindex="-1">
       <%= yield %>
     </main>
+    <%= render "footer" %>
   </body>
 </html>

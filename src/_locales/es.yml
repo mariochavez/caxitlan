@@ -1,0 +1,16 @@
+es:
+  site:
+    skip: Saltar al contenido
+    wordmark: Caxitlán
+    menu: Menú
+    close: Cerrar
+    nav_label: Principal
+    language_label: Idioma
+  nav:
+    fotografias: { label: Fotografías, url: "/#fotografias" }
+    secuencia: { label: Secuencia, url: /secuencia/ }
+    texto: { label: Texto, url: /sobre-el-proyecto/ }
+    exposicion: { label: Exposición, url: /exposicion/aquello-que-permanece-en-la-tierra/ }
+  home_url: /
+  footer:
+    apoyo: Proyecto apoyado por el Sistema de Apoyos a la Creación y Proyectos Culturales (PECDA 2024)

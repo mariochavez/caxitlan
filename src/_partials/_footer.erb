@@ -1,0 +1,11 @@
+<footer class="mt-section">
+  <div class="frame flex flex-col gap-3 pb-10 pt-section font-mono text-footer text-soft md:flex-row md:items-start md:justify-between md:gap-8">
+    <p class="max-w-[28rem]"><%= t "footer.apoyo" %></p>
+    <p>
+      © 2026 <%= site.metadata.author.name %>
+      <span class="max-md:hidden">·
+        <a href="<%= site.metadata.author.url %>" class="link-rule" data-turbo="false" rel="me"><%= site.metadata.author.url.sub(%r{\Ahttps?://}, "") %></a>
+      </span>
+    </p>
+  </div>
+</footer>

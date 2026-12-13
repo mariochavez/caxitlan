@@ -29,6 +29,11 @@ Bridgetown.configure do |config|
   # timezone "America/Los_Angeles"
   timezone "America/Mexico_City"
 
+  # Spanish is the site; English mirrors it under /en/
+  available_locales [:es, :en]
+  default_locale :es
+  prefix_default_locale false
+
   # Add collection pagination features to your site. Documentation here:
   # https://www.bridgetownrb.com/docs/content/pagination
   #
