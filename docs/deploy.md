@@ -24,7 +24,7 @@ own URL with `noindex`.
   names, generated from `src/_data/fotografias.yml` and
   `src/_data/imagenes.json` (`plugins/builders/cloudflare_files.rb`).
 - `output/_headers`: long caching for `/_bridgetown/static/*`,
-  `/images/fotos/*` and `/fonts/*`, plus `X-Frame-Options` and
+  `/images/fotos/*`, `/images/tarjetas/*` and `/fonts/*`, plus `X-Frame-Options` and
   `Permissions-Policy`.
 
 ## Images
@@ -38,6 +38,20 @@ bin/bridgetown images:build SRC=~/Pictures/Caxitlan/masters
 bin/bridgetown images:check             # missing alt text or images
 bin/bridgetown images:clean SRC=~/Pictures/Caxitlan/masters
 ```
+
+## Share cards
+
+The Open Graph images are drawn from the generated photos and the text under
+`tarjetas:` in `src/_locales/*.yml`, then committed. Run it after changing
+that text, the exhibition data or the photo choices (`og: true`,
+`compartir: texto`):
+
+```sh
+bin/bridgetown tarjetas:build           # writes src/images/tarjetas/ and src/_data/tarjetas.json
+```
+
+Fonts for the cards live in `lib/og/fonts` (not served); `script/card-fonts`
+rebuilds them.
 
 ## Fonts
 

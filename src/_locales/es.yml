@@ -97,6 +97,26 @@ es:
       title: "Error del servidor · Caxitlán"
     default:
       title: "Caxitlán"
+    tarjeta_alt: "Caxitlán, de Mario Alberto Chávez Cárdenas: una fotografía de Colima junto al título"
     imagen_alt: "Caxitlán: fotografía de Mario Alberto Chávez Cárdenas en Colima"
     foto_caption: "Caxitlán, fotografía %{numero} de %{total}"
     genero: "Fotografía documental"
+  # Texto de las tarjetas para compartir (bin/bridgetown tarjetas:build)
+  tarjetas:
+    firma: Mario Alberto Chávez Cárdenas
+    sitio: caxitlan.org
+    home:
+      eyebrow: "Colima · 2023 — 2025 · %{count} fotografías"
+      titulo: Caxitlán
+      texto: "Más que buscar respuestas, Caxitlán es una meditación visual sobre el complejo tejido que nos conforma."
+    secuencia:
+      eyebrow: "Secuencia · %{count} fotografías"
+      titulo: Caxitlán
+      texto: "Una fotografía por pantalla: retrato, paisaje y vida cotidiana en Colima, de 2023 a 2025."
+    texto:
+      eyebrow: Sobre el proyecto
+      titulo: Caxitlán
+      texto: "Caxitlán nace de una toma de conciencia personal."
+    exposicion:
+      eyebrow: "%{festival} · Exposición"
+      lugar: "%{sede}, Colima"

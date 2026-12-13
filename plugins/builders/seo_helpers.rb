@@ -62,7 +62,7 @@ class Builders::SeoHelpers < SiteBuilder
     end
 
     helper :og_image do
-      share_image_for(helpers.seo_key)
+      card_for(helpers.seo_key) || share_image_for(helpers.seo_key)
     end
 
     helper :og_locale do
@@ -110,6 +110,8 @@ class Builders::SeoHelpers < SiteBuilder
     absolute(site.locale.to_s == "es" ? "/" : "/en/")
   end
 
+  # The photograph behind each page (structured data, and og:image when no
+  # card has been drawn).
   # Home: the photo marked og: true; until one is chosen (open decision 6),
   # the first photo, cropped. Sequence: the first photo, whole, on the page
   # background. Texto: the photo marked compartir: texto. Exhibition: a room
@@ -128,6 +130,15 @@ class Builders::SeoHelpers < SiteBuilder
     og, foto = image
     { "url" => absolute("/images/fotos/#{og["src"]}"), "width" => og["width"], "height" => og["height"],
       "type" => "image/jpeg", "alt" => foto_alt(foto) }
+  end
+
+  # The designed share card for a page and language (lib/tasks/tarjetas.rake);
+  # pages without their own card (press kit, errors) use the home card.
+  def card_for(key)
+    cards = site.data.tarjetas or return
+    card = cards.dig(key, site.locale.to_s) || cards.dig("home", site.locale.to_s) or return
+    { "url" => absolute("/images/tarjetas/#{card["src"]}"), "width" => card["width"], "height" => card["height"],
+      "type" => "image/jpeg", "alt" => I18n.t("seo.tarjeta_alt") }
   end
 
   def share_pair(foto, key)

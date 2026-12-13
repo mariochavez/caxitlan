@@ -16,6 +16,8 @@ class Builders::CloudflareFiles < SiteBuilder
       Cache-Control: public, max-age=31536000, immutable
     /images/fotos/*
       Cache-Control: public, max-age=31536000, immutable
+    /images/tarjetas/*
+      Cache-Control: public, max-age=31536000, immutable
     /fonts/*
       Cache-Control: public, max-age=31536000, immutable
     /*
