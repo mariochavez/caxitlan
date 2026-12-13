@@ -132,7 +132,7 @@
   }
 
   .skip-link {
-    @apply absolute left-gutter top-2 z-50 -translate-y-24 bg-ink px-4 py-3 font-mono text-action text-bg;
+    @apply absolute left-gutter top-2 z-50 flex min-h-target-phone -translate-y-24 items-center bg-ink px-4 font-mono text-action text-bg;
   }
   .skip-link:focus {
     @apply translate-y-0;

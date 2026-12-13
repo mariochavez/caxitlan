@@ -32,13 +32,13 @@
           </li>
         <% end %>
         <li class="max-md:mt-4 md:ml-0">
-          <p class="flex min-h-target-phone items-center gap-2 font-mono text-nav md:min-h-target" aria-label="<%= t "site.language_label" %>">
+          <p class="flex min-h-target-phone items-center gap-1 font-mono text-nav md:min-h-target" aria-label="<%= t "site.language_label" %>">
             <% if site.locale.to_s == "es" %>
               <span aria-current="true">ES</span>
               <span class="text-quiet" aria-hidden="true">/</span>
-              <a href="<%= counterpart %>" hreflang="en" lang="en" class="text-quiet hover:text-ink">EN</a>
+              <a href="<%= counterpart %>" hreflang="en" lang="en" class="inline-flex min-h-target-phone min-w-target-phone items-center justify-center text-quiet hover:text-ink md:min-h-target md:min-w-target">EN</a>
             <% else %>
-              <a href="<%= counterpart %>" hreflang="es" lang="es" class="text-quiet hover:text-ink">ES</a>
+              <a href="<%= counterpart %>" hreflang="es" lang="es" class="inline-flex min-h-target-phone min-w-target-phone items-center justify-center text-quiet hover:text-ink md:min-h-target md:min-w-target">ES</a>
               <span class="text-quiet" aria-hidden="true">/</span>
               <span aria-current="true">EN</span>
             <% end %>
