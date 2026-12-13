@@ -35,9 +35,12 @@ visitas_intro_en: "The exhibition with its public: the opening, the guided tours
 
 # Texto de Ingrid Hernández, palabra por palabra. Pendiente: Mario lo envía.
 texto_sala_es:
-  - "[Texto de sala de Ingrid Hernández — pendiente]"
-# Borrador del spec; necesita la aprobación de Ingrid Hernández (decisión abierta 5).
-texto_sala_en_pendiente_aprobacion: true
+  - "Caxitlán propone una reflexión sobre el territorio de Colima que desplaza la mirada de la representación tradicional del paisaje hacia una comprensión más amplia, donde lo no humano deja de ser fondo para convertirse en protagonista. Desde una perspectiva que entrelaza lo político, lo simbólico y lo afectivo, las imágenes indagan en las múltiples relaciones que configuran la vida en este territorio."
+  - "El artista llegó a Colima hace casi quince años. Durante ese tiempo, su acercamiento a la historia de la región se construyó de manera fragmentaria: a través de conversaciones, recorridos y hallazgos fortuitos."
+  - "A través del retrato, el paisaje y escenas de la vida cotidiana, el proyecto registra momentos en los que distintos tiempos coexisten: prácticas salineras que anteceden a la conquista, cultivos introducidos durante la colonia que sostienen economías actuales, y rituales donde convergen cosmovisiones indígenas y tradiciones católicas."
+  - "En este contexto, las naturalezas no humanas se revelan como fuerzas determinantes. Las mareas de la laguna de Cuyutlán, los ciclos solares, la topografía del valle y la actividad volcánica condicionan la vida y la organizan. El salinero, por ejemplo, no extrae un recurso: participa en un sistema que lo antecede y lo excede. Del mismo modo, especies vegetales introducidas durante la colonización —como el coco, el plátano o el mango— han transformado el paisaje con una agencia propia, integrándose a los ciclos productivos de la región."
+  - "El proyecto insiste en volver a los mismos lugares en distintos momentos, atendiendo a las variaciones que introducen las estaciones, los ciclos agrícolas y las prácticas rituales. Con una mirada atenta, contemplativa y paciente, Mario logra mostrar los ritmos de la vida humana y no humana en un espacio lleno de sincretismos."
+  - "Su trabajo se concentra en las fuerzas que configuran la vida en este sitio. La pregunta que atraviesa el proyecto se expande: no solo quiénes somos como habitantes de este territorio, sino también qué nos habita, qué nos precede y qué —más allá de nuestra voluntad— continúa dando forma a nuestra existencia."
 texto_sala_en:
   - "Caxitlán offers a reflection on the territory of Colima that moves the gaze away from the traditional representation of landscape toward a broader understanding, one in which the non-human is no longer background but protagonist. From a perspective that interweaves the political, the symbolic and the affective, the images explore the many relationships that shape life in this territory."
   - "The artist arrived in Colima almost fifteen years ago. Over that time, his knowledge of the region's history took shape in fragments: through conversations, journeys across the region and chance findings."

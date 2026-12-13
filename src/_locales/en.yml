@@ -64,7 +64,7 @@ en:
     eyebrow: "Caxitlán at %{festival} · %{edicion}"
     la_sala: The gallery
     texto_de_sala: Exhibition text
-    firma: "%{curaduria}, curator"
+    firma: "— %{curaduria}, curator"
     ver_proyecto: "See the whole project, %{count} photographs"
     visitas: Visits
     visitantes: Visitors in the gallery
