@@ -18,9 +18,11 @@
       <a href="<%= secuencia_url %>" class="action"><%= t "home.secuencia" %> →</a>
       <a href="<%= texto_url %>" class="action"><%= t "home.texto" %> →</a>
     </p>
-    <% if estado == :cerrada %>
-      <p><a href="<%= t "nav.exposicion.url" %>" class="action"><%= t "exposicion.expuesto", festival: exposicion.dig("festival", "nombre") %> →</a></p>
-    <% end %>
+    <%# Closed: always shown. Open: rendered hidden, for the browser to reveal
+        if the show closes before the next build. %>
+    <p <% unless estado == :cerrada %>hidden data-controller="exhibition-state" data-exhibition-state-end-value="<%= exposicion_fin.iso8601 %>" data-exhibition-state-target="closed"<% end %>>
+      <a href="<%= t "nav.exposicion.url" %>" class="action"><%= t "exposicion.expuesto", festival: exposicion.dig("festival", "nombre") %> →</a>
+    </p>
   </div>
 </section>
 

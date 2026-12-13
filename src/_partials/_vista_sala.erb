@@ -1,7 +1,8 @@
-<%# Room view. Until the files exist (open decision 4), a labelled --slot box. %>
+<%# Room view or visit photo. Until the files exist (open decision 4) it is a
+    labelled --slot box with the same proportions. %>
 <% if vista["archivo"].to_s.empty? %>
-  <div class="flex items-center justify-center bg-slot font-mono text-data text-quiet" style="aspect-ratio: <%= aspect %>">
-    <%= t "exposicion.vista_de_sala" %>
+  <div class="flex items-center justify-center bg-slot px-4 text-center font-mono text-data text-quiet" style="aspect-ratio: <%= aspect %>">
+    <%= etiqueta %>
   </div>
 <% else %>
   <%# Picture for room views lands with the masters. %>

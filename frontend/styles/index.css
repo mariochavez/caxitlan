@@ -267,3 +267,58 @@
 .sequence-photo {
   width: min(100%, 1600px, calc((100svh - 2 * var(--edge) - var(--caption)) * var(--ratio)));
 }
+
+/* --- Split sections: heading left, reading column right ----------------- */
+@layer components {
+  .split {
+    display: grid;
+    gap: 1.5rem;
+  }
+  @media (min-width: 768px) {
+    .split {
+      grid-template-columns: minmax(0, 1fr) minmax(0, 760px);
+      gap: 3rem;
+    }
+  }
+
+  .prose-reading {
+    @apply text-long;
+  }
+  .prose-reading > * + *,
+  .prose-body > * + * {
+    margin-top: 1em;
+  }
+  .prose-body {
+    @apply text-body;
+    line-height: 1.6;
+  }
+}
+
+/* --- Exhibition: visits ------------------------------------------------- */
+/* One large photo with two stacked beside it, then a row of three. */
+.visit-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 2rem 1.5rem;
+}
+.visit-lead {
+  grid-column: 1 / -1;
+}
+.visit-lead > div {
+  aspect-ratio: 4 / 3 !important;
+}
+@media (min-width: 768px) {
+  .visit-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+  .visit-lead {
+    grid-column: span 2;
+    grid-row: span 2;
+    display: flex;
+    flex-direction: column;
+  }
+  .visit-lead > div {
+    aspect-ratio: auto !important;
+    flex: 1;
+  }
+}

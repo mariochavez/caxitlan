@@ -45,3 +45,33 @@ es:
     teclas: "↓ ↑ o J K para avanzar"
     lugar_vacio: "[Lugar]"
     anio_vacio: "[año]"
+  texto:
+    eyebrow: Sobre el proyecto
+    ficha: Ficha
+    autor: Autor
+    periodo: Periodo
+    fotografias: Fotografías
+    fotografias_valor: "%{count} en este sitio"
+    territorio: Territorio
+    territorio_valor: "La ruta de la conquista de 1523: costa del Pacífico y valle de Colima"
+    tecnica: Técnica
+    tecnica_valor: "Retrato ambiental, paisaje y vida cotidiana. Fotografía digital."
+    exposicion: Exposición
+    exposicion_valor: "«%{titulo}», %{sede}, Colima, 2026. Curaduría de %{curaduria}. %{festival}."
+    seleccion: Selección
+    seleccion_valor: "Premio Nacional de Fotografía Javier Ramírez Limón, Museo de las Artes, Hermosillo, 2024"
+    apoyo: Apoyo
+    apoyo_valor: "Sistema de Apoyos a la Creación y Proyectos Culturales (PECDA 2024)"
+  sala:
+    eyebrow: "Caxitlán en %{festival} · %{edicion}"
+    la_sala: La sala
+    texto_de_sala: Texto de sala
+    firma: "%{curaduria}, curaduría"
+    ver_proyecto: "Ver el proyecto completo, %{count} fotografías"
+    visitas: Visitas
+    visitantes: Visitantes en sala
+    programa: Programa
+    prensa: Prensa
+    con_apoyo: "Con el apoyo de %{nombres}"
+    expuesto_del: "Expuesto del %{fechas}"
+    pendiente_en: ""

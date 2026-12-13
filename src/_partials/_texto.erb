@@ -1,0 +1,69 @@
+<%
+  fotos = fotografias
+  foto_portada = fotos.find { |f| f["id"] == "67" } || fotos.first
+  e = exposicion
+  locale = site.locale
+  ficha = [
+    [t("texto.periodo"), "#{site.metadata.project.year_started} — #{site.metadata.project.year_ended}"],
+    [t("texto.fotografias"), t("texto.fotografias_valor", count: fotos.size)],
+    [t("texto.territorio"), t("texto.territorio_valor")],
+    [t("texto.tecnica"), t("texto.tecnica_valor")],
+    [t("texto.seleccion"), t("texto.seleccion_valor")],
+    [t("texto.apoyo"), t("texto.apoyo_valor")]
+  ]
+  autor = site.metadata.author
+%>
+<div class="frame pt-6 md:pt-10">
+  <div class="mx-auto max-w-[1100px]" data-controller="reveal">
+    <div data-reveal-target="item">
+      <%= render Picture.new(foto: foto_portada, perfil: :sequence, posicion: 0,
+            sizes: "min(100vw - 80px, 1100px)") %>
+    </div>
+  </div>
+</div>
+
+<article>
+  <section class="split frame py-section" data-controller="reveal">
+    <header data-reveal-target="item">
+      <p class="eyebrow"><%= t "texto.eyebrow" %></p>
+      <h1 class="mt-3 text-title font-light"><%= t "site.wordmark" %></h1>
+    </header>
+    <div class="prose-reading" data-reveal-target="item">
+      <%= render "textos/statement_#{locale}" %>
+    </div>
+  </section>
+
+  <section class="border-t border-rule" aria-labelledby="ficha">
+  <div class="split frame py-section" data-controller="reveal">
+    <h2 id="ficha" class="text-h2" data-reveal-target="item"><%= t "texto.ficha" %></h2>
+    <dl class="data grid grid-cols-[minmax(0,9.5rem)_1fr] gap-x-4 gap-y-3" data-reveal-target="item">
+      <% ficha.first(4).each do |label, value| %>
+        <dt class="text-quiet"><%= label %></dt>
+        <dd><%= value %></dd>
+      <% end %>
+      <dt class="text-quiet"><%= t "texto.exposicion" %></dt>
+      <dd>
+        <%= t "texto.exposicion_valor", titulo: e["titulo"], sede: e.dig("sede", "nombre"), curaduria: e["curaduria"], festival: e.dig("festival", "nombre") %>
+        <a href="<%= t "nav.exposicion.url" %>" class="link-rule"><%= t "exposicion.ver" %></a>
+      </dd>
+      <% ficha.last(2).each do |label, value| %>
+        <dt class="text-quiet"><%= label %></dt>
+        <dd><%= value %></dd>
+      <% end %>
+    </dl>
+  </div>
+  </section>
+
+  <section class="border-t border-rule" aria-labelledby="autor">
+  <div class="split frame py-section" data-controller="reveal">
+    <h2 id="autor" class="text-h2" data-reveal-target="item"><%= t "texto.autor" %></h2>
+    <div data-reveal-target="item">
+      <div class="prose-body"><%= render "textos/bio_#{locale}" %></div>
+      <p class="data mt-6">
+        <a href="<%= autor.url %>" class="link-rule" data-turbo="false" rel="me"><%= autor.url.sub(%r{\Ahttps?://}, "") %></a>
+        · <a href="mailto:<%= autor.email %>" class="link-rule"><%= autor.email %></a>
+      </p>
+    </div>
+  </div>
+  </section>
+</article>

@@ -45,3 +45,33 @@ en:
     teclas: "↓ ↑ or J K to move"
     lugar_vacio: "[Place]"
     anio_vacio: "[year]"
+  texto:
+    eyebrow: About the project
+    ficha: Details
+    autor: Author
+    periodo: Period
+    fotografias: Photographs
+    fotografias_valor: "%{count} on this site"
+    territorio: Territory
+    territorio_valor: "The route of the 1523 conquest: the Pacific coast and the Colima valley"
+    tecnica: Technique
+    tecnica_valor: "Environmental portraiture, landscape and everyday life. Digital photography."
+    exposicion: Exhibition
+    exposicion_valor: "«%{titulo}», %{sede}, Colima, 2026. Curated by %{curaduria}. %{festival}."
+    seleccion: Selection
+    seleccion_valor: "Premio Nacional de Fotografía Javier Ramírez Limón, Museo de las Artes, Hermosillo, 2024"
+    apoyo: Support
+    apoyo_valor: "Sistema de Apoyos a la Creación y Proyectos Culturales (PECDA 2024)"
+  sala:
+    eyebrow: "Caxitlán at %{festival} · %{edicion}"
+    la_sala: The gallery
+    texto_de_sala: Exhibition text
+    firma: "%{curaduria}, curator"
+    ver_proyecto: "See the whole project, %{count} photographs"
+    visitas: Visits
+    visitantes: Visitors in the gallery
+    programa: Programme
+    prensa: Press
+    con_apoyo: "With the support of %{nombres}"
+    expuesto_del: "Shown from %{fechas}"
+    pendiente_en: "[English programme pending]"
