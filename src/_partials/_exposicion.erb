@@ -91,7 +91,7 @@
 
   <section class="border-t border-rule" aria-labelledby="programa">
     <div class="split frame py-section" data-controller="reveal">
-      <h2 id="programa" class="text-h2" data-reveal-target="item"><%= t "sala.programa" %></h2>
+      <h2 id="programa" class="text-h2" data-reveal-target="item"><%= t "sala.programa", festival: e.dig("festival", "nombre") %></h2>
       <ol class="border-t border-rule" data-reveal-target="item">
         <% e["programa"].each do |item| %>
           <%
@@ -115,7 +115,7 @@
           <% e["prensa"].each do |nota| %>
             <li class="text-body">
               <% if nota["url"].to_s.empty? %>
-                <span class="link-rule"><%= nota["titulo"] %></span>
+                <span><%= nota["titulo"] %></span>
               <% else %>
                 <a href="<%= nota["url"] %>" class="link-rule" data-turbo="false" rel="noopener"><%= nota["titulo"] %></a>
               <% end %>

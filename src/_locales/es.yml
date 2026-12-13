@@ -69,7 +69,7 @@ es:
     ver_proyecto: "Ver el proyecto completo, %{count} fotografías"
     visitas: Visitas
     visitantes: Visitantes en sala
-    programa: Programa
+    programa: "Programa Nacional de Actividades %{festival}"
     prensa: Prensa
     con_apoyo: "Con el apoyo de %{nombres}"
     expuesto_del: "Expuesto del %{fechas}"

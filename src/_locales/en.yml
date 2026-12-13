@@ -69,7 +69,7 @@ en:
     ver_proyecto: "See the whole project, %{count} photographs"
     visitas: Visits
     visitantes: Visitors in the gallery
-    programa: Programme
+    programa: "%{festival} National Programme of Activities"
     prensa: Press
     con_apoyo: "With the support of %{nombres}"
     expuesto_del: "Shown from %{fechas}"

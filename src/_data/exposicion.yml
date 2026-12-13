@@ -76,12 +76,12 @@ programa:
   - { fecha: 2026-11-12, titulo: "Charla «Fotografiando desde el territorio de Colima», con Javier Flores Cruz", lugar: Pinacoteca Universitaria, titulo_en: "" }
   - { fecha: 2026-12-03, titulo: Noche de museo fotográfico, lugar: Museo Palacio y Pinacoteca Universitaria, titulo_en: "" }
 
-# url vacía hasta que Mario envíe los enlaces.
+# url vacía donde todavía falta el enlace.
 prensa:
-  - { titulo: "Colima vuelve a FotoSeptiembre, 21 años después", medio: foto.mariochavez.io, fecha: "", url: "" }
+  - { titulo: "Colima vuelve a FotoSeptiembre, 21 años después", medio: foto.mariochavez.io, fecha: 2026-08-14, url: "https://foto.mariochavez.io/projects/2026/08/14/fotoseptiembre-2026-colima/" }
   - { titulo: "Regresa Colima a FOTOSEPTIEMBRE, 21 años después", medio: "Candelario González, agosto 2026", fecha: 2026-08, url: "" }
   - { titulo: "FOTOSEPTIEMBRE 2026, programa de sedes", medio: Centro de la Imagen, fecha: "", url: "" }
-  - { titulo: "Charla e inauguración, crónica en fotos", medio: foto.mariochavez.io, fecha: "", url: "" }
+  - { titulo: "Aquello que permanece en la tierra: charla e inauguración", medio: foto.mariochavez.io, fecha: 2026-11-12, url: "https://foto.mariochavez.io/projects/2026/11/12/aquello-que-permanece-en-la-tierra/" }
 
 # En el orden de la cédula de sala.
 creditos:
