@@ -159,21 +159,21 @@
 }
 
 ::view-transition-old(root) {
-  animation: 160ms var(--ease-out-soft) both vt-fade-out;
+  animation: 220ms var(--ease-out-soft) both vt-fade-out;
 }
 ::view-transition-new(root) {
-  animation: 240ms var(--ease-out-soft) both vt-rise-in;
+  animation: 460ms var(--ease-out-soft) 60ms both vt-rise-in;
 }
 ::view-transition-group(foto) {
-  animation-duration: 380ms;
+  animation-duration: 560ms;
   animation-timing-function: var(--ease-out-soft);
 }
 
 @keyframes vt-fade-out {
-  to { opacity: 0; }
+  to { opacity: 0; transform: translateY(-6px); }
 }
 @keyframes vt-rise-in {
-  from { opacity: 0; transform: translateY(8px); }
+  from { opacity: 0; transform: translateY(18px); }
 }
 
 /* reveal controller: items start hidden only once JS has connected */
