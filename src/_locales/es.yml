@@ -39,3 +39,9 @@ es:
     hasta: "Hasta %{mes}"
     proxima: "Próximamente en sala: «%{titulo}», una selección de Caxitlán · %{sede} · %{festival}"
     desde: "Desde el %{fecha}"
+  secuencia:
+    titulo: "Caxitlán · %{count} fotografías"
+    desliza: Desliza hacia abajo
+    teclas: "↓ ↑ o J K para avanzar"
+    lugar_vacio: "[Lugar]"
+    anio_vacio: "[año]"

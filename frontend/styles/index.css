@@ -248,3 +248,22 @@
 .photo-grid a:hover {
   opacity: 0.85;
 }
+
+/* --- Sequence: one photo per screen ------------------------------------ */
+/* Each photo as large as the window allows, inside 24–40px of margin with
+   room for the caption line, up to 1600px wide; vertical photos are limited
+   by height. Off-screen figures skip layout (content-visibility). */
+.sequence-figure {
+  --edge: clamp(24px, 3vw, 40px);
+  --caption: 2.5rem;
+  display: grid;
+  place-items: center;
+  min-height: 100svh;
+  padding-block: var(--edge);
+  scroll-margin-top: 0;
+  content-visibility: auto;
+  contain-intrinsic-size: auto 100svh; /* every figure is one screen tall */
+}
+.sequence-photo {
+  width: min(100%, 1600px, calc((100svh - 2 * var(--edge) - var(--caption)) * var(--ratio)));
+}

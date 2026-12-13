@@ -1,0 +1,33 @@
+<%
+  fotos = fotografias
+  total = fotos.size
+%>
+<section class="frame" data-controller="sequence" aria-labelledby="secuencia-titulo"
+         data-action="keydown@window->sequence#navigate">
+  <header class="flex items-baseline justify-between gap-6 pb-4 pt-6 font-mono text-data text-quiet md:pt-10">
+    <h1 id="secuencia-titulo"><%= t "secuencia.titulo", count: total %></h1>
+    <p class="max-md:hidden"><%= t "secuencia.desliza" %></p>
+  </header>
+
+  <div>
+    <% fotos.each_with_index do |foto, index| %>
+      <%
+        ratio = foto["ancho"].to_f / foto["alto"]
+        vertical = ratio < 1
+        sizes = vertical ? "calc((100vh - 160px) * #{ratio.round(3)})" : "min(100vw - 80px, 1600px)"
+        anio = foto["fecha"].to_s[0, 4]
+        lugar = [foto["lugar"], foto["municipio"], "Colima"].reject { |part| part.to_s.empty? }.join(", ")
+      %>
+      <figure id="<%= foto["id"] %>" class="sequence-figure" style="--ratio: <%= ratio.round(4) %>"
+              data-sequence-target="figure">
+        <div class="sequence-photo">
+          <%= render Picture.new(foto:, perfil: :sequence, posicion: index, sizes:) %>
+          <figcaption class="mt-3 flex justify-between gap-6 font-mono text-data text-quiet">
+            <span><%= lugar %> · <%= anio.empty? ? t("secuencia.anio_vacio") : anio %></span>
+            <span class="shrink-0 tabular-nums"><%= foto["id"] %> / <%= total %></span>
+          </figcaption>
+        </div>
+      </figure>
+    <% end %>
+  </div>
+</section>

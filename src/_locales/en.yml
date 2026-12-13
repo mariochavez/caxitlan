@@ -39,3 +39,9 @@ en:
     hasta: "Until %{mes}"
     proxima: "Coming soon: «%{titulo}», a selection from Caxitlán · %{sede} · %{festival}"
     desde: "From %{fecha}"
+  secuencia:
+    titulo: "Caxitlán · %{count} photographs"
+    desliza: Scroll down
+    teclas: "↓ ↑ or J K to move"
+    lugar_vacio: "[Place]"
+    anio_vacio: "[year]"
