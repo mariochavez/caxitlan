@@ -76,20 +76,27 @@ en:
     pendiente_en: "[English programme pending]"
   seo:
     home:
-      title: "Caxitlán — Mario Alberto Chávez Cárdenas"
-      description: "Photographs of Colima by Mario Alberto Chávez Cárdenas, 2023–2025."
+      title: "Caxitlán · Photographs of Colima · Mario Alberto Chávez Cárdenas"
+      description: "Rather than seeking answers, Caxitlán is a visual meditation on Colima, Mexico: %{count} photographs by Mario Alberto Chávez Cárdenas, 2023 to 2025."
     secuencia:
       title: "Sequence · Caxitlán"
       description: "The %{count} photographs of Caxitlán, one per screen: portraits, landscape and everyday life in Colima, 2023 to 2025."
     texto:
       title: "About the project · Caxitlán"
-      description: "Caxitlán, a photographic project by Mario Alberto Chávez Cárdenas in Colima, 2023–2025."
+      description: "Caxitlán began with a personal realization: 500 years after the conquest, Mario Alberto Chávez Cárdenas photographs Colima through history, memory and identity."
     exposicion:
-      title: "Aquello que permanece en la tierra · Pinacoteca Universitaria, Colima"
-      description: "%{sede}, Colima. %{fechas}. Curated by %{curaduria}. %{festival}."
+      title: "Aquello que permanece en la tierra · Exhibition in Colima"
+      description: "Photographs from Caxitlán at the %{sede}, Colima, %{fechas}. %{festival}, curated by %{curaduria}. Free admission."
       title_en_sala: "On view: Aquello que permanece en la tierra · Pinacoteca Universitaria, Colima"
     kit:
       title: "Press kit · Caxitlán"
-      description: "Press release, project details and images for Caxitlán."
+      description: "Press kit for Caxitlán: press release, project details, biography and images by Mario Alberto Chávez Cárdenas."
+    error404:
+      title: "Page not found · Caxitlán"
+    error500:
+      title: "Server error · Caxitlán"
     default:
       title: "Caxitlán"
+    imagen_alt: "Caxitlán: photograph by Mario Alberto Chávez Cárdenas in Colima"
+    foto_caption: "Caxitlán, photograph %{numero} of %{total}"
+    genero: "Documentary photography"

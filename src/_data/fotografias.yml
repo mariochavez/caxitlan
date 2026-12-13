@@ -603,6 +603,7 @@
   alt_en: ""
   color: "#706a5c"
   og: false
+  compartir: texto   # foto de la página Sobre el proyecto y de su tarjeta
 - id: "68"
   archivo: caxitlan-68
   original: caxitlan-68

@@ -50,5 +50,12 @@ subset woff2 files to `src/fonts/`. Needs `fonttools` and `brotli`.
   a trailing slash, and an old image) should answer `301` with the right
   `Location`.
 - Retire the `caxitlan-public` repository.
+- In Cloudflare: turn on "Always Use HTTPS", and add a redirect rule from
+  `www.caxitlan.org/*` to `https://caxitlan.org/$1` (301), so only one host
+  is indexed.
+- In Google Search Console (domain property) and Bing Webmaster Tools:
+  submit `https://caxitlan.org/sitemap.xml`, then check the home, the
+  sequence and the exhibition with URL Inspection and the Rich Results Test
+  (the exhibition should show as an Event).
 - Check the home, one photo and the exhibition in Facebook's Sharing Debugger
   and LinkedIn's Post Inspector, and send a test link on WhatsApp.

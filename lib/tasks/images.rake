@@ -187,10 +187,12 @@ namespace :images do
       master = ImagePipeline.master_for(src, id)
       next missing << id unless master
 
+      # Cropped share images: the home photo (og: true, or the first photo),
+      # and any photo a page uses for its card (compartir: <page>).
       # The first photo also gets a cropped share image, used for the home
       # page until a photo is marked og: true (open decision 6).
       share = []
-      share << :crop if foto["og"] || index.zero?
+      share << :crop if foto["og"] || foto["compartir"] || index.zero?
       share << :fit if index.zero?
       entry = manifest[id]
       has = entry ? %w[og og_fit].select { |key| entry.key?(key) } : []

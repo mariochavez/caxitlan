@@ -1,6 +1,6 @@
 <%
   fotos = fotografias
-  foto_portada = fotos.find { |f| f["id"] == "67" } || fotos.first
+  foto_portada = fotos.find { |f| f["compartir"] == "texto" } || fotos.first
   e = exposicion
   locale = site.locale
   ficha = [

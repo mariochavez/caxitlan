@@ -3681,6 +3681,11 @@
         }
       ]
     },
+    "og": {
+      "src": "caxitlan-67-og-bf25b8.jpg",
+      "width": 1200,
+      "height": 630
+    },
     "files": [
       "caxitlan-67-1280-50464a.webp",
       "caxitlan-67-1280-51fc98.avif",
@@ -3693,7 +3698,8 @@
       "caxitlan-67-640-579249.webp",
       "caxitlan-67-640-812863.avif",
       "caxitlan-67-960-52c256.avif",
-      "caxitlan-67-960-eb840c.webp"
+      "caxitlan-67-960-eb840c.webp",
+      "caxitlan-67-og-bf25b8.jpg"
     ]
   },
   "68": {

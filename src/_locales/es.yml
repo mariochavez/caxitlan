@@ -76,20 +76,27 @@ es:
     pendiente_en: ""
   seo:
     home:
-      title: "Caxitlán — Mario Alberto Chávez Cárdenas"
-      description: "Más que buscar respuestas, Caxitlán es una meditación visual sobre el complejo tejido que nos conforma."
+      title: "Caxitlán · Fotografías de Colima · Mario Alberto Chávez Cárdenas"
+      description: "Más que buscar respuestas, Caxitlán es una meditación visual sobre Colima: %{count} fotografías de Mario Alberto Chávez Cárdenas, de 2023 a 2025."
     secuencia:
       title: "Secuencia · Caxitlán"
       description: "Las %{count} fotografías de Caxitlán, una por pantalla: retrato, paisaje y vida cotidiana en Colima, de 2023 a 2025."
     texto:
       title: "Sobre el proyecto · Caxitlán"
-      description: "Caxitlán nace de una toma de conciencia personal."
+      description: "Caxitlán nace de una toma de conciencia: a 500 años de la conquista, Mario Alberto Chávez Cárdenas fotografía Colima entre historia, memoria e identidad."
     exposicion:
-      title: "Aquello que permanece en la tierra · Pinacoteca Universitaria, Colima"
-      description: "%{sede}, Colima. %{fechas}. Curaduría de %{curaduria}. %{festival}."
+      title: "Aquello que permanece en la tierra · Exposición en Colima"
+      description: "Fotografías de Caxitlán en la %{sede}, Colima, %{fechas}. %{festival}, con curaduría de %{curaduria}."
       title_en_sala: "En sala: Aquello que permanece en la tierra · Pinacoteca Universitaria, Colima"
     kit:
       title: "Kit de prensa · Caxitlán"
-      description: "Nota de prensa, datos del proyecto e imágenes de Caxitlán."
+      description: "Kit de prensa de Caxitlán: nota de prensa, datos del proyecto, semblanza e imágenes de Mario Alberto Chávez Cárdenas."
+    error404:
+      title: "Página no encontrada · Caxitlán"
+    error500:
+      title: "Error del servidor · Caxitlán"
     default:
       title: "Caxitlán"
+    imagen_alt: "Caxitlán: fotografía de Mario Alberto Chávez Cárdenas en Colima"
+    foto_caption: "Caxitlán, fotografía %{numero} de %{total}"
+    genero: "Fotografía documental"
