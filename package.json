@@ -8,8 +8,7 @@
     "esbuild-dev": "node esbuild.config.js --watch"
   },
   "devDependencies": {
-    "esbuild": "^0.20.2",
-    "glob": "^10.3.3",
+    "esbuild": "^0.28.2",
     "postcss": "^8.5.3",
     "postcss-flexbugs-fixes": "^5.0.2",
     "postcss-import": "^15.1.0",
