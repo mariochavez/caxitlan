@@ -43,8 +43,6 @@ en:
     titulo: "Caxitlán · %{count} photographs"
     desliza: Scroll down
     teclas: "↓ ↑ or J K to move"
-    lugar_vacio: "[Place]"
-    anio_vacio: "[year]"
   texto:
     eyebrow: About the project
     ficha: Details

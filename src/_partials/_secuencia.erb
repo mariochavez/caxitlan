@@ -15,16 +15,13 @@
         ratio = foto["ancho"].to_f / foto["alto"]
         vertical = ratio < 1
         sizes = vertical ? "calc((100vh - 160px) * #{ratio.round(3)})" : "min(100vw - 80px, 1600px)"
-        anio = foto["fecha"].to_s[0, 4]
-        lugar = [foto["lugar"], foto["municipio"], "Colima"].reject { |part| part.to_s.empty? }.join(", ")
       %>
       <figure id="<%= foto["id"] %>" class="sequence-figure" style="--ratio: <%= ratio.round(4) %>"
               data-sequence-target="figure">
         <div class="sequence-photo">
           <%= render Picture.new(foto:, perfil: :sequence, posicion: index, sizes:) %>
-          <figcaption class="mt-3 flex justify-between gap-6 font-mono text-data text-quiet">
-            <span><%= lugar %> · <%= anio.empty? ? t("secuencia.anio_vacio") : anio %></span>
-            <span class="shrink-0 tabular-nums"><%= foto["id"] %> / <%= total %></span>
+          <figcaption class="mt-3 text-right font-mono text-data tabular-nums text-quiet">
+            <%= foto["id"] %> / <%= total %>
           </figcaption>
         </div>
       </figure>

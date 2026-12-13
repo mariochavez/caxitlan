@@ -43,8 +43,6 @@ es:
     titulo: "Caxitlán · %{count} fotografías"
     desliza: Desliza hacia abajo
     teclas: "↓ ↑ o J K para avanzar"
-    lugar_vacio: "[Lugar]"
-    anio_vacio: "[año]"
   texto:
     eyebrow: Sobre el proyecto
     ficha: Ficha

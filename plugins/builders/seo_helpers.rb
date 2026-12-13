@@ -164,7 +164,6 @@ class Builders::SeoHelpers < SiteBuilder
       "associatedMedia" => fotos.filter_map do |foto|
         entry = manifest[foto["id"]] or next
         largest = entry.dig("sizes", "sequence")&.last or next
-        place = [foto["lugar"], foto["municipio"]].reject { |part| part.to_s.empty? || part.start_with?("[") }
         {
           "@type" => "ImageObject",
           "contentUrl" => absolute("/images/fotos/#{largest["webp"]}"),
@@ -175,9 +174,8 @@ class Builders::SeoHelpers < SiteBuilder
           "creator" => author,
           "creditText" => name,
           "copyrightNotice" => "© #{name}",
-          "contentLocation" => { "@type" => "Place", "name" => [*place, "Colima, México"].join(", ") },
-          "dateCreated" => foto["fecha"].to_s.empty? ? nil : foto["fecha"].to_s
-        }.compact
+          "contentLocation" => { "@type" => "Place", "name" => "Colima, México" }
+        }
       end
     }
   end

@@ -207,15 +207,12 @@ namespace :images do
     puts "No master for: #{missing.join(", ")}" if missing.any?
   end
 
-  desc "List photos missing alt text, place or date"
+  desc "List photos missing alt text or generated images"
   task :check do
     problems = ImagePipeline.fotos.filter_map do |foto|
       gaps = []
       gaps << "alt_es" if foto["alt_es"].to_s.strip.empty?
       gaps << "alt_en" if foto["alt_en"].to_s.strip.empty?
-      gaps << "lugar" if foto["lugar"].to_s.strip.empty? || foto["lugar"].start_with?("[")
-      gaps << "municipio" if foto["municipio"].to_s.strip.empty? || foto["municipio"].start_with?("[")
-      gaps << "fecha" if foto["fecha"].to_s.strip.empty?
       gaps << "imágenes" unless ImagePipeline.manifest.key?(foto["id"])
       "#{foto["id"]}: #{gaps.join(", ")}" if gaps.any?
     end

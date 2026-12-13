@@ -35,7 +35,7 @@ resizes anything.
 ```sh
 brew install vips                       # once
 bin/bridgetown images:build SRC=~/Pictures/Caxitlan/masters
-bin/bridgetown images:check             # missing alt text, place or date
+bin/bridgetown images:check             # missing alt text or images
 bin/bridgetown images:clean SRC=~/Pictures/Caxitlan/masters
 ```
 
