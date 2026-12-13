@@ -40,7 +40,12 @@
       ]
     },
     "og": {
-      "src": "caxitlan-01-og-440707.jpg",
+      "src": "caxitlan-01-og-a379ff.jpg",
+      "width": 1200,
+      "height": 630
+    },
+    "og_fit": {
+      "src": "caxitlan-01-og-fit-440707.jpg",
       "width": 1200,
       "height": 630
     },
@@ -57,7 +62,8 @@
       "caxitlan-01-640-e8ba49.avif",
       "caxitlan-01-960-239609.webp",
       "caxitlan-01-960-badb3b.avif",
-      "caxitlan-01-og-440707.jpg"
+      "caxitlan-01-og-a379ff.jpg",
+      "caxitlan-01-og-fit-440707.jpg"
     ]
   },
   "02": {

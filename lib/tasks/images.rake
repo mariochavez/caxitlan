@@ -120,10 +120,13 @@ module ImagePipeline
       "sizes" => sizes
     }
 
-    if share
-      name = save_hashed(share_image(master, share), "#{base}-og", "jpg", Q: SHARE[:quality], keep:)
+    # Share images: "og" is cropped to fill 1200 × 630 (home); "og_fit" shows
+    # the whole photo on the page background (sequence).
+    Array(share).each do |mode|
+      key = mode == :crop ? "og" : "og_fit"
+      name = save_hashed(share_image(master, mode), "#{base}-#{key.tr("_", "-")}", "jpg", Q: SHARE[:quality], keep:)
       files << name
-      entry["og"] = { "src" => name, "width" => SHARE[:width], "height" => SHARE[:height] }
+      entry[key] = { "src" => name, "width" => SHARE[:width], "height" => SHARE[:height] }
     end
 
     entry["files"] = files.sort
@@ -131,8 +134,8 @@ module ImagePipeline
     entry
   end
 
-  # :crop fills 1200 × 630 (home share image); :fit places the whole photo on
-  # the page background (sequence share image), so vertical photos get margins.
+  # :crop fills 1200 × 630; :fit places the whole photo on the page
+  # background, so vertical photos get side margins.
   def share_image(master, mode)
     if mode == :crop
       Vips::Image.thumbnail(master, SHARE[:width], height: SHARE[:height], crop: :attention, export_profile: "srgb")
@@ -184,14 +187,15 @@ namespace :images do
       master = ImagePipeline.master_for(src, id)
       next missing << id unless master
 
-      share = if foto["og"] then :crop
-              elsif index.zero? then :fit
-              end
+      # The first photo also gets a cropped share image, used for the home
+      # page until a photo is marked og: true (open decision 6).
+      share = []
+      share << :crop if foto["og"] || index.zero?
+      share << :fit if index.zero?
       entry = manifest[id]
-      wants_share = !share.nil?
-      if !force && ImagePipeline.up_to_date?(entry, master) && wants_share == entry.key?("og")
-        next
-      end
+      has = entry ? %w[og og_fit].select { |key| entry.key?(key) } : []
+      wanted = share.map { |mode| mode == :crop ? "og" : "og_fit" }
+      next if !force && ImagePipeline.up_to_date?(entry, master) && has.sort == wanted.sort
 
       ImagePipeline.remove_files(entry)
       manifest[id] = updated[id] = ImagePipeline.build_one(foto, master, share:)

@@ -84,12 +84,6 @@ Bridgetown.configure do |config|
   # init :"bridgetown-routes"
   #
 
-  # SEO plugin
-  init :"bridgetown-seo-tag"
-
-  # Sitemap plugin
-  init :"bridgetown-sitemap"
-
   # We also recommend that if you're using Roda routes you include this plugin
   # so you can get a generated routes list in `.routes.json`. You can then run
   # `bin/bridgetown roda:routes` to print the routes. (This will require you to

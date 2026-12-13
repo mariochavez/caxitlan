@@ -35,9 +35,6 @@ gem "puma", "< 7"
 # Or for faster parsing of HTML-only resources via Inspectors, use Nokolexbor:
 # gem "nokolexbor", "~> 0.5"
 
-gem "bridgetown-seo-tag", "~> 7.0"
-
-gem "bridgetown-sitemap", "~> 3.0"
 
 # Image pipeline (rake images:build). Needs libvips: brew install vips
 group :development do
