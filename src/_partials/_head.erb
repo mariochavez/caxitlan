@@ -2,6 +2,10 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="turbo-view-transition" content="true">
+  <%# No cached preview on link visits: the fresh page arrives fast, and a
+      preview followed by the real render makes the page jump. Back/forward
+      still restore from the cache. %>
+  <meta name="turbo-cache-control" content="no-preview">
   <meta name="color-scheme" content="light">
 
   <link rel="preload" href="/fonts/newsreader-roman.woff2" as="font" type="font/woff2" crossorigin>

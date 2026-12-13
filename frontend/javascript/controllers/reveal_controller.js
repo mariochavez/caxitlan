@@ -4,6 +4,7 @@ import { Controller } from "@hotwired/stimulus"
 // rise (CSS, keyed off data-reveal-state). Items in view on arrival appear in
 // a short stagger. Nothing happens under reduced motion, and items are only
 // hidden after the controller connects, so without JS everything shows.
+// Items already shown (a page restored from Turbo's cache) stay as they are.
 export default class extends Controller {
   static targets = ["item"]
   static values = { stagger: { type: Number, default: 60 } }
@@ -15,10 +16,12 @@ export default class extends Controller {
       rootMargin: "0px 0px -6% 0px",
       threshold: 0.08
     })
-    this.itemTargets.forEach((item) => {
-      item.dataset.revealState = "hidden"
-      this.observer.observe(item)
-    })
+    this.itemTargets
+      .filter((item) => item.dataset.revealState !== "shown")
+      .forEach((item) => {
+        item.dataset.revealState = "hidden"
+        this.observer.observe(item)
+      })
   }
 
   disconnect() {
