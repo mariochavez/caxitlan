@@ -3,9 +3,8 @@
     <p class="max-w-[28rem]"><%= t "footer.apoyo" %></p>
     <p>
       © 2026 <%= site.metadata.author.name %>
-      <span class="max-md:hidden">·
-        <a href="<%= site.metadata.author.url %>" class="link-rule" data-turbo="false" rel="me"><%= site.metadata.author.url.sub(%r{\Ahttps?://}, "") %></a>
-      </span>
+      <span class="max-md:hidden" aria-hidden="true">·</span>
+      <a href="<%= site.metadata.author.url %>" class="link-rule relative max-md:mt-1 max-md:block max-md:w-fit after:absolute after:inset-x-0 after:-inset-y-[15px] after:content-['']" data-turbo="false" rel="me"><%= site.metadata.author.url.sub(%r{\Ahttps?://}, "") %></a>
     </p>
   </div>
 </footer>
