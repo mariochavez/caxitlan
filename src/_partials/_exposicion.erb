@@ -15,7 +15,7 @@
       <p class="eyebrow">
         <%= t("sala.eyebrow", festival:, edicion: localized(e["festival"], "edicion")).sub("Caxitlán", %(<a href="#{t "home_url"}" class="link-rule">Caxitlán</a>)).html_safe %>
       </p>
-      <h1 class="mt-4 max-w-[12ch] text-h1 font-light"><%= e["titulo"] %></h1>
+      <h1 class="mt-4 max-w-[12ch] text-h1 font-light" lang="es"><%= e["titulo"] %></h1>
       <% if locale == "en" %>
         <p class="mt-4 text-body italic text-soft"><%= e["titulo_glosa_en"] %></p>
       <% end %>
