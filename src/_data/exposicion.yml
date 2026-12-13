@@ -1,0 +1,89 @@
+# Una exposición, que queda como registro cuando cierra.
+# fecha_fin es solo el mes: el sitio la considera abierta hasta el último día de ese mes.
+titulo: Aquello que permanece en la tierra
+titulo_glosa_en: That which remains in the land
+slug: aquello-que-permanece-en-la-tierra
+festival:
+  nombre: FotoSeptiembre 2026
+  edicion_es: 16.ª edición
+  edicion_en: 16th edition
+  nombre_largo: FotoSeptiembre, Festival Internacional de Fotografía de México
+curaduria: Ingrid Hernández
+sede:
+  nombre: Pinacoteca Universitaria
+  institucion: Universidad de Colima
+  calle: Vicente Guerrero 35
+  colonia: Centro
+  ciudad: Colima
+  region: Colima
+  pais: MX
+horario_es: Mar a sáb, 10 a 20 h · Dom, 10 a 14 h
+horario_en: Tue to Sat, 10 am to 8 pm · Sun, 10 am to 2 pm
+entrada_es: Entrada libre
+entrada_en: Free admission
+fecha_inicio: 2026-10-09
+fecha_fin: 2026-12
+
+descripcion_es: Una selección de Caxitlán en la Pinacoteca Universitaria de la Universidad de Colima, con curaduría de Ingrid Hernández.
+descripcion_en: A selection from Caxitlán at the Pinacoteca Universitaria of the Universidad de Colima, curated by Ingrid Hernández.
+visitas_intro_es: "La exposición con su público: la inauguración, los recorridos y las actividades en sala."
+visitas_intro_en: "The exhibition with its public: the opening, the guided tours and the activities in the gallery."
+
+# Texto de Ingrid Hernández, palabra por palabra. Pendiente: Mario lo envía.
+texto_sala_es:
+  - "[Texto de sala de Ingrid Hernández — pendiente]"
+# Borrador del spec; necesita la aprobación de Ingrid Hernández (decisión abierta 5).
+texto_sala_en_pendiente_aprobacion: true
+texto_sala_en:
+  - "Caxitlán offers a reflection on the territory of Colima that moves the gaze away from the traditional representation of landscape toward a broader understanding, one in which the non-human is no longer background but protagonist. From a perspective that interweaves the political, the symbolic and the affective, the images explore the many relationships that shape life in this territory."
+  - "The artist arrived in Colima almost fifteen years ago. Over that time, his knowledge of the region's history took shape in fragments: through conversations, journeys across the region and chance findings."
+  - "Through portraiture, landscape and scenes of everyday life, the project records moments in which different times coexist: salt-making practices that predate the conquest, crops introduced during the colonial period that sustain today's economies, and rituals where Indigenous worldviews and Catholic traditions converge."
+  - "In this context, non-human natures emerge as decisive forces. The tides of the Cuyutlán lagoon, the solar cycles, the topography of the valley and volcanic activity condition life and give it its order. The salinero, the salt worker, does not extract a resource: he takes part in a system that precedes and exceeds him. In the same way, plant species introduced during colonization — coconut, banana, mango — have transformed the landscape with an agency of their own, becoming part of the region's productive cycles."
+  - "The project insists on returning to the same places at different moments, attending to the variations that the seasons, agricultural cycles and ritual practices bring. With an attentive, contemplative and patient eye, Mario shows the rhythms of human and non-human life in a place dense with syncretism."
+  - "His work centers on the forces that shape life in this place. The question that runs through the project widens: not only who we are as inhabitants of this territory, but also what inhabits us, what precedes us, and what — beyond our will — continues to give shape to our existence."
+
+# Vistas de sala: archivo vacío hasta que lleguen los masters (decisión abierta 4).
+vistas_sala:
+  - { archivo: "", muro: general,      etiqueta_es: Vista general,                 etiqueta_en: General view,                alt_es: "", alt_en: "" }
+  - { archivo: "", muro: derecho,      etiqueta_es: Muro derecho,                  etiqueta_en: Right wall,                  alt_es: "", alt_en: "" }
+  - { archivo: "", muro: sur,          etiqueta_es: Muro sur,                      etiqueta_en: South wall,                  alt_es: "", alt_en: "" }
+  - { archivo: "", muro: izquierdo,    etiqueta_es: Muro izquierdo,                etiqueta_en: Left wall,                   alt_es: "", alt_en: "" }
+  - { archivo: "", muro: izquierdo-2,  etiqueta_es: "Muro izquierdo, continuación", etiqueta_en: "Left wall, continued",    alt_es: "", alt_en: "" }
+  - { archivo: "", muro: derecho-2,    etiqueta_es: "Muro derecho, continuación",  etiqueta_en: "Right wall, continued",     alt_es: "", alt_en: "" }
+  - { archivo: "", muro: detalle,      etiqueta_es: "[Detalle]",                   etiqueta_en: "[Detail]",                  alt_es: "", alt_en: "" }
+
+visitas:
+  - { archivo: "", actividad: "[Actividad, fecha]", fecha: "", alt_es: "", alt_en: "" }
+  - { archivo: "", actividad: "[Actividad, fecha]", fecha: "", alt_es: "", alt_en: "" }
+  - { archivo: "", actividad: "[Actividad, fecha]", fecha: "", alt_es: "", alt_en: "" }
+  - { archivo: "", actividad: "[Actividad, fecha]", fecha: "", alt_es: "", alt_en: "" }
+  - { archivo: "", actividad: "[Actividad, fecha]", fecha: "", alt_es: "", alt_en: "" }
+  - { archivo: "", actividad: "[Actividad, fecha]", fecha: "", alt_es: "", alt_en: "" }
+
+# Programa. titulo_en pendiente: Mario envía la versión en inglés.
+programa:
+  - { fecha: 2026-09-22, hasta: 2026-10-27, titulo: "Taller «Punto de partida»", lugar: Espacio Cultural 399, titulo_en: "" }
+  - { fecha: 2026-10-08, titulo: "Charla «Las decisiones detrás de la imagen», con Ingrid Hernández", lugar: Museo Palacio Colima, titulo_en: "" }
+  - { fecha: 2026-10-09, titulo: Inauguración, lugar: Pinacoteca Universitaria, titulo_en: "" }
+  - { fecha: 2026-10-29, titulo: "«Lo que ya estaba ahí», exposición colectiva del taller", lugar: Museo Palacio Colima, titulo_en: "" }
+  - { fecha: 2026-11-12, titulo: "Charla «Fotografiando desde el territorio de Colima», con Javier Flores Cruz", lugar: Pinacoteca Universitaria, titulo_en: "" }
+  - { fecha: 2026-12-03, titulo: Noche de museo fotográfico, lugar: Museo Palacio y Pinacoteca Universitaria, titulo_en: "" }
+
+# url vacía hasta que Mario envíe los enlaces.
+prensa:
+  - { titulo: "Colima vuelve a FotoSeptiembre, 21 años después", medio: foto.mariochavez.io, fecha: "", url: "" }
+  - { titulo: "Regresa Colima a FOTOSEPTIEMBRE, 21 años después", medio: "Candelario González, agosto 2026", fecha: 2026-08, url: "" }
+  - { titulo: "FOTOSEPTIEMBRE 2026, programa de sedes", medio: Centro de la Imagen, fecha: "", url: "" }
+  - { titulo: "Charla e inauguración, crónica en fotos", medio: foto.mariochavez.io, fecha: "", url: "" }
+
+# En el orden de la cédula de sala.
+creditos:
+  - FotoSeptiembre, Festival Internacional de Fotografía de México
+  - Secretaría de Cultura
+  - Sistema de Apoyos a la Creación y Proyectos Culturales
+  - Gobierno del Estado de Colima, Secretaría de Educación y Cultura, Subsecretaría de Cultura
+  - Universidad de Colima
+apoyos:
+  - Agencia f/64
+  - Galería Ego
+  - Megaprint

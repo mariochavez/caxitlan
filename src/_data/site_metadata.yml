@@ -1,34 +1,16 @@
-# Site settings
-# These are used to personalize your new site. If you look in the HTML files,
-# you will see them accessed via {{ site.metadata.title }}, {{ site.metadata.email }}, and so on.
-# You can create any custom variable you would like, and they will be accessible
-# in the templates via {{ site.metadata.myvariable }}.
-
 title: Caxitlán
-tagline: ""
-description: >-
-  Proyecto fotográfico que explora la identidad colimense contemporánea desde las raíces coloniales,
-  recorriendo la ruta histórica de la conquista en Colima para revelar las complejidades del mestizaje
-  y su influencia en la sociedad actual.
+description: "Más que buscar respuestas, Caxitlán es una meditación visual sobre el complejo tejido que nos conforma."
+description_en: "Photographs of Colima by Mario Alberto Chávez Cárdenas, from 2023 onwards."
+lang: es_MX
 
 author:
   name: Mario Alberto Chávez Cárdenas
   email: mario@f64.io
   url: https://foto.mariochavez.io
-
-twitter:
-  username: mario_chavez
-  card: summary_large_image
+  instagram: "" # pendiente: Mario envía la URL
 
 project:
-  photographer: Mario Alberto Chávez Cárdenas
-  year: 2025
+  name: Caxitlán
+  year_started: 2023
   location: Colima, México
-  technique: Formato medio digital
-  theme: Identidad colimense, mestizaje cultural y historia colonial
-
-defaults:
-  - scope:
-      path: ""
-    values:
-      image: /images/caxitlan-cover.jpg
+  funder: Sistema de Apoyos a la Creación y Proyectos Culturales
