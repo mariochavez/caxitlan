@@ -38,3 +38,8 @@ gem "puma", "< 7"
 gem "bridgetown-seo-tag", "~> 7.0"
 
 gem "bridgetown-sitemap", "~> 3.0"
+
+# Image pipeline (rake images:build). Needs libvips: brew install vips
+group :development do
+  gem "ruby-vips", "~> 2.2"
+end

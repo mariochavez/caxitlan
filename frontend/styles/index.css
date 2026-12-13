@@ -176,11 +176,11 @@
 }
 
 /* reveal controller: items start hidden only once JS has connected */
-[data-reveal-state="hidden"] {
+[data-reveal-state-value="hidden"] {
   opacity: 0;
   transform: translateY(8px);
 }
-[data-reveal-state="shown"] {
+[data-reveal-state-value="shown"] {
   opacity: 1;
   transform: none;
   transition:
@@ -189,10 +189,10 @@
 }
 
 /* image-fade controller */
-[data-image-fade-state="loading"] {
+[data-image-fade-state-value="loading"] {
   opacity: 0;
 }
-[data-image-fade-state="loaded"] {
+[data-image-fade-state-value="loaded"] {
   opacity: 1;
   transition: opacity 400ms var(--ease-out-soft);
 }
@@ -209,7 +209,7 @@
   ::view-transition-new(*) {
     animation: none !important;
   }
-  [data-reveal-state="hidden"] {
+  [data-reveal-state-value="hidden"] {
     opacity: 1;
     transform: none;
   }

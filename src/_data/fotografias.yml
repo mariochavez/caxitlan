@@ -10,19 +10,19 @@
   fecha: ""
   alt_es: ""
   alt_en: ""
-  color: "#8a8478"
+  color: "#403b2d"
   og: false
 - id: "02"
   archivo: caxitlan-02
   original: caxitlan-2
-  ancho: 1512
-  alto: 1890
+  ancho: 1210
+  alto: 1512
   lugar: "[Lugar]"
   municipio: "[Municipio]"
   fecha: ""
   alt_es: ""
   alt_en: ""
-  color: "#8a8478"
+  color: "#424229"
   og: false
 - id: "03"
   archivo: caxitlan-03
@@ -34,7 +34,7 @@
   fecha: ""
   alt_es: ""
   alt_en: ""
-  color: "#8a8478"
+  color: "#898677"
   og: false
 - id: "04"
   archivo: caxitlan-04
@@ -46,7 +46,7 @@
   fecha: ""
   alt_es: ""
   alt_en: ""
-  color: "#8a8478"
+  color: "#58563c"
   og: false
 - id: "05"
   archivo: caxitlan-05
@@ -58,7 +58,7 @@
   fecha: ""
   alt_es: ""
   alt_en: ""
-  color: "#8a8478"
+  color: "#a49a89"
   og: false
 - id: "06"
   archivo: caxitlan-06
@@ -70,7 +70,7 @@
   fecha: ""
   alt_es: ""
   alt_en: ""
-  color: "#8a8478"
+  color: "#878464"
   og: false
 - id: "07"
   archivo: caxitlan-07
@@ -82,7 +82,7 @@
   fecha: ""
   alt_es: ""
   alt_en: ""
-  color: "#8a8478"
+  color: "#908b71"
   og: false
 - id: "08"
   archivo: caxitlan-08
@@ -94,7 +94,7 @@
   fecha: ""
   alt_es: ""
   alt_en: ""
-  color: "#8a8478"
+  color: "#908e6f"
   og: false
 - id: "09"
   archivo: caxitlan-09
@@ -106,19 +106,19 @@
   fecha: ""
   alt_es: ""
   alt_en: ""
-  color: "#8a8478"
+  color: "#979082"
   og: false
 - id: "10"
   archivo: caxitlan-10
   original: caxitlan-10
-  ancho: 1512
-  alto: 1890
+  ancho: 1210
+  alto: 1512
   lugar: "[Lugar]"
   municipio: "[Municipio]"
   fecha: ""
   alt_es: ""
   alt_en: ""
-  color: "#8a8478"
+  color: "#887d54"
   og: false
 - id: "11"
   archivo: caxitlan-11
@@ -130,7 +130,7 @@
   fecha: ""
   alt_es: ""
   alt_en: ""
-  color: "#8a8478"
+  color: "#9ea09e"
   og: false
 - id: "12"
   archivo: caxitlan-12
@@ -142,7 +142,7 @@
   fecha: ""
   alt_es: ""
   alt_en: ""
-  color: "#8a8478"
+  color: "#938979"
   og: false
 - id: "13"
   archivo: caxitlan-13
@@ -154,7 +154,7 @@
   fecha: ""
   alt_es: ""
   alt_en: ""
-  color: "#8a8478"
+  color: "#b7ae9b"
   og: false
 - id: "14"
   archivo: caxitlan-14
@@ -166,19 +166,19 @@
   fecha: ""
   alt_es: ""
   alt_en: ""
-  color: "#8a8478"
+  color: "#aca085"
   og: false
 - id: "15"
   archivo: caxitlan-15
   original: caxitlan-15
-  ancho: 1512
-  alto: 1890
+  ancho: 1210
+  alto: 1512
   lugar: "[Lugar]"
   municipio: "[Municipio]"
   fecha: ""
   alt_es: ""
   alt_en: ""
-  color: "#8a8478"
+  color: "#8d8a7f"
   og: false
 - id: "16"
   archivo: caxitlan-16
@@ -190,7 +190,7 @@
   fecha: ""
   alt_es: ""
   alt_en: ""
-  color: "#8a8478"
+  color: "#948e82"
   og: false
 - id: "17"
   archivo: caxitlan-17
@@ -202,7 +202,7 @@
   fecha: ""
   alt_es: ""
   alt_en: ""
-  color: "#8a8478"
+  color: "#b7b1a0"
   og: false
 - id: "18"
   archivo: caxitlan-18
@@ -214,43 +214,43 @@
   fecha: ""
   alt_es: ""
   alt_en: ""
-  color: "#8a8478"
+  color: "#c1baac"
   og: false
 - id: "19"
   archivo: caxitlan-19
   original: caxitlan-19
-  ancho: 1512
-  alto: 1890
+  ancho: 1210
+  alto: 1512
   lugar: "[Lugar]"
   municipio: "[Municipio]"
   fecha: ""
   alt_es: ""
   alt_en: ""
-  color: "#8a8478"
+  color: "#b5ab96"
   og: false
 - id: "20"
   archivo: caxitlan-20
   original: caxitlan-20
-  ancho: 1512
-  alto: 1890
+  ancho: 1210
+  alto: 1512
   lugar: "[Lugar]"
   municipio: "[Municipio]"
   fecha: ""
   alt_es: ""
   alt_en: ""
-  color: "#8a8478"
+  color: "#a19b91"
   og: false
 - id: "21"
   archivo: caxitlan-21
   original: caxitlan-21
-  ancho: 1512
-  alto: 1890
+  ancho: 1210
+  alto: 1512
   lugar: "[Lugar]"
   municipio: "[Municipio]"
   fecha: ""
   alt_es: ""
   alt_en: ""
-  color: "#8a8478"
+  color: "#908774"
   og: false
 - id: "22"
   archivo: caxitlan-22
@@ -262,7 +262,7 @@
   fecha: ""
   alt_es: ""
   alt_en: ""
-  color: "#8a8478"
+  color: "#7e786a"
   og: false
 - id: "23"
   archivo: caxitlan-23
@@ -274,19 +274,19 @@
   fecha: ""
   alt_es: ""
   alt_en: ""
-  color: "#8a8478"
+  color: "#999789"
   og: false
 - id: "24"
   archivo: caxitlan-24
   original: caxitlan-24
-  ancho: 1512
-  alto: 1890
+  ancho: 1210
+  alto: 1512
   lugar: "[Lugar]"
   municipio: "[Municipio]"
   fecha: ""
   alt_es: ""
   alt_en: ""
-  color: "#8a8478"
+  color: "#8e8d82"
   og: false
 - id: "25"
   archivo: caxitlan-25
@@ -298,7 +298,7 @@
   fecha: ""
   alt_es: ""
   alt_en: ""
-  color: "#8a8478"
+  color: "#a6a299"
   og: false
 - id: "26"
   archivo: caxitlan-26
@@ -310,7 +310,7 @@
   fecha: ""
   alt_es: ""
   alt_en: ""
-  color: "#8a8478"
+  color: "#8b8981"
   og: false
 - id: "27"
   archivo: caxitlan-27
@@ -322,7 +322,7 @@
   fecha: ""
   alt_es: ""
   alt_en: ""
-  color: "#8a8478"
+  color: "#97948a"
   og: false
 - id: "28"
   archivo: caxitlan-28
@@ -334,7 +334,7 @@
   fecha: ""
   alt_es: ""
   alt_en: ""
-  color: "#8a8478"
+  color: "#a5a092"
   og: false
 - id: "29"
   archivo: caxitlan-29
@@ -346,7 +346,7 @@
   fecha: ""
   alt_es: ""
   alt_en: ""
-  color: "#8a8478"
+  color: "#a7a191"
   og: false
 - id: "30"
   archivo: caxitlan-30
@@ -358,7 +358,7 @@
   fecha: ""
   alt_es: ""
   alt_en: ""
-  color: "#8a8478"
+  color: "#a59f84"
   og: false
 - id: "31"
   archivo: caxitlan-31
@@ -370,19 +370,19 @@
   fecha: ""
   alt_es: ""
   alt_en: ""
-  color: "#8a8478"
+  color: "#bdb5a3"
   og: false
 - id: "32"
   archivo: caxitlan-32
   original: caxitlan-32
-  ancho: 1512
-  alto: 1890
+  ancho: 1210
+  alto: 1512
   lugar: "[Lugar]"
   municipio: "[Municipio]"
   fecha: ""
   alt_es: ""
   alt_en: ""
-  color: "#8a8478"
+  color: "#a5a296"
   og: false
 - id: "33"
   archivo: caxitlan-33
@@ -394,19 +394,19 @@
   fecha: ""
   alt_es: ""
   alt_en: ""
-  color: "#8a8478"
+  color: "#6d6758"
   og: false
 - id: "34"
   archivo: caxitlan-34
   original: caxitlan-34
-  ancho: 1512
-  alto: 1890
+  ancho: 1210
+  alto: 1512
   lugar: "[Lugar]"
   municipio: "[Municipio]"
   fecha: ""
   alt_es: ""
   alt_en: ""
-  color: "#8a8478"
+  color: "#a9a69f"
   og: false
 - id: "35"
   archivo: caxitlan-35
@@ -418,7 +418,7 @@
   fecha: ""
   alt_es: ""
   alt_en: ""
-  color: "#8a8478"
+  color: "#90928d"
   og: false
 - id: "36"
   archivo: caxitlan-36
@@ -430,19 +430,19 @@
   fecha: ""
   alt_es: ""
   alt_en: ""
-  color: "#8a8478"
+  color: "#7a7a6f"
   og: false
 - id: "37"
   archivo: caxitlan-37
   original: caxitlan-37
-  ancho: 1512
-  alto: 1890
+  ancho: 1210
+  alto: 1512
   lugar: "[Lugar]"
   municipio: "[Municipio]"
   fecha: ""
   alt_es: ""
   alt_en: ""
-  color: "#8a8478"
+  color: "#9d9992"
   og: false
 - id: "38"
   archivo: caxitlan-38
@@ -454,7 +454,7 @@
   fecha: ""
   alt_es: ""
   alt_en: ""
-  color: "#8a8478"
+  color: "#9a9a93"
   og: false
 - id: "39"
   archivo: caxitlan-39
@@ -466,7 +466,7 @@
   fecha: ""
   alt_es: ""
   alt_en: ""
-  color: "#8a8478"
+  color: "#8d8881"
   og: false
 - id: "40"
   archivo: caxitlan-40
@@ -478,19 +478,19 @@
   fecha: ""
   alt_es: ""
   alt_en: ""
-  color: "#8a8478"
+  color: "#7f7d61"
   og: false
 - id: "41"
   archivo: caxitlan-41
   original: caxitlan-41
-  ancho: 1512
-  alto: 1890
+  ancho: 1210
+  alto: 1512
   lugar: "[Lugar]"
   municipio: "[Municipio]"
   fecha: ""
   alt_es: ""
   alt_en: ""
-  color: "#8a8478"
+  color: "#776450"
   og: false
 - id: "42"
   archivo: caxitlan-42
@@ -502,7 +502,7 @@
   fecha: ""
   alt_es: ""
   alt_en: ""
-  color: "#8a8478"
+  color: "#98948a"
   og: false
 - id: "43"
   archivo: caxitlan-43
@@ -514,43 +514,43 @@
   fecha: ""
   alt_es: ""
   alt_en: ""
-  color: "#8a8478"
+  color: "#604e3a"
   og: false
 - id: "44"
   archivo: caxitlan-44
   original: caxitlan-44
-  ancho: 1512
-  alto: 1890
+  ancho: 1210
+  alto: 1512
   lugar: "[Lugar]"
   municipio: "[Municipio]"
   fecha: ""
   alt_es: ""
   alt_en: ""
-  color: "#8a8478"
+  color: "#878f91"
   og: false
 - id: "45"
   archivo: caxitlan-45
   original: caxitlan-45
-  ancho: 1512
-  alto: 1890
+  ancho: 1210
+  alto: 1512
   lugar: "[Lugar]"
   municipio: "[Municipio]"
   fecha: ""
   alt_es: ""
   alt_en: ""
-  color: "#8a8478"
+  color: "#aba397"
   og: false
 - id: "46"
   archivo: caxitlan-46
   original: caxitlan-46
-  ancho: 1512
-  alto: 1890
+  ancho: 1210
+  alto: 1512
   lugar: "[Lugar]"
   municipio: "[Municipio]"
   fecha: ""
   alt_es: ""
   alt_en: ""
-  color: "#8a8478"
+  color: "#8b797a"
   og: false
 - id: "47"
   archivo: caxitlan-47
@@ -562,7 +562,7 @@
   fecha: ""
   alt_es: ""
   alt_en: ""
-  color: "#8a8478"
+  color: "#797970"
   og: false
 - id: "48"
   archivo: caxitlan-48
@@ -574,7 +574,7 @@
   fecha: ""
   alt_es: ""
   alt_en: ""
-  color: "#8a8478"
+  color: "#73736b"
   og: false
 - id: "49"
   archivo: caxitlan-49
@@ -586,19 +586,19 @@
   fecha: ""
   alt_es: ""
   alt_en: ""
-  color: "#8a8478"
+  color: "#c2bcac"
   og: false
 - id: "50"
   archivo: caxitlan-50
   original: caxitlan-50
-  ancho: 1512
-  alto: 1890
+  ancho: 1210
+  alto: 1512
   lugar: "[Lugar]"
   municipio: "[Municipio]"
   fecha: ""
   alt_es: ""
   alt_en: ""
-  color: "#8a8478"
+  color: "#8b8369"
   og: false
 - id: "51"
   archivo: caxitlan-51
@@ -610,19 +610,19 @@
   fecha: ""
   alt_es: ""
   alt_en: ""
-  color: "#8a8478"
+  color: "#93988b"
   og: false
 - id: "52"
   archivo: caxitlan-52
   original: caxitlan-52
-  ancho: 1512
-  alto: 1890
+  ancho: 1210
+  alto: 1512
   lugar: "[Lugar]"
   municipio: "[Municipio]"
   fecha: ""
   alt_es: ""
   alt_en: ""
-  color: "#8a8478"
+  color: "#a8aeac"
   og: false
 - id: "53"
   archivo: caxitlan-53
@@ -634,19 +634,19 @@
   fecha: ""
   alt_es: ""
   alt_en: ""
-  color: "#8a8478"
+  color: "#939697"
   og: false
 - id: "54"
   archivo: caxitlan-54
   original: caxitlan-54
-  ancho: 1512
-  alto: 1890
+  ancho: 1210
+  alto: 1512
   lugar: "[Lugar]"
   municipio: "[Municipio]"
   fecha: ""
   alt_es: ""
   alt_en: ""
-  color: "#8a8478"
+  color: "#8e8e88"
   og: false
 - id: "55"
   archivo: caxitlan-55
@@ -658,55 +658,55 @@
   fecha: ""
   alt_es: ""
   alt_en: ""
-  color: "#8a8478"
+  color: "#8c969a"
   og: false
 - id: "56"
   archivo: caxitlan-56
   original: caxitlan-56
-  ancho: 1512
-  alto: 1890
+  ancho: 1210
+  alto: 1512
   lugar: "[Lugar]"
   municipio: "[Municipio]"
   fecha: ""
   alt_es: ""
   alt_en: ""
-  color: "#8a8478"
+  color: "#918e8b"
   og: false
 - id: "57"
   archivo: caxitlan-57
   original: caxitlan-57
-  ancho: 1512
-  alto: 1890
+  ancho: 1210
+  alto: 1512
   lugar: "[Lugar]"
   municipio: "[Municipio]"
   fecha: ""
   alt_es: ""
   alt_en: ""
-  color: "#8a8478"
+  color: "#6c665a"
   og: false
 - id: "58"
   archivo: caxitlan-58
   original: caxitlan-58
-  ancho: 1512
-  alto: 1890
+  ancho: 1210
+  alto: 1512
   lugar: "[Lugar]"
   municipio: "[Municipio]"
   fecha: ""
   alt_es: ""
   alt_en: ""
-  color: "#8a8478"
+  color: "#757d81"
   og: false
 - id: "59"
   archivo: caxitlan-59
   original: caxitlan-59
-  ancho: 1512
-  alto: 1890
+  ancho: 1210
+  alto: 1512
   lugar: "[Lugar]"
   municipio: "[Municipio]"
   fecha: ""
   alt_es: ""
   alt_en: ""
-  color: "#8a8478"
+  color: "#7b4f41"
   og: false
 - id: "60"
   archivo: caxitlan-60
@@ -718,79 +718,79 @@
   fecha: ""
   alt_es: ""
   alt_en: ""
-  color: "#8a8478"
+  color: "#6b6a52"
   og: false
 - id: "61"
   archivo: caxitlan-61
   original: caxitlan-61
-  ancho: 1512
-  alto: 1890
+  ancho: 1210
+  alto: 1512
   lugar: "[Lugar]"
   municipio: "[Municipio]"
   fecha: ""
   alt_es: ""
   alt_en: ""
-  color: "#8a8478"
+  color: "#8f938f"
   og: false
 - id: "62"
   archivo: caxitlan-62
   original: caxitlan-62
-  ancho: 1512
-  alto: 1890
+  ancho: 1210
+  alto: 1512
   lugar: "[Lugar]"
   municipio: "[Municipio]"
   fecha: ""
   alt_es: ""
   alt_en: ""
-  color: "#8a8478"
+  color: "#828078"
   og: false
 - id: "63"
   archivo: caxitlan-63
   original: caxitlan-63
-  ancho: 1512
-  alto: 1890
+  ancho: 1210
+  alto: 1512
   lugar: "[Lugar]"
   municipio: "[Municipio]"
   fecha: ""
   alt_es: ""
   alt_en: ""
-  color: "#8a8478"
+  color: "#ababa8"
   og: false
 - id: "64"
   archivo: caxitlan-64
   original: caxitlan-64
-  ancho: 1512
-  alto: 1890
+  ancho: 1210
+  alto: 1512
   lugar: "[Lugar]"
   municipio: "[Municipio]"
   fecha: ""
   alt_es: ""
   alt_en: ""
-  color: "#8a8478"
+  color: "#a4a19b"
   og: false
 - id: "65"
   archivo: caxitlan-65
   original: caxitlan-65
-  ancho: 1512
-  alto: 2016
+  ancho: 1134
+  alto: 1512
   lugar: "[Lugar]"
   municipio: "[Municipio]"
   fecha: ""
   alt_es: ""
   alt_en: ""
-  color: "#8a8478"
+  color: "#8d908a"
   og: false
 - id: "66"
   archivo: caxitlan-66
   original: caxitlan-66
-  ancho: 1512
-  alto: 1890
+  ancho: 1210
+  alto: 1512
   lugar: "[Lugar]"
   municipio: "[Municipio]"
   fecha: ""
   alt_es: ""
   alt_en: ""
-  color: "#8a8478"
+  color: "#c3bfb5"
   og: false
 - id: "67"
   archivo: caxitlan-67
@@ -802,19 +802,19 @@
   fecha: ""
   alt_es: ""
   alt_en: ""
-  color: "#8a8478"
+  color: "#706a5c"
   og: false
 - id: "68"
   archivo: caxitlan-68
   original: caxitlan-68
-  ancho: 1512
-  alto: 1890
+  ancho: 1210
+  alto: 1512
   lugar: "[Lugar]"
   municipio: "[Municipio]"
   fecha: ""
   alt_es: ""
   alt_en: ""
-  color: "#8a8478"
+  color: "#313420"
   og: false
 - id: "69"
   archivo: caxitlan-69
@@ -826,7 +826,7 @@
   fecha: ""
   alt_es: ""
   alt_en: ""
-  color: "#8a8478"
+  color: "#7f7d71"
   og: false
 - id: "70"
   archivo: caxitlan-70
@@ -838,19 +838,19 @@
   fecha: ""
   alt_es: ""
   alt_en: ""
-  color: "#8a8478"
+  color: "#8d8b78"
   og: false
 - id: "71"
   archivo: caxitlan-71
   original: caxitlan-71
-  ancho: 1512
-  alto: 1890
+  ancho: 1210
+  alto: 1512
   lugar: "[Lugar]"
   municipio: "[Municipio]"
   fecha: ""
   alt_es: ""
   alt_en: ""
-  color: "#8a8478"
+  color: "#88867a"
   og: false
 - id: "72"
   archivo: caxitlan-72
@@ -862,5 +862,5 @@
   fecha: ""
   alt_es: ""
   alt_en: ""
-  color: "#8a8478"
+  color: "#7b774e"
   og: false

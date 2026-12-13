@@ -1,0 +1,7 @@
+<picture class="photo-box <%= css_class %>" style="background-color: <%= color %>; aspect-ratio: <%= width %> / <%= height %>">
+  <source type="image/avif" srcset="<%= srcset("avif") %>" sizes="<%= sizes %>">
+  <source type="image/webp" srcset="<%= srcset("webp") %>" sizes="<%= sizes %>">
+  <img src="<%= fallback %>" width="<%= width %>" height="<%= height %>" alt="<%= alt %>"
+       <% loading_attributes.each do |name, value| %><%= name %>="<%= value %>" <% end %>
+       data-controller="image-fade" data-action="load->image-fade#show error->image-fade#show">
+</picture>

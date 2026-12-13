@@ -1,6 +1,7 @@
 require 'bridgetown'
 
 Bridgetown.load_tasks
+Dir.glob("lib/tasks/*.rake").each { |task_file| import task_file }
 
 # Run rake without specifying any command to execute a deploy build by default.
 task default: :deploy
