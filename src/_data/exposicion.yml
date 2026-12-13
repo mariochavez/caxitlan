@@ -17,10 +17,14 @@ sede:
   ciudad: Colima
   region: Colima
   pais: MX
-horario_es: Mar a sáb, 10 a 20 h · Dom, 10 a 14 h
-horario_en: Tue to Sat, 10 am to 8 pm · Sun, 10 am to 2 pm
-entrada_es: Entrada libre
-entrada_en: Free admission
+horario_es: ["Martes a sábado, 10 a 20 h", "Domingo, 10 a 14 h"]
+horario_en: ["Tuesday to Saturday, 10 am to 8 pm", "Sunday, 10 am to 2 pm"]
+horario_corto_es: Mar a sáb, 10 a 20 h · Dom, 10 a 14 h
+horario_corto_en: Tue to Sat, 10 am–8 pm · Sun, 10 am–2 pm
+entrada_es: Libre
+entrada_en: Free
+entrada_larga_es: Entrada libre
+entrada_larga_en: Free admission
 fecha_inicio: 2026-10-09
 fecha_fin: 2026-12
 

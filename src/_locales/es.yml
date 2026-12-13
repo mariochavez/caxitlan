@@ -14,3 +14,28 @@ es:
   home_url: /
   footer:
     apoyo: Proyecto apoyado por el Sistema de Apoyos a la Creación y Proyectos Culturales (PECDA 2024)
+  home:
+    eyebrow: "Colima · 2023 — 2025 · %{count} fotografías"
+    lede: "Más que buscar respuestas, Caxitlán es una meditación visual sobre el complejo tejido que nos conforma."
+    secuencia: Ver en secuencia
+    texto: Leer el texto
+    todas: "Ver las %{count}"
+    grid_label: Fotografías del proyecto
+  exposicion:
+    eyebrow_en_sala: "En sala · %{festival}"
+    eyebrow_proxima: "Próximamente en sala · %{festival}"
+    ver: Ver la exposición
+    expuesto: "Expuesto en %{festival}"
+    vista_de_sala: Vista de sala
+    fechas: Fechas
+    horario: Horario
+    direccion: Dirección
+    entrada: Entrada
+    curaduria: Curaduría
+    sede: Sede
+  notice:
+    en_sala: "En sala: «%{titulo}», una selección de Caxitlán · %{sede} · %{festival}"
+    en_sala_corto: "En sala hasta %{mes}: «%{titulo}» · %{sede} · %{festival}"
+    hasta: "Hasta %{mes}"
+    proxima: "Próximamente en sala: «%{titulo}», una selección de Caxitlán · %{sede} · %{festival}"
+    desde: "Desde el %{fecha}"

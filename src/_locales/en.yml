@@ -14,3 +14,28 @@ en:
   home_url: /en/
   footer:
     apoyo: Project supported by the Sistema de Apoyos a la Creación y Proyectos Culturales (PECDA 2024)
+  home:
+    eyebrow: "Colima · 2023 — 2025 · %{count} photographs"
+    lede: "[English statement pending]"
+    secuencia: View as a sequence
+    texto: Read the text
+    todas: "See all %{count}"
+    grid_label: Photographs from the project
+  exposicion:
+    eyebrow_en_sala: "On view · %{festival}"
+    eyebrow_proxima: "Coming soon · %{festival}"
+    ver: See the exhibition
+    expuesto: "Shown at %{festival}"
+    vista_de_sala: Installation view
+    fechas: Dates
+    horario: Hours
+    direccion: Address
+    entrada: Admission
+    curaduria: Curator
+    sede: Venue
+  notice:
+    en_sala: "On view: «%{titulo}», a selection from Caxitlán · %{sede} · %{festival}"
+    en_sala_corto: "On view until %{mes}: «%{titulo}» · %{sede} · %{festival}"
+    hasta: "Until %{mes}"
+    proxima: "Coming soon: «%{titulo}», a selection from Caxitlán · %{sede} · %{festival}"
+    desde: "From %{fecha}"

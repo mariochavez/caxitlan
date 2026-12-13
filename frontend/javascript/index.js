@@ -15,3 +15,8 @@ Object.entries(controllers).forEach(([filename, controller]) => {
     Stimulus.register(identifier, controller.default)
   }
 })
+
+// Controllers that change the DOM undo it before Turbo caches the page.
+document.addEventListener("turbo:before-cache", () => {
+  window.Stimulus.controllers.forEach((controller) => controller.teardown?.())
+})

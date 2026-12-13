@@ -15,6 +15,8 @@ class Picture < Bridgetown::Component
     @css_class = css_class
   end
 
+  def site = Bridgetown::Current.site
+
   def entry = site.data.imagenes&.[](foto["id"])
 
   def render? = !entry.nil?

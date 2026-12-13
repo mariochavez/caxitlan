@@ -1,0 +1,21 @@
+<%
+  estado = exposicion_estado
+  e = exposicion
+  vars = { titulo: e["titulo"], sede: e.dig("sede", "nombre"), festival: e.dig("festival", "nombre") }
+%>
+<% unless estado == :cerrada %>
+  <div class="notice-line bg-band" data-controller="exhibition-state"
+       data-exhibition-state-end-value="<%= exposicion_fin.iso8601 %>">
+    <a href="<%= t "nav.exposicion.url" %>" data-exhibition-state-target="open"
+       class="frame flex min-h-target-phone items-center justify-between gap-6 py-3 font-mono text-data md:min-h-target">
+      <% if estado == :en_sala %>
+        <span class="max-md:hidden"><%= t "notice.en_sala", **vars %></span>
+        <span class="md:hidden"><%= t "notice.en_sala_corto", **vars, mes: exposicion_mes_fin %> →</span>
+        <span class="shrink-0 max-md:hidden"><%= t "notice.hasta", mes: exposicion_mes_fin %> →</span>
+      <% else %>
+        <span><%= t "notice.proxima", **vars %></span>
+        <span class="shrink-0 max-md:hidden"><%= t "notice.desde", fecha: fecha_dia_mes(exposicion_inicio) %> →</span>
+      <% end %>
+    </a>
+  </div>
+<% end %>
