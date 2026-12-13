@@ -1,23 +1,6 @@
 import "$styles/index.css"
-import "$styles/syntax-highlighting.css"
-import * as Turbo from "@hotwired/turbo"
+import "@hotwired/turbo"
 import { Application } from "@hotwired/stimulus"
-
-/**
- * Adds support for declarative shadow DOM. Requires your HTML <head> to include:
- * `<meta name="turbo-cache-control" content="no-cache" />`
- */
-import * as TurboShadow from "turbo-shadow"
-
-/**
- * Uncomment the line below to add transition animations when Turbo navigates.
- * Use data-turbo-transition="false" on your <main> element for pages where
- * you don't want any transition animation.
- */
-// import "./turbo_transitions.js"
-
-// Import all JavaScript & CSS files from src/_components
-import components from "$components/**/*.{js,jsx,js.rb,css}"
 
 window.Stimulus = Application.start()
 
@@ -32,39 +15,3 @@ Object.entries(controllers).forEach(([filename, controller]) => {
     Stimulus.register(identifier, controller.default)
   }
 })
-
-// Configure Turbo to avoid CORS issues
-document.addEventListener("turbo:before-fetch-request", (event) => {
-  // Remove any headers that might trigger CORS preflight
-  if (event.detail.fetchOptions.headers) {
-    delete event.detail.fetchOptions.headers["X-Sec-Purpose"];
-  }
-
-  // Ensure credentials are not sent
-  event.detail.fetchOptions.credentials = 'same-origin';
-});
-
-// Set up Turbo event listeners to track internal navigation
-document.addEventListener('turbo:before-visit', (event) => {
-  // Set a flag in session storage before navigating
-  sessionStorage.setItem('internal-navigation', 'true');
-});
-
-// Clear the flag on external navigation or page unload
-window.addEventListener('beforeunload', (event) => {
-  // Only clear if navigating away from the site
-  const activeElement = document.activeElement;
-  if (activeElement && activeElement.tagName === 'A') {
-    try {
-      const linkUrl = new URL(activeElement.href);
-      const currentUrl = new URL(window.location.href);
-
-      if (linkUrl.origin !== currentUrl.origin) {
-        sessionStorage.removeItem('internal-navigation');
-      }
-    } catch (e) {
-      // Invalid URL, clear the flag
-      sessionStorage.removeItem('internal-navigation');
-    }
-  }
-});
