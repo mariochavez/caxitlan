@@ -322,3 +322,21 @@
     flex: 1;
   }
 }
+
+/* --- Press kit (unlinked page) ------------------------------------------ */
+@layer components {
+  .kit {
+    @apply text-body;
+    line-height: 1.6;
+  }
+  .kit h1 { @apply mb-8 text-h2 font-light; }
+  .kit h2 { @apply mb-4 mt-12 font-mono text-eyebrow uppercase text-quiet; }
+  .kit h3 { @apply mb-3 mt-8 text-h2; }
+  .kit p, .kit ul { @apply mb-4; }
+  .kit ul { @apply list-disc pl-5; }
+  .kit li + li { @apply mt-2; }
+  .kit hr { @apply my-10 border-rule; }
+  .kit a { @apply underline decoration-1 underline-offset-4 break-words; }
+  .kit img { @apply my-4 h-auto w-full; }
+  .kit strong { font-weight: 400; @apply text-ink; }
+}
