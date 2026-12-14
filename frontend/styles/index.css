@@ -92,6 +92,10 @@
     outline-offset: 3px;
   }
 
+  html.lightbox-open {
+    overflow: hidden;
+  }
+
   ::selection {
     background: var(--ink);
     color: var(--bg);
@@ -150,6 +154,76 @@
   }
   .back-to-top[data-back-to-top-state="hidden"] {
     @apply pointer-events-none translate-y-2 opacity-0;
+  }
+
+  /* Lightbox (lightbox controller): white like the page, ink square
+     controls; the page behind doesn't scroll while it is open. */
+  .lightbox-trigger {
+    cursor: zoom-in;
+  }
+  .lightbox {
+    @apply fixed inset-0 z-[100] flex items-center justify-center bg-bg;
+    padding: 64px clamp(56px, 7vw, 96px);
+  }
+  .lightbox[hidden] {
+    display: none;
+  }
+  .lightbox-stage {
+    @apply m-0 flex size-full items-center justify-center;
+  }
+  .lightbox-stage img {
+    @apply h-auto max-h-full w-auto max-w-full object-contain;
+  }
+  .lightbox-counter {
+    @apply absolute top-5 m-0 font-mono text-data tabular-nums text-quiet;
+    left: clamp(20px, 5vw, 40px);
+    line-height: 44px;
+  }
+  .lightbox-close,
+  .lightbox-prev,
+  .lightbox-next {
+    @apply absolute grid size-target place-items-center border border-ink bg-bg font-mono text-ink;
+    font-size: 18px;
+    line-height: 1;
+    cursor: pointer;
+  }
+  .lightbox-close {
+    @apply top-5;
+    right: clamp(20px, 5vw, 40px);
+  }
+  .lightbox-prev,
+  .lightbox-next {
+    top: 50%;
+    translate: 0 -50%;
+  }
+  .lightbox-prev {
+    left: clamp(6px, 2vw, 24px);
+  }
+  .lightbox-next {
+    right: clamp(6px, 2vw, 24px);
+  }
+  .lightbox-close:hover,
+  .lightbox-prev:hover,
+  .lightbox-next:hover {
+    @apply bg-ink text-bg;
+  }
+  /* Phones: the photo takes the width; the arrows sit at the bottom corners. */
+  @media (max-width: 640px) {
+    .lightbox {
+      padding: 72px 12px 76px;
+    }
+    .lightbox-prev,
+    .lightbox-next {
+      top: auto;
+      bottom: 16px;
+      translate: none;
+    }
+    .lightbox-prev {
+      left: 20px;
+    }
+    .lightbox-next {
+      right: 20px;
+    }
   }
 
   /* Image box: shows the photo's dominant color until the file arrives */

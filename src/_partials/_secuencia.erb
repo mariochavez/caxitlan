@@ -2,8 +2,9 @@
   fotos = fotografias
   total = fotos.size
 %>
-<section class="frame" data-controller="sequence" aria-labelledby="secuencia-titulo"
-         data-action="keydown@window->sequence#navigate">
+<section class="frame" data-controller="sequence lightbox" aria-labelledby="secuencia-titulo"
+         data-lightbox-selector-value="figure img"
+         data-action="keydown@window->sequence#navigate click->lightbox#openFrom keydown->lightbox#openFromKey">
   <header class="flex items-baseline justify-between gap-6 pb-4 pt-6 font-mono text-data text-quiet md:pt-10">
     <h1 id="secuencia-titulo"><%= t "secuencia.titulo", count: total %></h1>
     <p class="max-md:hidden"><%= t "secuencia.desliza" %></p>

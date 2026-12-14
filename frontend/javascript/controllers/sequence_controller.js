@@ -20,6 +20,7 @@ export default class extends Controller {
   navigate(event) {
     if (event.defaultPrevented || event.altKey || event.ctrlKey || event.metaKey || event.shiftKey) return
     if (event.target.closest("input, textarea, select, [contenteditable]")) return
+    if (document.documentElement.classList.contains("lightbox-open")) return
 
     const step = { ArrowDown: 1, j: 1, J: 1, ArrowUp: -1, k: -1, K: -1 }[event.key]
     if (!step) return

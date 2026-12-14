@@ -14,7 +14,8 @@
   autor = site.metadata.author
 %>
 <div class="frame pt-6 md:pt-10">
-  <div class="mx-auto max-w-[1100px]" data-controller="reveal">
+  <div class="mx-auto max-w-[1100px]" data-controller="reveal lightbox" data-lightbox-selector-value="picture img"
+       data-action="click->lightbox#openFrom keydown->lightbox#openFromKey">
     <div data-reveal-target="item">
       <%= render Picture.new(foto: foto_portada, perfil: :sequence, posicion: 0,
             sizes: "min(100vw - 80px, 1100px)") %>
