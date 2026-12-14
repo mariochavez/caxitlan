@@ -1,0 +1,11 @@
+// caxitlan.org as a Worker with Static Assets: the built site in ./output,
+// no Worker code. _redirects and _headers in output/ apply as they are;
+// unknown addresses get output/404.html with a 404 status.
+{
+  "name": "caxitlan",
+  "compatibility_date": "2025-12-16",
+  "assets": {
+    "directory": "./output",
+    "not_found_handling": "404-page"
+  }
+}
