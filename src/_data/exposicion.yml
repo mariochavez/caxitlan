@@ -78,9 +78,9 @@ programa:
 
 # url vacía donde todavía falta el enlace.
 prensa:
-  - { titulo: "Colima vuelve a FotoSeptiembre, 21 años después", medio: foto.mariochavez.io, fecha: 2026-08-14, url: "https://foto.mariochavez.io/projects/2026/08/14/fotoseptiembre-2026-colima/" }
+  - { titulo: "Colima vuelve a FotoSeptiembre, 21 años después", medio: foto.mariochavez.io, fecha: 2026-08-14, url: "https://foto.mariochavez.io/diario/fotoseptiembre-2026-colima/" }
   - { titulo: "FOTOSEPTIEMBRE 2026, programa de sedes", medio: Centro de la Imagen, fecha: "", url: "https://ci.cultura.gob.mx/fotoseptiembre-2026/" }
-  - { titulo: "Aquello que permanece en la tierra: charla e inauguración", medio: foto.mariochavez.io, fecha: 2026-11-12, url: "https://foto.mariochavez.io/projects/2026/11/12/aquello-que-permanece-en-la-tierra/" }
+  - { titulo: "Aquello que permanece en la tierra: charla e inauguración", medio: foto.mariochavez.io, fecha: 2026-11-12, url: "https://foto.mariochavez.io/diario/aquello-que-permanece-en-la-tierra/" }
 
 # En el orden de la cédula de sala.
 creditos:

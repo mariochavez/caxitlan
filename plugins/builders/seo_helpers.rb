@@ -74,6 +74,10 @@ class Builders::SeoHelpers < SiteBuilder
     end
 
     # JSON-LD for the page, escaped for a <script> element.
+    helper :portfolio_project_url do
+      portfolio_project_url
+    end
+
     helper :structured_data_json do
       data = structured_data(helpers.seo_key, helpers)
       data && JSON.generate(data).gsub("</", "<\\/")
@@ -104,6 +108,12 @@ class Builders::SeoHelpers < SiteBuilder
     return alt unless alt.empty?
 
     I18n.t("seo.foto_caption", numero: foto["id"], total: fotos.size)
+  end
+
+  # Caxitlán's page in the author's portfolio, in the page's language.
+  def portfolio_project_url
+    base = site.metadata.author.url.to_s.chomp("/")
+    site.locale.to_s == "en" ? "#{base}/en/projects/caxitlan/" : "#{base}/projects/caxitlan/"
   end
 
   def home_url
@@ -171,6 +181,7 @@ class Builders::SeoHelpers < SiteBuilder
       "@id" => project_id,
       "name" => "Caxitlán",
       "url" => home_url,
+      "sameAs" => portfolio_project_url,
       "description" => I18n.t("seo.home.description", count: fotos.size),
       "genre" => I18n.t("seo.genero"),
       "creator" => { "@id" => author_id },
