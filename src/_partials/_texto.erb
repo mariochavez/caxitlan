@@ -64,6 +64,9 @@
         <a href="<%= autor.url %>" class="link-rule" data-turbo="false" rel="me"><%= autor.url.sub(%r{\Ahttps?://}, "") %></a>
         · <a href="mailto:<%= autor.email %>" class="link-rule"><%= autor.email %></a>
       </p>
+      <p class="data mt-3">
+        <a href="<%= portfolio_project_url %>" class="link-rule" data-turbo="false"><%= t "texto.en_portafolio" %> ↗</a>
+      </p>
     </div>
   </div>
   </section>
