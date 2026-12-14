@@ -1,38 +1,23 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="turbo-view-transition" content="true">
+  <%# No cached preview on link visits: the fresh page arrives fast, and a
+      preview followed by the real render makes the page jump. Back/forward
+      still restore from the cache. %>
+  <meta name="turbo-cache-control" content="no-preview">
+  <meta name="color-scheme" content="light">
+  <meta name="theme-color" content="#ffffff">
+  <link rel="icon" href="/favicon.ico" sizes="48x48">
+  <link rel="icon" href="/icon-192.png" type="image/png" sizes="192x192">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 
-  <%= seo %>
+  <link rel="preload" href="/fonts/newsreader-roman.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/fonts/plex-mono-400.woff2" as="font" type="font/woff2" crossorigin>
 
-  <%# Schema.org JSON-LD for structured data %>
-  <script type="application/ld+json">
-    {
-      "@context": "https://schema.org",
-      "@type": "VisualArtwork",
-      "name": "Caxitlán",
-      "alternateName": "Narrativa visual de la sociedad Colimense contemporánea",
-      "author": {
-        "@type": "Person",
-        "name": "<%= site.metadata.author.name %>",
-        "url": "<%= site.metadata.author.url %>",
-        "sameAs": "https://x.com/<%= site.metadata.twitter.username %>"
-      },
-      "artform": "Photography",
-      "artMedium": "Digital and film photography",
-      "description": "<%= site.metadata.description %>",
-      "keywords": "fotografía documental, identidad colimense, mestizaje cultural, historia colonial, formato medio, Colima México",
-      "url": "<%= site.config.url %>",
-      "dateCreated": "<%= site.metadata.project.year %>",
-      "locationCreated": {
-        "@type": "Place",
-        "name": "<%= site.metadata.project.location %>"
-      },
-      "genre": "Documentary Photography",
-      "artworkSurface": "Formato medio digital"
-    }
-  </script>
+  <%= render "seo" %>
 
-  <link rel="stylesheet" href="<%= asset_path :css %>"/>
+  <link rel="stylesheet" href="<%= asset_path :css %>">
   <script src="<%= asset_path :js %>" defer></script>
   <%= live_reload_dev_js %>
 </head>

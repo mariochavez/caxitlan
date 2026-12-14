@@ -1,3 +1,10 @@
-<footer>
-  Contact me at <a href="mailto:<%= metadata.email %>"><%= metadata.email %></a>
+<footer class="mt-section">
+  <div class="frame flex flex-col gap-3 pb-24 pt-section md:pb-28 font-mono text-footer text-soft md:flex-row md:items-start md:justify-between md:gap-8">
+    <p class="max-w-[28rem]"><%= t "footer.apoyo" %></p>
+    <p>
+      © 2026 <%= site.metadata.author.name %>
+      <span class="max-md:hidden" aria-hidden="true">·</span>
+      <a href="<%= site.metadata.author.url %>" class="link-rule relative max-md:mt-1 max-md:block max-md:w-fit after:absolute after:inset-x-0 after:-inset-y-[15px] after:content-['']" data-turbo="false" rel="me"><%= site.metadata.author.url.sub(%r{\Ahttps?://}, "") %></a>
+    </p>
+  </div>
 </footer>

@@ -1,0 +1,54 @@
+#!/usr/bin/env bash
+# Builds the static TTF fonts the share cards are drawn with (lib/tasks/tarjetas.rake).
+# They are not served: the site uses the woff2 files from script/subset-fonts.
+# Each font gets its own family name so Pango cannot confuse it with an
+# installed Newsreader. Needs fonttools (pip install fonttools).
+set -euo pipefail
+
+OUT="$(cd "$(dirname "$0")/.." && pwd)/lib/og/fonts"
+WORK="$(mktemp -d)"
+trap 'rm -rf "$WORK"' EXIT
+mkdir -p "$OUT"
+
+BASE=https://github.com/google/fonts/raw/main/ofl
+curl -sSLf -o "$WORK/roman.ttf" "$BASE/newsreader/Newsreader%5Bopsz,wght%5D.ttf"
+curl -sSLf -o "$WORK/mono.ttf" "$BASE/ibmplexmono/IBMPlexMono-Regular.ttf"
+curl -sSLf -o "$OUT/OFL-Newsreader.txt" "$BASE/newsreader/OFL.txt"
+curl -sSLf -o "$OUT/OFL-IBMPlexMono.txt" "$BASE/ibmplexmono/OFL.txt"
+
+UNICODES="U+0020-007E,U+00A0-00FF,U+2013-2014,U+2018-2019,U+201C-201D,U+2026,U+2190-2192"
+
+# name opsz wght family
+instance() {
+  fonttools varLib.instancer "$WORK/roman.ttf" "opsz=$2" "wght=$3" -o "$WORK/$1-full.ttf" -q
+  pyftsubset "$WORK/$1-full.ttf" --unicodes="$UNICODES" --layout-features="kern,liga" \
+    --output-file="$WORK/$1.ttf"
+  rename "$WORK/$1.ttf" "$4" "$OUT/$1.ttf"
+}
+
+rename() {
+  python3 - "$1" "$2" "$3" <<'PY'
+import sys
+from fontTools.ttLib import TTFont
+src, family, dest = sys.argv[1:]
+font = TTFont(src)
+names = font["name"]
+for record in list(names.names):
+    if record.nameID in (16, 17, 21, 22, 25):
+        names.removeNames(nameID=record.nameID)
+for platform in ((3, 1, 0x409), (1, 0, 0)):
+    names.setName(family, 1, *platform)
+    names.setName("Regular", 2, *platform)
+    names.setName(f"{family} Regular", 4, *platform)
+    names.setName(family.replace(" ", "") + "-Regular", 6, *platform)
+font["OS/2"].usWeightClass = 400
+font.save(dest)
+PY
+}
+
+instance newsreader-display-light 72 300 "Caxitlan Card Display"
+instance newsreader-text-light 18 350 "Caxitlan Card Text"
+pyftsubset "$WORK/mono.ttf" --unicodes="$UNICODES" --output-file="$WORK/mono-sub.ttf"
+rename "$WORK/mono-sub.ttf" "Caxitlan Card Mono" "$OUT/plex-mono-regular.ttf"
+
+ls -l "$OUT"

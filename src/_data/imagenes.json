@@ -1,0 +1,3980 @@
+{
+  "01": {
+    "ancho": 1512,
+    "alto": 1209,
+    "color": "#403b2d",
+    "sizes": {
+      "grid": [
+        {
+          "w": 320,
+          "avif": "caxitlan-01-320-114863.avif",
+          "webp": "caxitlan-01-320-a9b12c.webp"
+        },
+        {
+          "w": 480,
+          "avif": "caxitlan-01-480-49106c.avif",
+          "webp": "caxitlan-01-480-2c811e.webp"
+        },
+        {
+          "w": 640,
+          "avif": "caxitlan-01-640-e8ba49.avif",
+          "webp": "caxitlan-01-640-c5e0d6.webp"
+        }
+      ],
+      "sequence": [
+        {
+          "w": 960,
+          "avif": "caxitlan-01-960-badb3b.avif",
+          "webp": "caxitlan-01-960-239609.webp"
+        },
+        {
+          "w": 1280,
+          "avif": "caxitlan-01-1280-4d420b.avif",
+          "webp": "caxitlan-01-1280-d29a5c.webp"
+        },
+        {
+          "w": 1512,
+          "avif": "caxitlan-01-1512-9b13e2.avif",
+          "webp": "caxitlan-01-1512-f57a21.webp"
+        }
+      ]
+    },
+    "og": {
+      "src": "caxitlan-01-og-a379ff.jpg",
+      "width": 1200,
+      "height": 630
+    },
+    "og_fit": {
+      "src": "caxitlan-01-og-fit-440707.jpg",
+      "width": 1200,
+      "height": 630
+    },
+    "files": [
+      "caxitlan-01-1280-4d420b.avif",
+      "caxitlan-01-1280-d29a5c.webp",
+      "caxitlan-01-1512-9b13e2.avif",
+      "caxitlan-01-1512-f57a21.webp",
+      "caxitlan-01-320-114863.avif",
+      "caxitlan-01-320-a9b12c.webp",
+      "caxitlan-01-480-2c811e.webp",
+      "caxitlan-01-480-49106c.avif",
+      "caxitlan-01-640-c5e0d6.webp",
+      "caxitlan-01-640-e8ba49.avif",
+      "caxitlan-01-960-239609.webp",
+      "caxitlan-01-960-badb3b.avif",
+      "caxitlan-01-og-a379ff.jpg",
+      "caxitlan-01-og-fit-440707.jpg"
+    ]
+  },
+  "02": {
+    "ancho": 1210,
+    "alto": 1512,
+    "color": "#424229",
+    "sizes": {
+      "grid": [
+        {
+          "w": 320,
+          "avif": "caxitlan-02-320-eafb0d.avif",
+          "webp": "caxitlan-02-320-bbd51b.webp"
+        },
+        {
+          "w": 480,
+          "avif": "caxitlan-02-480-7d291f.avif",
+          "webp": "caxitlan-02-480-f8b3e5.webp"
+        },
+        {
+          "w": 640,
+          "avif": "caxitlan-02-640-74b0da.avif",
+          "webp": "caxitlan-02-640-3a6ffb.webp"
+        }
+      ],
+      "sequence": [
+        {
+          "w": 960,
+          "avif": "caxitlan-02-960-5d99fb.avif",
+          "webp": "caxitlan-02-960-e47699.webp"
+        },
+        {
+          "w": 1280,
+          "avif": "caxitlan-02-1280-9be653.avif",
+          "webp": "caxitlan-02-1280-1d2655.webp"
+        },
+        {
+          "w": 1512,
+          "avif": "caxitlan-02-1512-e73555.avif",
+          "webp": "caxitlan-02-1512-5fbe66.webp"
+        }
+      ]
+    },
+    "files": [
+      "caxitlan-02-1280-1d2655.webp",
+      "caxitlan-02-1280-9be653.avif",
+      "caxitlan-02-1512-5fbe66.webp",
+      "caxitlan-02-1512-e73555.avif",
+      "caxitlan-02-320-bbd51b.webp",
+      "caxitlan-02-320-eafb0d.avif",
+      "caxitlan-02-480-7d291f.avif",
+      "caxitlan-02-480-f8b3e5.webp",
+      "caxitlan-02-640-3a6ffb.webp",
+      "caxitlan-02-640-74b0da.avif",
+      "caxitlan-02-960-5d99fb.avif",
+      "caxitlan-02-960-e47699.webp"
+    ]
+  },
+  "03": {
+    "ancho": 1512,
+    "alto": 1209,
+    "color": "#898677",
+    "sizes": {
+      "grid": [
+        {
+          "w": 320,
+          "avif": "caxitlan-03-320-15bad9.avif",
+          "webp": "caxitlan-03-320-efd1a5.webp"
+        },
+        {
+          "w": 480,
+          "avif": "caxitlan-03-480-662e40.avif",
+          "webp": "caxitlan-03-480-aae197.webp"
+        },
+        {
+          "w": 640,
+          "avif": "caxitlan-03-640-9f0dbc.avif",
+          "webp": "caxitlan-03-640-2466f1.webp"
+        }
+      ],
+      "sequence": [
+        {
+          "w": 960,
+          "avif": "caxitlan-03-960-67ada6.avif",
+          "webp": "caxitlan-03-960-ae1725.webp"
+        },
+        {
+          "w": 1280,
+          "avif": "caxitlan-03-1280-8d152f.avif",
+          "webp": "caxitlan-03-1280-5b6fda.webp"
+        },
+        {
+          "w": 1512,
+          "avif": "caxitlan-03-1512-c371ba.avif",
+          "webp": "caxitlan-03-1512-64dab4.webp"
+        }
+      ]
+    },
+    "files": [
+      "caxitlan-03-1280-5b6fda.webp",
+      "caxitlan-03-1280-8d152f.avif",
+      "caxitlan-03-1512-64dab4.webp",
+      "caxitlan-03-1512-c371ba.avif",
+      "caxitlan-03-320-15bad9.avif",
+      "caxitlan-03-320-efd1a5.webp",
+      "caxitlan-03-480-662e40.avif",
+      "caxitlan-03-480-aae197.webp",
+      "caxitlan-03-640-2466f1.webp",
+      "caxitlan-03-640-9f0dbc.avif",
+      "caxitlan-03-960-67ada6.avif",
+      "caxitlan-03-960-ae1725.webp"
+    ]
+  },
+  "04": {
+    "ancho": 1512,
+    "alto": 1209,
+    "color": "#58563c",
+    "sizes": {
+      "grid": [
+        {
+          "w": 320,
+          "avif": "caxitlan-04-320-fa1980.avif",
+          "webp": "caxitlan-04-320-eeb706.webp"
+        },
+        {
+          "w": 480,
+          "avif": "caxitlan-04-480-e5db89.avif",
+          "webp": "caxitlan-04-480-c7ce7f.webp"
+        },
+        {
+          "w": 640,
+          "avif": "caxitlan-04-640-be25c4.avif",
+          "webp": "caxitlan-04-640-a087fe.webp"
+        }
+      ],
+      "sequence": [
+        {
+          "w": 960,
+          "avif": "caxitlan-04-960-2bf803.avif",
+          "webp": "caxitlan-04-960-839e56.webp"
+        },
+        {
+          "w": 1280,
+          "avif": "caxitlan-04-1280-1de196.avif",
+          "webp": "caxitlan-04-1280-13d01a.webp"
+        },
+        {
+          "w": 1512,
+          "avif": "caxitlan-04-1512-81644d.avif",
+          "webp": "caxitlan-04-1512-d0949b.webp"
+        }
+      ]
+    },
+    "files": [
+      "caxitlan-04-1280-13d01a.webp",
+      "caxitlan-04-1280-1de196.avif",
+      "caxitlan-04-1512-81644d.avif",
+      "caxitlan-04-1512-d0949b.webp",
+      "caxitlan-04-320-eeb706.webp",
+      "caxitlan-04-320-fa1980.avif",
+      "caxitlan-04-480-c7ce7f.webp",
+      "caxitlan-04-480-e5db89.avif",
+      "caxitlan-04-640-a087fe.webp",
+      "caxitlan-04-640-be25c4.avif",
+      "caxitlan-04-960-2bf803.avif",
+      "caxitlan-04-960-839e56.webp"
+    ]
+  },
+  "05": {
+    "ancho": 1512,
+    "alto": 1209,
+    "color": "#a49a89",
+    "sizes": {
+      "grid": [
+        {
+          "w": 320,
+          "avif": "caxitlan-05-320-1785b4.avif",
+          "webp": "caxitlan-05-320-75d862.webp"
+        },
+        {
+          "w": 480,
+          "avif": "caxitlan-05-480-a65f51.avif",
+          "webp": "caxitlan-05-480-c4f06c.webp"
+        },
+        {
+          "w": 640,
+          "avif": "caxitlan-05-640-0981cf.avif",
+          "webp": "caxitlan-05-640-c9a7a6.webp"
+        }
+      ],
+      "sequence": [
+        {
+          "w": 960,
+          "avif": "caxitlan-05-960-5b5b4a.avif",
+          "webp": "caxitlan-05-960-997a84.webp"
+        },
+        {
+          "w": 1280,
+          "avif": "caxitlan-05-1280-d97a97.avif",
+          "webp": "caxitlan-05-1280-64f038.webp"
+        },
+        {
+          "w": 1512,
+          "avif": "caxitlan-05-1512-98d6a3.avif",
+          "webp": "caxitlan-05-1512-7fe8bc.webp"
+        }
+      ]
+    },
+    "files": [
+      "caxitlan-05-1280-64f038.webp",
+      "caxitlan-05-1280-d97a97.avif",
+      "caxitlan-05-1512-7fe8bc.webp",
+      "caxitlan-05-1512-98d6a3.avif",
+      "caxitlan-05-320-1785b4.avif",
+      "caxitlan-05-320-75d862.webp",
+      "caxitlan-05-480-a65f51.avif",
+      "caxitlan-05-480-c4f06c.webp",
+      "caxitlan-05-640-0981cf.avif",
+      "caxitlan-05-640-c9a7a6.webp",
+      "caxitlan-05-960-5b5b4a.avif",
+      "caxitlan-05-960-997a84.webp"
+    ]
+  },
+  "06": {
+    "ancho": 1512,
+    "alto": 1209,
+    "color": "#878464",
+    "sizes": {
+      "grid": [
+        {
+          "w": 320,
+          "avif": "caxitlan-06-320-ee7980.avif",
+          "webp": "caxitlan-06-320-61fa89.webp"
+        },
+        {
+          "w": 480,
+          "avif": "caxitlan-06-480-ddb3fd.avif",
+          "webp": "caxitlan-06-480-5c2e67.webp"
+        },
+        {
+          "w": 640,
+          "avif": "caxitlan-06-640-928033.avif",
+          "webp": "caxitlan-06-640-eefbb6.webp"
+        }
+      ],
+      "sequence": [
+        {
+          "w": 960,
+          "avif": "caxitlan-06-960-97ca56.avif",
+          "webp": "caxitlan-06-960-85e194.webp"
+        },
+        {
+          "w": 1280,
+          "avif": "caxitlan-06-1280-9822c9.avif",
+          "webp": "caxitlan-06-1280-bfbc6f.webp"
+        },
+        {
+          "w": 1512,
+          "avif": "caxitlan-06-1512-c4c4b7.avif",
+          "webp": "caxitlan-06-1512-904b35.webp"
+        }
+      ]
+    },
+    "files": [
+      "caxitlan-06-1280-9822c9.avif",
+      "caxitlan-06-1280-bfbc6f.webp",
+      "caxitlan-06-1512-904b35.webp",
+      "caxitlan-06-1512-c4c4b7.avif",
+      "caxitlan-06-320-61fa89.webp",
+      "caxitlan-06-320-ee7980.avif",
+      "caxitlan-06-480-5c2e67.webp",
+      "caxitlan-06-480-ddb3fd.avif",
+      "caxitlan-06-640-928033.avif",
+      "caxitlan-06-640-eefbb6.webp",
+      "caxitlan-06-960-85e194.webp",
+      "caxitlan-06-960-97ca56.avif"
+    ]
+  },
+  "07": {
+    "ancho": 1512,
+    "alto": 1209,
+    "color": "#908b71",
+    "sizes": {
+      "grid": [
+        {
+          "w": 320,
+          "avif": "caxitlan-07-320-9a325e.avif",
+          "webp": "caxitlan-07-320-4a5442.webp"
+        },
+        {
+          "w": 480,
+          "avif": "caxitlan-07-480-424619.avif",
+          "webp": "caxitlan-07-480-e04ad0.webp"
+        },
+        {
+          "w": 640,
+          "avif": "caxitlan-07-640-c48afe.avif",
+          "webp": "caxitlan-07-640-881577.webp"
+        }
+      ],
+      "sequence": [
+        {
+          "w": 960,
+          "avif": "caxitlan-07-960-ea4ebd.avif",
+          "webp": "caxitlan-07-960-2d9ecd.webp"
+        },
+        {
+          "w": 1280,
+          "avif": "caxitlan-07-1280-c9c4fc.avif",
+          "webp": "caxitlan-07-1280-714fb9.webp"
+        },
+        {
+          "w": 1512,
+          "avif": "caxitlan-07-1512-ebb620.avif",
+          "webp": "caxitlan-07-1512-b71e98.webp"
+        }
+      ]
+    },
+    "files": [
+      "caxitlan-07-1280-714fb9.webp",
+      "caxitlan-07-1280-c9c4fc.avif",
+      "caxitlan-07-1512-b71e98.webp",
+      "caxitlan-07-1512-ebb620.avif",
+      "caxitlan-07-320-4a5442.webp",
+      "caxitlan-07-320-9a325e.avif",
+      "caxitlan-07-480-424619.avif",
+      "caxitlan-07-480-e04ad0.webp",
+      "caxitlan-07-640-881577.webp",
+      "caxitlan-07-640-c48afe.avif",
+      "caxitlan-07-960-2d9ecd.webp",
+      "caxitlan-07-960-ea4ebd.avif"
+    ]
+  },
+  "08": {
+    "ancho": 1512,
+    "alto": 1209,
+    "color": "#908e6f",
+    "sizes": {
+      "grid": [
+        {
+          "w": 320,
+          "avif": "caxitlan-08-320-5f1852.avif",
+          "webp": "caxitlan-08-320-18b0a9.webp"
+        },
+        {
+          "w": 480,
+          "avif": "caxitlan-08-480-24fa54.avif",
+          "webp": "caxitlan-08-480-dc53b8.webp"
+        },
+        {
+          "w": 640,
+          "avif": "caxitlan-08-640-1446bc.avif",
+          "webp": "caxitlan-08-640-09d6e2.webp"
+        }
+      ],
+      "sequence": [
+        {
+          "w": 960,
+          "avif": "caxitlan-08-960-56241a.avif",
+          "webp": "caxitlan-08-960-450710.webp"
+        },
+        {
+          "w": 1280,
+          "avif": "caxitlan-08-1280-ec7209.avif",
+          "webp": "caxitlan-08-1280-1d8d99.webp"
+        },
+        {
+          "w": 1512,
+          "avif": "caxitlan-08-1512-172884.avif",
+          "webp": "caxitlan-08-1512-0ce8ff.webp"
+        }
+      ]
+    },
+    "files": [
+      "caxitlan-08-1280-1d8d99.webp",
+      "caxitlan-08-1280-ec7209.avif",
+      "caxitlan-08-1512-0ce8ff.webp",
+      "caxitlan-08-1512-172884.avif",
+      "caxitlan-08-320-18b0a9.webp",
+      "caxitlan-08-320-5f1852.avif",
+      "caxitlan-08-480-24fa54.avif",
+      "caxitlan-08-480-dc53b8.webp",
+      "caxitlan-08-640-09d6e2.webp",
+      "caxitlan-08-640-1446bc.avif",
+      "caxitlan-08-960-450710.webp",
+      "caxitlan-08-960-56241a.avif"
+    ]
+  },
+  "09": {
+    "ancho": 1512,
+    "alto": 1209,
+    "color": "#979082",
+    "sizes": {
+      "grid": [
+        {
+          "w": 320,
+          "avif": "caxitlan-09-320-b3eef2.avif",
+          "webp": "caxitlan-09-320-7643d0.webp"
+        },
+        {
+          "w": 480,
+          "avif": "caxitlan-09-480-b243e4.avif",
+          "webp": "caxitlan-09-480-b089d5.webp"
+        },
+        {
+          "w": 640,
+          "avif": "caxitlan-09-640-8b43f0.avif",
+          "webp": "caxitlan-09-640-7676b8.webp"
+        }
+      ],
+      "sequence": [
+        {
+          "w": 960,
+          "avif": "caxitlan-09-960-3e21c0.avif",
+          "webp": "caxitlan-09-960-6faf85.webp"
+        },
+        {
+          "w": 1280,
+          "avif": "caxitlan-09-1280-844806.avif",
+          "webp": "caxitlan-09-1280-56727c.webp"
+        },
+        {
+          "w": 1512,
+          "avif": "caxitlan-09-1512-f66f33.avif",
+          "webp": "caxitlan-09-1512-7f46c0.webp"
+        }
+      ]
+    },
+    "files": [
+      "caxitlan-09-1280-56727c.webp",
+      "caxitlan-09-1280-844806.avif",
+      "caxitlan-09-1512-7f46c0.webp",
+      "caxitlan-09-1512-f66f33.avif",
+      "caxitlan-09-320-7643d0.webp",
+      "caxitlan-09-320-b3eef2.avif",
+      "caxitlan-09-480-b089d5.webp",
+      "caxitlan-09-480-b243e4.avif",
+      "caxitlan-09-640-7676b8.webp",
+      "caxitlan-09-640-8b43f0.avif",
+      "caxitlan-09-960-3e21c0.avif",
+      "caxitlan-09-960-6faf85.webp"
+    ]
+  },
+  "10": {
+    "ancho": 1210,
+    "alto": 1512,
+    "color": "#887d54",
+    "sizes": {
+      "grid": [
+        {
+          "w": 320,
+          "avif": "caxitlan-10-320-4453fe.avif",
+          "webp": "caxitlan-10-320-63dee5.webp"
+        },
+        {
+          "w": 480,
+          "avif": "caxitlan-10-480-1d7d35.avif",
+          "webp": "caxitlan-10-480-16282b.webp"
+        },
+        {
+          "w": 640,
+          "avif": "caxitlan-10-640-88ee91.avif",
+          "webp": "caxitlan-10-640-ec2270.webp"
+        }
+      ],
+      "sequence": [
+        {
+          "w": 960,
+          "avif": "caxitlan-10-960-4fec1d.avif",
+          "webp": "caxitlan-10-960-85a0ca.webp"
+        },
+        {
+          "w": 1280,
+          "avif": "caxitlan-10-1280-2313c2.avif",
+          "webp": "caxitlan-10-1280-be2fee.webp"
+        },
+        {
+          "w": 1512,
+          "avif": "caxitlan-10-1512-6213c3.avif",
+          "webp": "caxitlan-10-1512-71645e.webp"
+        }
+      ]
+    },
+    "files": [
+      "caxitlan-10-1280-2313c2.avif",
+      "caxitlan-10-1280-be2fee.webp",
+      "caxitlan-10-1512-6213c3.avif",
+      "caxitlan-10-1512-71645e.webp",
+      "caxitlan-10-320-4453fe.avif",
+      "caxitlan-10-320-63dee5.webp",
+      "caxitlan-10-480-16282b.webp",
+      "caxitlan-10-480-1d7d35.avif",
+      "caxitlan-10-640-88ee91.avif",
+      "caxitlan-10-640-ec2270.webp",
+      "caxitlan-10-960-4fec1d.avif",
+      "caxitlan-10-960-85a0ca.webp"
+    ]
+  },
+  "11": {
+    "ancho": 1512,
+    "alto": 1134,
+    "color": "#9ea09e",
+    "sizes": {
+      "grid": [
+        {
+          "w": 320,
+          "avif": "caxitlan-11-320-58c7bf.avif",
+          "webp": "caxitlan-11-320-4cda71.webp"
+        },
+        {
+          "w": 480,
+          "avif": "caxitlan-11-480-203b50.avif",
+          "webp": "caxitlan-11-480-fa1503.webp"
+        },
+        {
+          "w": 640,
+          "avif": "caxitlan-11-640-046bb1.avif",
+          "webp": "caxitlan-11-640-a121a6.webp"
+        }
+      ],
+      "sequence": [
+        {
+          "w": 960,
+          "avif": "caxitlan-11-960-93c1c1.avif",
+          "webp": "caxitlan-11-960-db1650.webp"
+        },
+        {
+          "w": 1280,
+          "avif": "caxitlan-11-1280-5706df.avif",
+          "webp": "caxitlan-11-1280-332d51.webp"
+        },
+        {
+          "w": 1512,
+          "avif": "caxitlan-11-1512-d37d3e.avif",
+          "webp": "caxitlan-11-1512-c28f54.webp"
+        }
+      ]
+    },
+    "files": [
+      "caxitlan-11-1280-332d51.webp",
+      "caxitlan-11-1280-5706df.avif",
+      "caxitlan-11-1512-c28f54.webp",
+      "caxitlan-11-1512-d37d3e.avif",
+      "caxitlan-11-320-4cda71.webp",
+      "caxitlan-11-320-58c7bf.avif",
+      "caxitlan-11-480-203b50.avif",
+      "caxitlan-11-480-fa1503.webp",
+      "caxitlan-11-640-046bb1.avif",
+      "caxitlan-11-640-a121a6.webp",
+      "caxitlan-11-960-93c1c1.avif",
+      "caxitlan-11-960-db1650.webp"
+    ]
+  },
+  "12": {
+    "ancho": 1512,
+    "alto": 1134,
+    "color": "#938979",
+    "sizes": {
+      "grid": [
+        {
+          "w": 320,
+          "avif": "caxitlan-12-320-763b63.avif",
+          "webp": "caxitlan-12-320-cc09a4.webp"
+        },
+        {
+          "w": 480,
+          "avif": "caxitlan-12-480-e2e649.avif",
+          "webp": "caxitlan-12-480-b2cb1d.webp"
+        },
+        {
+          "w": 640,
+          "avif": "caxitlan-12-640-0a7281.avif",
+          "webp": "caxitlan-12-640-8c0512.webp"
+        }
+      ],
+      "sequence": [
+        {
+          "w": 960,
+          "avif": "caxitlan-12-960-b09a86.avif",
+          "webp": "caxitlan-12-960-cbbbb6.webp"
+        },
+        {
+          "w": 1280,
+          "avif": "caxitlan-12-1280-230d17.avif",
+          "webp": "caxitlan-12-1280-cf135f.webp"
+        },
+        {
+          "w": 1512,
+          "avif": "caxitlan-12-1512-a6a53d.avif",
+          "webp": "caxitlan-12-1512-1235f0.webp"
+        }
+      ]
+    },
+    "files": [
+      "caxitlan-12-1280-230d17.avif",
+      "caxitlan-12-1280-cf135f.webp",
+      "caxitlan-12-1512-1235f0.webp",
+      "caxitlan-12-1512-a6a53d.avif",
+      "caxitlan-12-320-763b63.avif",
+      "caxitlan-12-320-cc09a4.webp",
+      "caxitlan-12-480-b2cb1d.webp",
+      "caxitlan-12-480-e2e649.avif",
+      "caxitlan-12-640-0a7281.avif",
+      "caxitlan-12-640-8c0512.webp",
+      "caxitlan-12-960-b09a86.avif",
+      "caxitlan-12-960-cbbbb6.webp"
+    ]
+  },
+  "13": {
+    "ancho": 1512,
+    "alto": 1209,
+    "color": "#b7ae9b",
+    "sizes": {
+      "grid": [
+        {
+          "w": 320,
+          "avif": "caxitlan-13-320-f29111.avif",
+          "webp": "caxitlan-13-320-883d63.webp"
+        },
+        {
+          "w": 480,
+          "avif": "caxitlan-13-480-b26579.avif",
+          "webp": "caxitlan-13-480-e7aba4.webp"
+        },
+        {
+          "w": 640,
+          "avif": "caxitlan-13-640-d8aea8.avif",
+          "webp": "caxitlan-13-640-02ea56.webp"
+        }
+      ],
+      "sequence": [
+        {
+          "w": 960,
+          "avif": "caxitlan-13-960-35321c.avif",
+          "webp": "caxitlan-13-960-9bfe16.webp"
+        },
+        {
+          "w": 1280,
+          "avif": "caxitlan-13-1280-ac33e0.avif",
+          "webp": "caxitlan-13-1280-0b3361.webp"
+        },
+        {
+          "w": 1512,
+          "avif": "caxitlan-13-1512-78f30a.avif",
+          "webp": "caxitlan-13-1512-38f801.webp"
+        }
+      ]
+    },
+    "files": [
+      "caxitlan-13-1280-0b3361.webp",
+      "caxitlan-13-1280-ac33e0.avif",
+      "caxitlan-13-1512-38f801.webp",
+      "caxitlan-13-1512-78f30a.avif",
+      "caxitlan-13-320-883d63.webp",
+      "caxitlan-13-320-f29111.avif",
+      "caxitlan-13-480-b26579.avif",
+      "caxitlan-13-480-e7aba4.webp",
+      "caxitlan-13-640-02ea56.webp",
+      "caxitlan-13-640-d8aea8.avif",
+      "caxitlan-13-960-35321c.avif",
+      "caxitlan-13-960-9bfe16.webp"
+    ]
+  },
+  "14": {
+    "ancho": 1512,
+    "alto": 1209,
+    "color": "#aca085",
+    "sizes": {
+      "grid": [
+        {
+          "w": 320,
+          "avif": "caxitlan-14-320-b896cb.avif",
+          "webp": "caxitlan-14-320-c4a57a.webp"
+        },
+        {
+          "w": 480,
+          "avif": "caxitlan-14-480-7d5759.avif",
+          "webp": "caxitlan-14-480-ab861b.webp"
+        },
+        {
+          "w": 640,
+          "avif": "caxitlan-14-640-30cda9.avif",
+          "webp": "caxitlan-14-640-e9c39a.webp"
+        }
+      ],
+      "sequence": [
+        {
+          "w": 960,
+          "avif": "caxitlan-14-960-186b42.avif",
+          "webp": "caxitlan-14-960-ae000b.webp"
+        },
+        {
+          "w": 1280,
+          "avif": "caxitlan-14-1280-7faaff.avif",
+          "webp": "caxitlan-14-1280-25f741.webp"
+        },
+        {
+          "w": 1512,
+          "avif": "caxitlan-14-1512-bb1d17.avif",
+          "webp": "caxitlan-14-1512-da7572.webp"
+        }
+      ]
+    },
+    "files": [
+      "caxitlan-14-1280-25f741.webp",
+      "caxitlan-14-1280-7faaff.avif",
+      "caxitlan-14-1512-bb1d17.avif",
+      "caxitlan-14-1512-da7572.webp",
+      "caxitlan-14-320-b896cb.avif",
+      "caxitlan-14-320-c4a57a.webp",
+      "caxitlan-14-480-7d5759.avif",
+      "caxitlan-14-480-ab861b.webp",
+      "caxitlan-14-640-30cda9.avif",
+      "caxitlan-14-640-e9c39a.webp",
+      "caxitlan-14-960-186b42.avif",
+      "caxitlan-14-960-ae000b.webp"
+    ]
+  },
+  "15": {
+    "ancho": 1210,
+    "alto": 1512,
+    "color": "#8d8a7f",
+    "sizes": {
+      "grid": [
+        {
+          "w": 320,
+          "avif": "caxitlan-15-320-174826.avif",
+          "webp": "caxitlan-15-320-d5db22.webp"
+        },
+        {
+          "w": 480,
+          "avif": "caxitlan-15-480-47afca.avif",
+          "webp": "caxitlan-15-480-880da3.webp"
+        },
+        {
+          "w": 640,
+          "avif": "caxitlan-15-640-d10492.avif",
+          "webp": "caxitlan-15-640-a6fd03.webp"
+        }
+      ],
+      "sequence": [
+        {
+          "w": 960,
+          "avif": "caxitlan-15-960-a80bd7.avif",
+          "webp": "caxitlan-15-960-3449ff.webp"
+        },
+        {
+          "w": 1280,
+          "avif": "caxitlan-15-1280-f4cdc0.avif",
+          "webp": "caxitlan-15-1280-6461c2.webp"
+        },
+        {
+          "w": 1512,
+          "avif": "caxitlan-15-1512-f3a221.avif",
+          "webp": "caxitlan-15-1512-113062.webp"
+        }
+      ]
+    },
+    "files": [
+      "caxitlan-15-1280-6461c2.webp",
+      "caxitlan-15-1280-f4cdc0.avif",
+      "caxitlan-15-1512-113062.webp",
+      "caxitlan-15-1512-f3a221.avif",
+      "caxitlan-15-320-174826.avif",
+      "caxitlan-15-320-d5db22.webp",
+      "caxitlan-15-480-47afca.avif",
+      "caxitlan-15-480-880da3.webp",
+      "caxitlan-15-640-a6fd03.webp",
+      "caxitlan-15-640-d10492.avif",
+      "caxitlan-15-960-3449ff.webp",
+      "caxitlan-15-960-a80bd7.avif"
+    ]
+  },
+  "16": {
+    "ancho": 1512,
+    "alto": 1209,
+    "color": "#948e82",
+    "sizes": {
+      "grid": [
+        {
+          "w": 320,
+          "avif": "caxitlan-16-320-03b7af.avif",
+          "webp": "caxitlan-16-320-eca8d4.webp"
+        },
+        {
+          "w": 480,
+          "avif": "caxitlan-16-480-5918f1.avif",
+          "webp": "caxitlan-16-480-f69bf7.webp"
+        },
+        {
+          "w": 640,
+          "avif": "caxitlan-16-640-b6542b.avif",
+          "webp": "caxitlan-16-640-eef26a.webp"
+        }
+      ],
+      "sequence": [
+        {
+          "w": 960,
+          "avif": "caxitlan-16-960-9a969e.avif",
+          "webp": "caxitlan-16-960-a82433.webp"
+        },
+        {
+          "w": 1280,
+          "avif": "caxitlan-16-1280-0f1305.avif",
+          "webp": "caxitlan-16-1280-8f8a71.webp"
+        },
+        {
+          "w": 1512,
+          "avif": "caxitlan-16-1512-b1af16.avif",
+          "webp": "caxitlan-16-1512-8750a9.webp"
+        }
+      ]
+    },
+    "files": [
+      "caxitlan-16-1280-0f1305.avif",
+      "caxitlan-16-1280-8f8a71.webp",
+      "caxitlan-16-1512-8750a9.webp",
+      "caxitlan-16-1512-b1af16.avif",
+      "caxitlan-16-320-03b7af.avif",
+      "caxitlan-16-320-eca8d4.webp",
+      "caxitlan-16-480-5918f1.avif",
+      "caxitlan-16-480-f69bf7.webp",
+      "caxitlan-16-640-b6542b.avif",
+      "caxitlan-16-640-eef26a.webp",
+      "caxitlan-16-960-9a969e.avif",
+      "caxitlan-16-960-a82433.webp"
+    ]
+  },
+  "17": {
+    "ancho": 1512,
+    "alto": 1209,
+    "color": "#b7b1a0",
+    "sizes": {
+      "grid": [
+        {
+          "w": 320,
+          "avif": "caxitlan-17-320-9e342b.avif",
+          "webp": "caxitlan-17-320-fbd967.webp"
+        },
+        {
+          "w": 480,
+          "avif": "caxitlan-17-480-7c5492.avif",
+          "webp": "caxitlan-17-480-33f02c.webp"
+        },
+        {
+          "w": 640,
+          "avif": "caxitlan-17-640-bea23c.avif",
+          "webp": "caxitlan-17-640-b6e701.webp"
+        }
+      ],
+      "sequence": [
+        {
+          "w": 960,
+          "avif": "caxitlan-17-960-911206.avif",
+          "webp": "caxitlan-17-960-6acbb0.webp"
+        },
+        {
+          "w": 1280,
+          "avif": "caxitlan-17-1280-86e6c0.avif",
+          "webp": "caxitlan-17-1280-721247.webp"
+        },
+        {
+          "w": 1512,
+          "avif": "caxitlan-17-1512-b2e600.avif",
+          "webp": "caxitlan-17-1512-b43ebc.webp"
+        }
+      ]
+    },
+    "files": [
+      "caxitlan-17-1280-721247.webp",
+      "caxitlan-17-1280-86e6c0.avif",
+      "caxitlan-17-1512-b2e600.avif",
+      "caxitlan-17-1512-b43ebc.webp",
+      "caxitlan-17-320-9e342b.avif",
+      "caxitlan-17-320-fbd967.webp",
+      "caxitlan-17-480-33f02c.webp",
+      "caxitlan-17-480-7c5492.avif",
+      "caxitlan-17-640-b6e701.webp",
+      "caxitlan-17-640-bea23c.avif",
+      "caxitlan-17-960-6acbb0.webp",
+      "caxitlan-17-960-911206.avif"
+    ]
+  },
+  "18": {
+    "ancho": 1512,
+    "alto": 1209,
+    "color": "#c1baac",
+    "sizes": {
+      "grid": [
+        {
+          "w": 320,
+          "avif": "caxitlan-18-320-14d8d8.avif",
+          "webp": "caxitlan-18-320-b7661d.webp"
+        },
+        {
+          "w": 480,
+          "avif": "caxitlan-18-480-ccd95b.avif",
+          "webp": "caxitlan-18-480-eb00e4.webp"
+        },
+        {
+          "w": 640,
+          "avif": "caxitlan-18-640-67d22a.avif",
+          "webp": "caxitlan-18-640-407c64.webp"
+        }
+      ],
+      "sequence": [
+        {
+          "w": 960,
+          "avif": "caxitlan-18-960-93fd63.avif",
+          "webp": "caxitlan-18-960-1db7b3.webp"
+        },
+        {
+          "w": 1280,
+          "avif": "caxitlan-18-1280-446b4c.avif",
+          "webp": "caxitlan-18-1280-775203.webp"
+        },
+        {
+          "w": 1512,
+          "avif": "caxitlan-18-1512-3acee1.avif",
+          "webp": "caxitlan-18-1512-47d138.webp"
+        }
+      ]
+    },
+    "files": [
+      "caxitlan-18-1280-446b4c.avif",
+      "caxitlan-18-1280-775203.webp",
+      "caxitlan-18-1512-3acee1.avif",
+      "caxitlan-18-1512-47d138.webp",
+      "caxitlan-18-320-14d8d8.avif",
+      "caxitlan-18-320-b7661d.webp",
+      "caxitlan-18-480-ccd95b.avif",
+      "caxitlan-18-480-eb00e4.webp",
+      "caxitlan-18-640-407c64.webp",
+      "caxitlan-18-640-67d22a.avif",
+      "caxitlan-18-960-1db7b3.webp",
+      "caxitlan-18-960-93fd63.avif"
+    ]
+  },
+  "19": {
+    "ancho": 1210,
+    "alto": 1512,
+    "color": "#b5ab96",
+    "sizes": {
+      "grid": [
+        {
+          "w": 320,
+          "avif": "caxitlan-19-320-410d0a.avif",
+          "webp": "caxitlan-19-320-651125.webp"
+        },
+        {
+          "w": 480,
+          "avif": "caxitlan-19-480-c65438.avif",
+          "webp": "caxitlan-19-480-8b0e37.webp"
+        },
+        {
+          "w": 640,
+          "avif": "caxitlan-19-640-0b0785.avif",
+          "webp": "caxitlan-19-640-a42e73.webp"
+        }
+      ],
+      "sequence": [
+        {
+          "w": 960,
+          "avif": "caxitlan-19-960-6b3f1b.avif",
+          "webp": "caxitlan-19-960-909f1c.webp"
+        },
+        {
+          "w": 1280,
+          "avif": "caxitlan-19-1280-ce93ee.avif",
+          "webp": "caxitlan-19-1280-a0ea53.webp"
+        },
+        {
+          "w": 1512,
+          "avif": "caxitlan-19-1512-8754c8.avif",
+          "webp": "caxitlan-19-1512-b15ed8.webp"
+        }
+      ]
+    },
+    "files": [
+      "caxitlan-19-1280-a0ea53.webp",
+      "caxitlan-19-1280-ce93ee.avif",
+      "caxitlan-19-1512-8754c8.avif",
+      "caxitlan-19-1512-b15ed8.webp",
+      "caxitlan-19-320-410d0a.avif",
+      "caxitlan-19-320-651125.webp",
+      "caxitlan-19-480-8b0e37.webp",
+      "caxitlan-19-480-c65438.avif",
+      "caxitlan-19-640-0b0785.avif",
+      "caxitlan-19-640-a42e73.webp",
+      "caxitlan-19-960-6b3f1b.avif",
+      "caxitlan-19-960-909f1c.webp"
+    ]
+  },
+  "20": {
+    "ancho": 1210,
+    "alto": 1512,
+    "color": "#a19b91",
+    "sizes": {
+      "grid": [
+        {
+          "w": 320,
+          "avif": "caxitlan-20-320-8344ba.avif",
+          "webp": "caxitlan-20-320-61950b.webp"
+        },
+        {
+          "w": 480,
+          "avif": "caxitlan-20-480-e14a1a.avif",
+          "webp": "caxitlan-20-480-44ce77.webp"
+        },
+        {
+          "w": 640,
+          "avif": "caxitlan-20-640-ff52de.avif",
+          "webp": "caxitlan-20-640-575b18.webp"
+        }
+      ],
+      "sequence": [
+        {
+          "w": 960,
+          "avif": "caxitlan-20-960-d60960.avif",
+          "webp": "caxitlan-20-960-0778e0.webp"
+        },
+        {
+          "w": 1280,
+          "avif": "caxitlan-20-1280-5c371c.avif",
+          "webp": "caxitlan-20-1280-5ebf50.webp"
+        },
+        {
+          "w": 1512,
+          "avif": "caxitlan-20-1512-c26e94.avif",
+          "webp": "caxitlan-20-1512-41a617.webp"
+        }
+      ]
+    },
+    "files": [
+      "caxitlan-20-1280-5c371c.avif",
+      "caxitlan-20-1280-5ebf50.webp",
+      "caxitlan-20-1512-41a617.webp",
+      "caxitlan-20-1512-c26e94.avif",
+      "caxitlan-20-320-61950b.webp",
+      "caxitlan-20-320-8344ba.avif",
+      "caxitlan-20-480-44ce77.webp",
+      "caxitlan-20-480-e14a1a.avif",
+      "caxitlan-20-640-575b18.webp",
+      "caxitlan-20-640-ff52de.avif",
+      "caxitlan-20-960-0778e0.webp",
+      "caxitlan-20-960-d60960.avif"
+    ]
+  },
+  "21": {
+    "ancho": 1210,
+    "alto": 1512,
+    "color": "#908774",
+    "sizes": {
+      "grid": [
+        {
+          "w": 320,
+          "avif": "caxitlan-21-320-91ce31.avif",
+          "webp": "caxitlan-21-320-af0d0a.webp"
+        },
+        {
+          "w": 480,
+          "avif": "caxitlan-21-480-dd1110.avif",
+          "webp": "caxitlan-21-480-168b85.webp"
+        },
+        {
+          "w": 640,
+          "avif": "caxitlan-21-640-909257.avif",
+          "webp": "caxitlan-21-640-5d73d0.webp"
+        }
+      ],
+      "sequence": [
+        {
+          "w": 960,
+          "avif": "caxitlan-21-960-7d86ba.avif",
+          "webp": "caxitlan-21-960-dd12c8.webp"
+        },
+        {
+          "w": 1280,
+          "avif": "caxitlan-21-1280-238b83.avif",
+          "webp": "caxitlan-21-1280-ec92e8.webp"
+        },
+        {
+          "w": 1512,
+          "avif": "caxitlan-21-1512-b05fb7.avif",
+          "webp": "caxitlan-21-1512-658ccd.webp"
+        }
+      ]
+    },
+    "files": [
+      "caxitlan-21-1280-238b83.avif",
+      "caxitlan-21-1280-ec92e8.webp",
+      "caxitlan-21-1512-658ccd.webp",
+      "caxitlan-21-1512-b05fb7.avif",
+      "caxitlan-21-320-91ce31.avif",
+      "caxitlan-21-320-af0d0a.webp",
+      "caxitlan-21-480-168b85.webp",
+      "caxitlan-21-480-dd1110.avif",
+      "caxitlan-21-640-5d73d0.webp",
+      "caxitlan-21-640-909257.avif",
+      "caxitlan-21-960-7d86ba.avif",
+      "caxitlan-21-960-dd12c8.webp"
+    ]
+  },
+  "22": {
+    "ancho": 1512,
+    "alto": 1209,
+    "color": "#7e786a",
+    "sizes": {
+      "grid": [
+        {
+          "w": 320,
+          "avif": "caxitlan-22-320-720480.avif",
+          "webp": "caxitlan-22-320-7c9e7f.webp"
+        },
+        {
+          "w": 480,
+          "avif": "caxitlan-22-480-35fb58.avif",
+          "webp": "caxitlan-22-480-ee05bc.webp"
+        },
+        {
+          "w": 640,
+          "avif": "caxitlan-22-640-0ecbb6.avif",
+          "webp": "caxitlan-22-640-a3bb99.webp"
+        }
+      ],
+      "sequence": [
+        {
+          "w": 960,
+          "avif": "caxitlan-22-960-136210.avif",
+          "webp": "caxitlan-22-960-ac40e0.webp"
+        },
+        {
+          "w": 1280,
+          "avif": "caxitlan-22-1280-b1695b.avif",
+          "webp": "caxitlan-22-1280-ed72f2.webp"
+        },
+        {
+          "w": 1512,
+          "avif": "caxitlan-22-1512-e250bb.avif",
+          "webp": "caxitlan-22-1512-94bb99.webp"
+        }
+      ]
+    },
+    "files": [
+      "caxitlan-22-1280-b1695b.avif",
+      "caxitlan-22-1280-ed72f2.webp",
+      "caxitlan-22-1512-94bb99.webp",
+      "caxitlan-22-1512-e250bb.avif",
+      "caxitlan-22-320-720480.avif",
+      "caxitlan-22-320-7c9e7f.webp",
+      "caxitlan-22-480-35fb58.avif",
+      "caxitlan-22-480-ee05bc.webp",
+      "caxitlan-22-640-0ecbb6.avif",
+      "caxitlan-22-640-a3bb99.webp",
+      "caxitlan-22-960-136210.avif",
+      "caxitlan-22-960-ac40e0.webp"
+    ]
+  },
+  "23": {
+    "ancho": 1512,
+    "alto": 1209,
+    "color": "#999789",
+    "sizes": {
+      "grid": [
+        {
+          "w": 320,
+          "avif": "caxitlan-23-320-ff10d1.avif",
+          "webp": "caxitlan-23-320-fd9a2e.webp"
+        },
+        {
+          "w": 480,
+          "avif": "caxitlan-23-480-816c1b.avif",
+          "webp": "caxitlan-23-480-99625e.webp"
+        },
+        {
+          "w": 640,
+          "avif": "caxitlan-23-640-8b481d.avif",
+          "webp": "caxitlan-23-640-dff560.webp"
+        }
+      ],
+      "sequence": [
+        {
+          "w": 960,
+          "avif": "caxitlan-23-960-eb4bc6.avif",
+          "webp": "caxitlan-23-960-fb5d19.webp"
+        },
+        {
+          "w": 1280,
+          "avif": "caxitlan-23-1280-fee10c.avif",
+          "webp": "caxitlan-23-1280-73d04c.webp"
+        },
+        {
+          "w": 1512,
+          "avif": "caxitlan-23-1512-1580a2.avif",
+          "webp": "caxitlan-23-1512-62be78.webp"
+        }
+      ]
+    },
+    "files": [
+      "caxitlan-23-1280-73d04c.webp",
+      "caxitlan-23-1280-fee10c.avif",
+      "caxitlan-23-1512-1580a2.avif",
+      "caxitlan-23-1512-62be78.webp",
+      "caxitlan-23-320-fd9a2e.webp",
+      "caxitlan-23-320-ff10d1.avif",
+      "caxitlan-23-480-816c1b.avif",
+      "caxitlan-23-480-99625e.webp",
+      "caxitlan-23-640-8b481d.avif",
+      "caxitlan-23-640-dff560.webp",
+      "caxitlan-23-960-eb4bc6.avif",
+      "caxitlan-23-960-fb5d19.webp"
+    ]
+  },
+  "24": {
+    "ancho": 1210,
+    "alto": 1512,
+    "color": "#8e8d82",
+    "sizes": {
+      "grid": [
+        {
+          "w": 320,
+          "avif": "caxitlan-24-320-46458d.avif",
+          "webp": "caxitlan-24-320-2eb5be.webp"
+        },
+        {
+          "w": 480,
+          "avif": "caxitlan-24-480-bb6bc8.avif",
+          "webp": "caxitlan-24-480-26fbc8.webp"
+        },
+        {
+          "w": 640,
+          "avif": "caxitlan-24-640-0b3124.avif",
+          "webp": "caxitlan-24-640-72bbd2.webp"
+        }
+      ],
+      "sequence": [
+        {
+          "w": 960,
+          "avif": "caxitlan-24-960-c40e55.avif",
+          "webp": "caxitlan-24-960-14ed01.webp"
+        },
+        {
+          "w": 1280,
+          "avif": "caxitlan-24-1280-7d4c33.avif",
+          "webp": "caxitlan-24-1280-417f65.webp"
+        },
+        {
+          "w": 1512,
+          "avif": "caxitlan-24-1512-4f0e0b.avif",
+          "webp": "caxitlan-24-1512-195d5b.webp"
+        }
+      ]
+    },
+    "files": [
+      "caxitlan-24-1280-417f65.webp",
+      "caxitlan-24-1280-7d4c33.avif",
+      "caxitlan-24-1512-195d5b.webp",
+      "caxitlan-24-1512-4f0e0b.avif",
+      "caxitlan-24-320-2eb5be.webp",
+      "caxitlan-24-320-46458d.avif",
+      "caxitlan-24-480-26fbc8.webp",
+      "caxitlan-24-480-bb6bc8.avif",
+      "caxitlan-24-640-0b3124.avif",
+      "caxitlan-24-640-72bbd2.webp",
+      "caxitlan-24-960-14ed01.webp",
+      "caxitlan-24-960-c40e55.avif"
+    ]
+  },
+  "25": {
+    "ancho": 1512,
+    "alto": 1209,
+    "color": "#a6a299",
+    "sizes": {
+      "grid": [
+        {
+          "w": 320,
+          "avif": "caxitlan-25-320-fc7947.avif",
+          "webp": "caxitlan-25-320-69e725.webp"
+        },
+        {
+          "w": 480,
+          "avif": "caxitlan-25-480-81f92f.avif",
+          "webp": "caxitlan-25-480-f9e28d.webp"
+        },
+        {
+          "w": 640,
+          "avif": "caxitlan-25-640-dd61db.avif",
+          "webp": "caxitlan-25-640-c98054.webp"
+        }
+      ],
+      "sequence": [
+        {
+          "w": 960,
+          "avif": "caxitlan-25-960-185187.avif",
+          "webp": "caxitlan-25-960-22fdf5.webp"
+        },
+        {
+          "w": 1280,
+          "avif": "caxitlan-25-1280-3ecac0.avif",
+          "webp": "caxitlan-25-1280-4a2e9e.webp"
+        },
+        {
+          "w": 1512,
+          "avif": "caxitlan-25-1512-18f689.avif",
+          "webp": "caxitlan-25-1512-d239fa.webp"
+        }
+      ]
+    },
+    "files": [
+      "caxitlan-25-1280-3ecac0.avif",
+      "caxitlan-25-1280-4a2e9e.webp",
+      "caxitlan-25-1512-18f689.avif",
+      "caxitlan-25-1512-d239fa.webp",
+      "caxitlan-25-320-69e725.webp",
+      "caxitlan-25-320-fc7947.avif",
+      "caxitlan-25-480-81f92f.avif",
+      "caxitlan-25-480-f9e28d.webp",
+      "caxitlan-25-640-c98054.webp",
+      "caxitlan-25-640-dd61db.avif",
+      "caxitlan-25-960-185187.avif",
+      "caxitlan-25-960-22fdf5.webp"
+    ]
+  },
+  "26": {
+    "ancho": 1512,
+    "alto": 1209,
+    "color": "#8b8981",
+    "sizes": {
+      "grid": [
+        {
+          "w": 320,
+          "avif": "caxitlan-26-320-6309bc.avif",
+          "webp": "caxitlan-26-320-434fce.webp"
+        },
+        {
+          "w": 480,
+          "avif": "caxitlan-26-480-d814e3.avif",
+          "webp": "caxitlan-26-480-9ba735.webp"
+        },
+        {
+          "w": 640,
+          "avif": "caxitlan-26-640-802efc.avif",
+          "webp": "caxitlan-26-640-78a7bc.webp"
+        }
+      ],
+      "sequence": [
+        {
+          "w": 960,
+          "avif": "caxitlan-26-960-ef7a18.avif",
+          "webp": "caxitlan-26-960-457dd0.webp"
+        },
+        {
+          "w": 1280,
+          "avif": "caxitlan-26-1280-81a1b7.avif",
+          "webp": "caxitlan-26-1280-f506f5.webp"
+        },
+        {
+          "w": 1512,
+          "avif": "caxitlan-26-1512-4b8ab3.avif",
+          "webp": "caxitlan-26-1512-97143e.webp"
+        }
+      ]
+    },
+    "files": [
+      "caxitlan-26-1280-81a1b7.avif",
+      "caxitlan-26-1280-f506f5.webp",
+      "caxitlan-26-1512-4b8ab3.avif",
+      "caxitlan-26-1512-97143e.webp",
+      "caxitlan-26-320-434fce.webp",
+      "caxitlan-26-320-6309bc.avif",
+      "caxitlan-26-480-9ba735.webp",
+      "caxitlan-26-480-d814e3.avif",
+      "caxitlan-26-640-78a7bc.webp",
+      "caxitlan-26-640-802efc.avif",
+      "caxitlan-26-960-457dd0.webp",
+      "caxitlan-26-960-ef7a18.avif"
+    ]
+  },
+  "27": {
+    "ancho": 1512,
+    "alto": 1209,
+    "color": "#97948a",
+    "sizes": {
+      "grid": [
+        {
+          "w": 320,
+          "avif": "caxitlan-27-320-63c3c7.avif",
+          "webp": "caxitlan-27-320-2c7dbf.webp"
+        },
+        {
+          "w": 480,
+          "avif": "caxitlan-27-480-3475b7.avif",
+          "webp": "caxitlan-27-480-0f192e.webp"
+        },
+        {
+          "w": 640,
+          "avif": "caxitlan-27-640-eb0e1f.avif",
+          "webp": "caxitlan-27-640-3678b6.webp"
+        }
+      ],
+      "sequence": [
+        {
+          "w": 960,
+          "avif": "caxitlan-27-960-e04a29.avif",
+          "webp": "caxitlan-27-960-577670.webp"
+        },
+        {
+          "w": 1280,
+          "avif": "caxitlan-27-1280-efa181.avif",
+          "webp": "caxitlan-27-1280-83087e.webp"
+        },
+        {
+          "w": 1512,
+          "avif": "caxitlan-27-1512-b7d790.avif",
+          "webp": "caxitlan-27-1512-683bd3.webp"
+        }
+      ]
+    },
+    "files": [
+      "caxitlan-27-1280-83087e.webp",
+      "caxitlan-27-1280-efa181.avif",
+      "caxitlan-27-1512-683bd3.webp",
+      "caxitlan-27-1512-b7d790.avif",
+      "caxitlan-27-320-2c7dbf.webp",
+      "caxitlan-27-320-63c3c7.avif",
+      "caxitlan-27-480-0f192e.webp",
+      "caxitlan-27-480-3475b7.avif",
+      "caxitlan-27-640-3678b6.webp",
+      "caxitlan-27-640-eb0e1f.avif",
+      "caxitlan-27-960-577670.webp",
+      "caxitlan-27-960-e04a29.avif"
+    ]
+  },
+  "28": {
+    "ancho": 1512,
+    "alto": 1209,
+    "color": "#a5a092",
+    "sizes": {
+      "grid": [
+        {
+          "w": 320,
+          "avif": "caxitlan-28-320-23f828.avif",
+          "webp": "caxitlan-28-320-e68308.webp"
+        },
+        {
+          "w": 480,
+          "avif": "caxitlan-28-480-299fc4.avif",
+          "webp": "caxitlan-28-480-462b05.webp"
+        },
+        {
+          "w": 640,
+          "avif": "caxitlan-28-640-c697b8.avif",
+          "webp": "caxitlan-28-640-13771d.webp"
+        }
+      ],
+      "sequence": [
+        {
+          "w": 960,
+          "avif": "caxitlan-28-960-75c772.avif",
+          "webp": "caxitlan-28-960-c7c840.webp"
+        },
+        {
+          "w": 1280,
+          "avif": "caxitlan-28-1280-8880b5.avif",
+          "webp": "caxitlan-28-1280-988bf0.webp"
+        },
+        {
+          "w": 1512,
+          "avif": "caxitlan-28-1512-d53d21.avif",
+          "webp": "caxitlan-28-1512-97a02f.webp"
+        }
+      ]
+    },
+    "files": [
+      "caxitlan-28-1280-8880b5.avif",
+      "caxitlan-28-1280-988bf0.webp",
+      "caxitlan-28-1512-97a02f.webp",
+      "caxitlan-28-1512-d53d21.avif",
+      "caxitlan-28-320-23f828.avif",
+      "caxitlan-28-320-e68308.webp",
+      "caxitlan-28-480-299fc4.avif",
+      "caxitlan-28-480-462b05.webp",
+      "caxitlan-28-640-13771d.webp",
+      "caxitlan-28-640-c697b8.avif",
+      "caxitlan-28-960-75c772.avif",
+      "caxitlan-28-960-c7c840.webp"
+    ]
+  },
+  "29": {
+    "ancho": 1512,
+    "alto": 1209,
+    "color": "#a7a191",
+    "sizes": {
+      "grid": [
+        {
+          "w": 320,
+          "avif": "caxitlan-29-320-6514d7.avif",
+          "webp": "caxitlan-29-320-f45f9c.webp"
+        },
+        {
+          "w": 480,
+          "avif": "caxitlan-29-480-b309b5.avif",
+          "webp": "caxitlan-29-480-19eadb.webp"
+        },
+        {
+          "w": 640,
+          "avif": "caxitlan-29-640-2e0466.avif",
+          "webp": "caxitlan-29-640-497e38.webp"
+        }
+      ],
+      "sequence": [
+        {
+          "w": 960,
+          "avif": "caxitlan-29-960-9111df.avif",
+          "webp": "caxitlan-29-960-a9faa6.webp"
+        },
+        {
+          "w": 1280,
+          "avif": "caxitlan-29-1280-381881.avif",
+          "webp": "caxitlan-29-1280-fafbdd.webp"
+        },
+        {
+          "w": 1512,
+          "avif": "caxitlan-29-1512-f349e1.avif",
+          "webp": "caxitlan-29-1512-40b286.webp"
+        }
+      ]
+    },
+    "files": [
+      "caxitlan-29-1280-381881.avif",
+      "caxitlan-29-1280-fafbdd.webp",
+      "caxitlan-29-1512-40b286.webp",
+      "caxitlan-29-1512-f349e1.avif",
+      "caxitlan-29-320-6514d7.avif",
+      "caxitlan-29-320-f45f9c.webp",
+      "caxitlan-29-480-19eadb.webp",
+      "caxitlan-29-480-b309b5.avif",
+      "caxitlan-29-640-2e0466.avif",
+      "caxitlan-29-640-497e38.webp",
+      "caxitlan-29-960-9111df.avif",
+      "caxitlan-29-960-a9faa6.webp"
+    ]
+  },
+  "30": {
+    "ancho": 1512,
+    "alto": 1209,
+    "color": "#a59f84",
+    "sizes": {
+      "grid": [
+        {
+          "w": 320,
+          "avif": "caxitlan-30-320-efc68e.avif",
+          "webp": "caxitlan-30-320-c81125.webp"
+        },
+        {
+          "w": 480,
+          "avif": "caxitlan-30-480-66408a.avif",
+          "webp": "caxitlan-30-480-99a05a.webp"
+        },
+        {
+          "w": 640,
+          "avif": "caxitlan-30-640-eef9ac.avif",
+          "webp": "caxitlan-30-640-9f9b79.webp"
+        }
+      ],
+      "sequence": [
+        {
+          "w": 960,
+          "avif": "caxitlan-30-960-fc1e77.avif",
+          "webp": "caxitlan-30-960-c1f9d6.webp"
+        },
+        {
+          "w": 1280,
+          "avif": "caxitlan-30-1280-0863e8.avif",
+          "webp": "caxitlan-30-1280-b01c95.webp"
+        },
+        {
+          "w": 1512,
+          "avif": "caxitlan-30-1512-c611ea.avif",
+          "webp": "caxitlan-30-1512-946dbe.webp"
+        }
+      ]
+    },
+    "files": [
+      "caxitlan-30-1280-0863e8.avif",
+      "caxitlan-30-1280-b01c95.webp",
+      "caxitlan-30-1512-946dbe.webp",
+      "caxitlan-30-1512-c611ea.avif",
+      "caxitlan-30-320-c81125.webp",
+      "caxitlan-30-320-efc68e.avif",
+      "caxitlan-30-480-66408a.avif",
+      "caxitlan-30-480-99a05a.webp",
+      "caxitlan-30-640-9f9b79.webp",
+      "caxitlan-30-640-eef9ac.avif",
+      "caxitlan-30-960-c1f9d6.webp",
+      "caxitlan-30-960-fc1e77.avif"
+    ]
+  },
+  "31": {
+    "ancho": 1512,
+    "alto": 1209,
+    "color": "#bdb5a3",
+    "sizes": {
+      "grid": [
+        {
+          "w": 320,
+          "avif": "caxitlan-31-320-e194e1.avif",
+          "webp": "caxitlan-31-320-cc37a7.webp"
+        },
+        {
+          "w": 480,
+          "avif": "caxitlan-31-480-8dfb9b.avif",
+          "webp": "caxitlan-31-480-206ad6.webp"
+        },
+        {
+          "w": 640,
+          "avif": "caxitlan-31-640-3389d2.avif",
+          "webp": "caxitlan-31-640-28e5fc.webp"
+        }
+      ],
+      "sequence": [
+        {
+          "w": 960,
+          "avif": "caxitlan-31-960-cf89b6.avif",
+          "webp": "caxitlan-31-960-e8a487.webp"
+        },
+        {
+          "w": 1280,
+          "avif": "caxitlan-31-1280-da4c07.avif",
+          "webp": "caxitlan-31-1280-04f611.webp"
+        },
+        {
+          "w": 1512,
+          "avif": "caxitlan-31-1512-79d9dc.avif",
+          "webp": "caxitlan-31-1512-191c85.webp"
+        }
+      ]
+    },
+    "files": [
+      "caxitlan-31-1280-04f611.webp",
+      "caxitlan-31-1280-da4c07.avif",
+      "caxitlan-31-1512-191c85.webp",
+      "caxitlan-31-1512-79d9dc.avif",
+      "caxitlan-31-320-cc37a7.webp",
+      "caxitlan-31-320-e194e1.avif",
+      "caxitlan-31-480-206ad6.webp",
+      "caxitlan-31-480-8dfb9b.avif",
+      "caxitlan-31-640-28e5fc.webp",
+      "caxitlan-31-640-3389d2.avif",
+      "caxitlan-31-960-cf89b6.avif",
+      "caxitlan-31-960-e8a487.webp"
+    ]
+  },
+  "32": {
+    "ancho": 1210,
+    "alto": 1512,
+    "color": "#a5a296",
+    "sizes": {
+      "grid": [
+        {
+          "w": 320,
+          "avif": "caxitlan-32-320-38b892.avif",
+          "webp": "caxitlan-32-320-2f8a5b.webp"
+        },
+        {
+          "w": 480,
+          "avif": "caxitlan-32-480-6527d8.avif",
+          "webp": "caxitlan-32-480-85ee46.webp"
+        },
+        {
+          "w": 640,
+          "avif": "caxitlan-32-640-9b29ef.avif",
+          "webp": "caxitlan-32-640-37a88d.webp"
+        }
+      ],
+      "sequence": [
+        {
+          "w": 960,
+          "avif": "caxitlan-32-960-b96e72.avif",
+          "webp": "caxitlan-32-960-0a1f0b.webp"
+        },
+        {
+          "w": 1280,
+          "avif": "caxitlan-32-1280-b2b011.avif",
+          "webp": "caxitlan-32-1280-30226f.webp"
+        },
+        {
+          "w": 1512,
+          "avif": "caxitlan-32-1512-b7c059.avif",
+          "webp": "caxitlan-32-1512-2044a1.webp"
+        }
+      ]
+    },
+    "files": [
+      "caxitlan-32-1280-30226f.webp",
+      "caxitlan-32-1280-b2b011.avif",
+      "caxitlan-32-1512-2044a1.webp",
+      "caxitlan-32-1512-b7c059.avif",
+      "caxitlan-32-320-2f8a5b.webp",
+      "caxitlan-32-320-38b892.avif",
+      "caxitlan-32-480-6527d8.avif",
+      "caxitlan-32-480-85ee46.webp",
+      "caxitlan-32-640-37a88d.webp",
+      "caxitlan-32-640-9b29ef.avif",
+      "caxitlan-32-960-0a1f0b.webp",
+      "caxitlan-32-960-b96e72.avif"
+    ]
+  },
+  "33": {
+    "ancho": 1512,
+    "alto": 1209,
+    "color": "#6d6758",
+    "sizes": {
+      "grid": [
+        {
+          "w": 320,
+          "avif": "caxitlan-33-320-94946d.avif",
+          "webp": "caxitlan-33-320-42470d.webp"
+        },
+        {
+          "w": 480,
+          "avif": "caxitlan-33-480-d3b6a8.avif",
+          "webp": "caxitlan-33-480-ad8272.webp"
+        },
+        {
+          "w": 640,
+          "avif": "caxitlan-33-640-38b0e4.avif",
+          "webp": "caxitlan-33-640-88c355.webp"
+        }
+      ],
+      "sequence": [
+        {
+          "w": 960,
+          "avif": "caxitlan-33-960-1967fc.avif",
+          "webp": "caxitlan-33-960-f44476.webp"
+        },
+        {
+          "w": 1280,
+          "avif": "caxitlan-33-1280-044565.avif",
+          "webp": "caxitlan-33-1280-033a82.webp"
+        },
+        {
+          "w": 1512,
+          "avif": "caxitlan-33-1512-c0aafd.avif",
+          "webp": "caxitlan-33-1512-edd04a.webp"
+        }
+      ]
+    },
+    "files": [
+      "caxitlan-33-1280-033a82.webp",
+      "caxitlan-33-1280-044565.avif",
+      "caxitlan-33-1512-c0aafd.avif",
+      "caxitlan-33-1512-edd04a.webp",
+      "caxitlan-33-320-42470d.webp",
+      "caxitlan-33-320-94946d.avif",
+      "caxitlan-33-480-ad8272.webp",
+      "caxitlan-33-480-d3b6a8.avif",
+      "caxitlan-33-640-38b0e4.avif",
+      "caxitlan-33-640-88c355.webp",
+      "caxitlan-33-960-1967fc.avif",
+      "caxitlan-33-960-f44476.webp"
+    ]
+  },
+  "34": {
+    "ancho": 1210,
+    "alto": 1512,
+    "color": "#a9a69f",
+    "sizes": {
+      "grid": [
+        {
+          "w": 320,
+          "avif": "caxitlan-34-320-13fa3c.avif",
+          "webp": "caxitlan-34-320-8079c6.webp"
+        },
+        {
+          "w": 480,
+          "avif": "caxitlan-34-480-4702f5.avif",
+          "webp": "caxitlan-34-480-c20f89.webp"
+        },
+        {
+          "w": 640,
+          "avif": "caxitlan-34-640-51f895.avif",
+          "webp": "caxitlan-34-640-e24499.webp"
+        }
+      ],
+      "sequence": [
+        {
+          "w": 960,
+          "avif": "caxitlan-34-960-4464b2.avif",
+          "webp": "caxitlan-34-960-0fb6d8.webp"
+        },
+        {
+          "w": 1280,
+          "avif": "caxitlan-34-1280-3c8c78.avif",
+          "webp": "caxitlan-34-1280-5186a0.webp"
+        },
+        {
+          "w": 1512,
+          "avif": "caxitlan-34-1512-d51570.avif",
+          "webp": "caxitlan-34-1512-1226cf.webp"
+        }
+      ]
+    },
+    "files": [
+      "caxitlan-34-1280-3c8c78.avif",
+      "caxitlan-34-1280-5186a0.webp",
+      "caxitlan-34-1512-1226cf.webp",
+      "caxitlan-34-1512-d51570.avif",
+      "caxitlan-34-320-13fa3c.avif",
+      "caxitlan-34-320-8079c6.webp",
+      "caxitlan-34-480-4702f5.avif",
+      "caxitlan-34-480-c20f89.webp",
+      "caxitlan-34-640-51f895.avif",
+      "caxitlan-34-640-e24499.webp",
+      "caxitlan-34-960-0fb6d8.webp",
+      "caxitlan-34-960-4464b2.avif"
+    ]
+  },
+  "35": {
+    "ancho": 1512,
+    "alto": 1209,
+    "color": "#90928d",
+    "sizes": {
+      "grid": [
+        {
+          "w": 320,
+          "avif": "caxitlan-35-320-993f5f.avif",
+          "webp": "caxitlan-35-320-38116e.webp"
+        },
+        {
+          "w": 480,
+          "avif": "caxitlan-35-480-8973fe.avif",
+          "webp": "caxitlan-35-480-700880.webp"
+        },
+        {
+          "w": 640,
+          "avif": "caxitlan-35-640-850576.avif",
+          "webp": "caxitlan-35-640-81ea0c.webp"
+        }
+      ],
+      "sequence": [
+        {
+          "w": 960,
+          "avif": "caxitlan-35-960-39fd0d.avif",
+          "webp": "caxitlan-35-960-5096d1.webp"
+        },
+        {
+          "w": 1280,
+          "avif": "caxitlan-35-1280-9d4b7d.avif",
+          "webp": "caxitlan-35-1280-c98238.webp"
+        },
+        {
+          "w": 1512,
+          "avif": "caxitlan-35-1512-087ba7.avif",
+          "webp": "caxitlan-35-1512-c51c62.webp"
+        }
+      ]
+    },
+    "files": [
+      "caxitlan-35-1280-9d4b7d.avif",
+      "caxitlan-35-1280-c98238.webp",
+      "caxitlan-35-1512-087ba7.avif",
+      "caxitlan-35-1512-c51c62.webp",
+      "caxitlan-35-320-38116e.webp",
+      "caxitlan-35-320-993f5f.avif",
+      "caxitlan-35-480-700880.webp",
+      "caxitlan-35-480-8973fe.avif",
+      "caxitlan-35-640-81ea0c.webp",
+      "caxitlan-35-640-850576.avif",
+      "caxitlan-35-960-39fd0d.avif",
+      "caxitlan-35-960-5096d1.webp"
+    ]
+  },
+  "36": {
+    "ancho": 1512,
+    "alto": 1134,
+    "color": "#7a7a6f",
+    "sizes": {
+      "grid": [
+        {
+          "w": 320,
+          "avif": "caxitlan-36-320-8c8a1f.avif",
+          "webp": "caxitlan-36-320-7711ed.webp"
+        },
+        {
+          "w": 480,
+          "avif": "caxitlan-36-480-d3a1e8.avif",
+          "webp": "caxitlan-36-480-b23a14.webp"
+        },
+        {
+          "w": 640,
+          "avif": "caxitlan-36-640-5e7d4b.avif",
+          "webp": "caxitlan-36-640-20d217.webp"
+        }
+      ],
+      "sequence": [
+        {
+          "w": 960,
+          "avif": "caxitlan-36-960-d34caf.avif",
+          "webp": "caxitlan-36-960-c0cc41.webp"
+        },
+        {
+          "w": 1280,
+          "avif": "caxitlan-36-1280-80d3b9.avif",
+          "webp": "caxitlan-36-1280-e3982e.webp"
+        },
+        {
+          "w": 1512,
+          "avif": "caxitlan-36-1512-d34824.avif",
+          "webp": "caxitlan-36-1512-c9a5fe.webp"
+        }
+      ]
+    },
+    "files": [
+      "caxitlan-36-1280-80d3b9.avif",
+      "caxitlan-36-1280-e3982e.webp",
+      "caxitlan-36-1512-c9a5fe.webp",
+      "caxitlan-36-1512-d34824.avif",
+      "caxitlan-36-320-7711ed.webp",
+      "caxitlan-36-320-8c8a1f.avif",
+      "caxitlan-36-480-b23a14.webp",
+      "caxitlan-36-480-d3a1e8.avif",
+      "caxitlan-36-640-20d217.webp",
+      "caxitlan-36-640-5e7d4b.avif",
+      "caxitlan-36-960-c0cc41.webp",
+      "caxitlan-36-960-d34caf.avif"
+    ]
+  },
+  "37": {
+    "ancho": 1210,
+    "alto": 1512,
+    "color": "#9d9992",
+    "sizes": {
+      "grid": [
+        {
+          "w": 320,
+          "avif": "caxitlan-37-320-a88c18.avif",
+          "webp": "caxitlan-37-320-264bcc.webp"
+        },
+        {
+          "w": 480,
+          "avif": "caxitlan-37-480-b86495.avif",
+          "webp": "caxitlan-37-480-8a0418.webp"
+        },
+        {
+          "w": 640,
+          "avif": "caxitlan-37-640-fc967f.avif",
+          "webp": "caxitlan-37-640-e55ebe.webp"
+        }
+      ],
+      "sequence": [
+        {
+          "w": 960,
+          "avif": "caxitlan-37-960-953af0.avif",
+          "webp": "caxitlan-37-960-708f46.webp"
+        },
+        {
+          "w": 1280,
+          "avif": "caxitlan-37-1280-33f083.avif",
+          "webp": "caxitlan-37-1280-779a0b.webp"
+        },
+        {
+          "w": 1512,
+          "avif": "caxitlan-37-1512-99a20e.avif",
+          "webp": "caxitlan-37-1512-b90e67.webp"
+        }
+      ]
+    },
+    "files": [
+      "caxitlan-37-1280-33f083.avif",
+      "caxitlan-37-1280-779a0b.webp",
+      "caxitlan-37-1512-99a20e.avif",
+      "caxitlan-37-1512-b90e67.webp",
+      "caxitlan-37-320-264bcc.webp",
+      "caxitlan-37-320-a88c18.avif",
+      "caxitlan-37-480-8a0418.webp",
+      "caxitlan-37-480-b86495.avif",
+      "caxitlan-37-640-e55ebe.webp",
+      "caxitlan-37-640-fc967f.avif",
+      "caxitlan-37-960-708f46.webp",
+      "caxitlan-37-960-953af0.avif"
+    ]
+  },
+  "38": {
+    "ancho": 1512,
+    "alto": 1209,
+    "color": "#9a9a93",
+    "sizes": {
+      "grid": [
+        {
+          "w": 320,
+          "avif": "caxitlan-38-320-a0edbc.avif",
+          "webp": "caxitlan-38-320-f6ac54.webp"
+        },
+        {
+          "w": 480,
+          "avif": "caxitlan-38-480-ccd9ec.avif",
+          "webp": "caxitlan-38-480-769910.webp"
+        },
+        {
+          "w": 640,
+          "avif": "caxitlan-38-640-e77357.avif",
+          "webp": "caxitlan-38-640-8dc20c.webp"
+        }
+      ],
+      "sequence": [
+        {
+          "w": 960,
+          "avif": "caxitlan-38-960-ca8d7d.avif",
+          "webp": "caxitlan-38-960-614c8f.webp"
+        },
+        {
+          "w": 1280,
+          "avif": "caxitlan-38-1280-b559e1.avif",
+          "webp": "caxitlan-38-1280-a832e0.webp"
+        },
+        {
+          "w": 1512,
+          "avif": "caxitlan-38-1512-e66095.avif",
+          "webp": "caxitlan-38-1512-c49d64.webp"
+        }
+      ]
+    },
+    "files": [
+      "caxitlan-38-1280-a832e0.webp",
+      "caxitlan-38-1280-b559e1.avif",
+      "caxitlan-38-1512-c49d64.webp",
+      "caxitlan-38-1512-e66095.avif",
+      "caxitlan-38-320-a0edbc.avif",
+      "caxitlan-38-320-f6ac54.webp",
+      "caxitlan-38-480-769910.webp",
+      "caxitlan-38-480-ccd9ec.avif",
+      "caxitlan-38-640-8dc20c.webp",
+      "caxitlan-38-640-e77357.avif",
+      "caxitlan-38-960-614c8f.webp",
+      "caxitlan-38-960-ca8d7d.avif"
+    ]
+  },
+  "39": {
+    "ancho": 1512,
+    "alto": 1209,
+    "color": "#8d8881",
+    "sizes": {
+      "grid": [
+        {
+          "w": 320,
+          "avif": "caxitlan-39-320-ea0888.avif",
+          "webp": "caxitlan-39-320-34aa5f.webp"
+        },
+        {
+          "w": 480,
+          "avif": "caxitlan-39-480-d159d3.avif",
+          "webp": "caxitlan-39-480-34e947.webp"
+        },
+        {
+          "w": 640,
+          "avif": "caxitlan-39-640-ef0446.avif",
+          "webp": "caxitlan-39-640-4a15cc.webp"
+        }
+      ],
+      "sequence": [
+        {
+          "w": 960,
+          "avif": "caxitlan-39-960-0834ea.avif",
+          "webp": "caxitlan-39-960-8b1a38.webp"
+        },
+        {
+          "w": 1280,
+          "avif": "caxitlan-39-1280-e45f4b.avif",
+          "webp": "caxitlan-39-1280-ce9afb.webp"
+        },
+        {
+          "w": 1512,
+          "avif": "caxitlan-39-1512-0e5eef.avif",
+          "webp": "caxitlan-39-1512-dc155b.webp"
+        }
+      ]
+    },
+    "files": [
+      "caxitlan-39-1280-ce9afb.webp",
+      "caxitlan-39-1280-e45f4b.avif",
+      "caxitlan-39-1512-0e5eef.avif",
+      "caxitlan-39-1512-dc155b.webp",
+      "caxitlan-39-320-34aa5f.webp",
+      "caxitlan-39-320-ea0888.avif",
+      "caxitlan-39-480-34e947.webp",
+      "caxitlan-39-480-d159d3.avif",
+      "caxitlan-39-640-4a15cc.webp",
+      "caxitlan-39-640-ef0446.avif",
+      "caxitlan-39-960-0834ea.avif",
+      "caxitlan-39-960-8b1a38.webp"
+    ]
+  },
+  "40": {
+    "ancho": 1512,
+    "alto": 1209,
+    "color": "#7f7d61",
+    "sizes": {
+      "grid": [
+        {
+          "w": 320,
+          "avif": "caxitlan-40-320-ded78b.avif",
+          "webp": "caxitlan-40-320-f3ad4c.webp"
+        },
+        {
+          "w": 480,
+          "avif": "caxitlan-40-480-2849a5.avif",
+          "webp": "caxitlan-40-480-34a723.webp"
+        },
+        {
+          "w": 640,
+          "avif": "caxitlan-40-640-4f181c.avif",
+          "webp": "caxitlan-40-640-f07ebb.webp"
+        }
+      ],
+      "sequence": [
+        {
+          "w": 960,
+          "avif": "caxitlan-40-960-2c59cb.avif",
+          "webp": "caxitlan-40-960-673be7.webp"
+        },
+        {
+          "w": 1280,
+          "avif": "caxitlan-40-1280-72e9e9.avif",
+          "webp": "caxitlan-40-1280-49d851.webp"
+        },
+        {
+          "w": 1512,
+          "avif": "caxitlan-40-1512-62a608.avif",
+          "webp": "caxitlan-40-1512-ff09e9.webp"
+        }
+      ]
+    },
+    "files": [
+      "caxitlan-40-1280-49d851.webp",
+      "caxitlan-40-1280-72e9e9.avif",
+      "caxitlan-40-1512-62a608.avif",
+      "caxitlan-40-1512-ff09e9.webp",
+      "caxitlan-40-320-ded78b.avif",
+      "caxitlan-40-320-f3ad4c.webp",
+      "caxitlan-40-480-2849a5.avif",
+      "caxitlan-40-480-34a723.webp",
+      "caxitlan-40-640-4f181c.avif",
+      "caxitlan-40-640-f07ebb.webp",
+      "caxitlan-40-960-2c59cb.avif",
+      "caxitlan-40-960-673be7.webp"
+    ]
+  },
+  "41": {
+    "ancho": 1210,
+    "alto": 1512,
+    "color": "#776450",
+    "sizes": {
+      "grid": [
+        {
+          "w": 320,
+          "avif": "caxitlan-41-320-3e7de9.avif",
+          "webp": "caxitlan-41-320-64eb29.webp"
+        },
+        {
+          "w": 480,
+          "avif": "caxitlan-41-480-59760a.avif",
+          "webp": "caxitlan-41-480-9e47c5.webp"
+        },
+        {
+          "w": 640,
+          "avif": "caxitlan-41-640-67d9f6.avif",
+          "webp": "caxitlan-41-640-c7ef7f.webp"
+        }
+      ],
+      "sequence": [
+        {
+          "w": 960,
+          "avif": "caxitlan-41-960-db4baa.avif",
+          "webp": "caxitlan-41-960-ab7555.webp"
+        },
+        {
+          "w": 1280,
+          "avif": "caxitlan-41-1280-0c551a.avif",
+          "webp": "caxitlan-41-1280-ce9337.webp"
+        },
+        {
+          "w": 1512,
+          "avif": "caxitlan-41-1512-94c8b7.avif",
+          "webp": "caxitlan-41-1512-89ea35.webp"
+        }
+      ]
+    },
+    "files": [
+      "caxitlan-41-1280-0c551a.avif",
+      "caxitlan-41-1280-ce9337.webp",
+      "caxitlan-41-1512-89ea35.webp",
+      "caxitlan-41-1512-94c8b7.avif",
+      "caxitlan-41-320-3e7de9.avif",
+      "caxitlan-41-320-64eb29.webp",
+      "caxitlan-41-480-59760a.avif",
+      "caxitlan-41-480-9e47c5.webp",
+      "caxitlan-41-640-67d9f6.avif",
+      "caxitlan-41-640-c7ef7f.webp",
+      "caxitlan-41-960-ab7555.webp",
+      "caxitlan-41-960-db4baa.avif"
+    ]
+  },
+  "42": {
+    "ancho": 1512,
+    "alto": 1209,
+    "color": "#98948a",
+    "sizes": {
+      "grid": [
+        {
+          "w": 320,
+          "avif": "caxitlan-42-320-c407f7.avif",
+          "webp": "caxitlan-42-320-fc0961.webp"
+        },
+        {
+          "w": 480,
+          "avif": "caxitlan-42-480-2a9870.avif",
+          "webp": "caxitlan-42-480-cc8b44.webp"
+        },
+        {
+          "w": 640,
+          "avif": "caxitlan-42-640-e14c9c.avif",
+          "webp": "caxitlan-42-640-2f0140.webp"
+        }
+      ],
+      "sequence": [
+        {
+          "w": 960,
+          "avif": "caxitlan-42-960-2138a5.avif",
+          "webp": "caxitlan-42-960-88da4c.webp"
+        },
+        {
+          "w": 1280,
+          "avif": "caxitlan-42-1280-31e78d.avif",
+          "webp": "caxitlan-42-1280-b0f070.webp"
+        },
+        {
+          "w": 1512,
+          "avif": "caxitlan-42-1512-85ed1c.avif",
+          "webp": "caxitlan-42-1512-8b8ae9.webp"
+        }
+      ]
+    },
+    "files": [
+      "caxitlan-42-1280-31e78d.avif",
+      "caxitlan-42-1280-b0f070.webp",
+      "caxitlan-42-1512-85ed1c.avif",
+      "caxitlan-42-1512-8b8ae9.webp",
+      "caxitlan-42-320-c407f7.avif",
+      "caxitlan-42-320-fc0961.webp",
+      "caxitlan-42-480-2a9870.avif",
+      "caxitlan-42-480-cc8b44.webp",
+      "caxitlan-42-640-2f0140.webp",
+      "caxitlan-42-640-e14c9c.avif",
+      "caxitlan-42-960-2138a5.avif",
+      "caxitlan-42-960-88da4c.webp"
+    ]
+  },
+  "43": {
+    "ancho": 1512,
+    "alto": 1209,
+    "color": "#604e3a",
+    "sizes": {
+      "grid": [
+        {
+          "w": 320,
+          "avif": "caxitlan-43-320-e01d9d.avif",
+          "webp": "caxitlan-43-320-e363dc.webp"
+        },
+        {
+          "w": 480,
+          "avif": "caxitlan-43-480-b0bed6.avif",
+          "webp": "caxitlan-43-480-4efac0.webp"
+        },
+        {
+          "w": 640,
+          "avif": "caxitlan-43-640-c001d4.avif",
+          "webp": "caxitlan-43-640-2a4d84.webp"
+        }
+      ],
+      "sequence": [
+        {
+          "w": 960,
+          "avif": "caxitlan-43-960-71a573.avif",
+          "webp": "caxitlan-43-960-318450.webp"
+        },
+        {
+          "w": 1280,
+          "avif": "caxitlan-43-1280-ac46c0.avif",
+          "webp": "caxitlan-43-1280-a777ce.webp"
+        },
+        {
+          "w": 1512,
+          "avif": "caxitlan-43-1512-d9856c.avif",
+          "webp": "caxitlan-43-1512-6dfc6e.webp"
+        }
+      ]
+    },
+    "files": [
+      "caxitlan-43-1280-a777ce.webp",
+      "caxitlan-43-1280-ac46c0.avif",
+      "caxitlan-43-1512-6dfc6e.webp",
+      "caxitlan-43-1512-d9856c.avif",
+      "caxitlan-43-320-e01d9d.avif",
+      "caxitlan-43-320-e363dc.webp",
+      "caxitlan-43-480-4efac0.webp",
+      "caxitlan-43-480-b0bed6.avif",
+      "caxitlan-43-640-2a4d84.webp",
+      "caxitlan-43-640-c001d4.avif",
+      "caxitlan-43-960-318450.webp",
+      "caxitlan-43-960-71a573.avif"
+    ]
+  },
+  "44": {
+    "ancho": 1210,
+    "alto": 1512,
+    "color": "#878f91",
+    "sizes": {
+      "grid": [
+        {
+          "w": 320,
+          "avif": "caxitlan-44-320-82c80b.avif",
+          "webp": "caxitlan-44-320-48dbab.webp"
+        },
+        {
+          "w": 480,
+          "avif": "caxitlan-44-480-7694d6.avif",
+          "webp": "caxitlan-44-480-fa15c8.webp"
+        },
+        {
+          "w": 640,
+          "avif": "caxitlan-44-640-d1a930.avif",
+          "webp": "caxitlan-44-640-09ee5a.webp"
+        }
+      ],
+      "sequence": [
+        {
+          "w": 960,
+          "avif": "caxitlan-44-960-b0a7b2.avif",
+          "webp": "caxitlan-44-960-fd10dc.webp"
+        },
+        {
+          "w": 1280,
+          "avif": "caxitlan-44-1280-395d38.avif",
+          "webp": "caxitlan-44-1280-88f3b8.webp"
+        },
+        {
+          "w": 1512,
+          "avif": "caxitlan-44-1512-5366c5.avif",
+          "webp": "caxitlan-44-1512-74be37.webp"
+        }
+      ]
+    },
+    "files": [
+      "caxitlan-44-1280-395d38.avif",
+      "caxitlan-44-1280-88f3b8.webp",
+      "caxitlan-44-1512-5366c5.avif",
+      "caxitlan-44-1512-74be37.webp",
+      "caxitlan-44-320-48dbab.webp",
+      "caxitlan-44-320-82c80b.avif",
+      "caxitlan-44-480-7694d6.avif",
+      "caxitlan-44-480-fa15c8.webp",
+      "caxitlan-44-640-09ee5a.webp",
+      "caxitlan-44-640-d1a930.avif",
+      "caxitlan-44-960-b0a7b2.avif",
+      "caxitlan-44-960-fd10dc.webp"
+    ]
+  },
+  "45": {
+    "ancho": 1210,
+    "alto": 1512,
+    "color": "#aba397",
+    "sizes": {
+      "grid": [
+        {
+          "w": 320,
+          "avif": "caxitlan-45-320-e45fdd.avif",
+          "webp": "caxitlan-45-320-42b166.webp"
+        },
+        {
+          "w": 480,
+          "avif": "caxitlan-45-480-35c097.avif",
+          "webp": "caxitlan-45-480-abddaf.webp"
+        },
+        {
+          "w": 640,
+          "avif": "caxitlan-45-640-c3295e.avif",
+          "webp": "caxitlan-45-640-3f0ec7.webp"
+        }
+      ],
+      "sequence": [
+        {
+          "w": 960,
+          "avif": "caxitlan-45-960-5b776d.avif",
+          "webp": "caxitlan-45-960-271f90.webp"
+        },
+        {
+          "w": 1280,
+          "avif": "caxitlan-45-1280-1f82db.avif",
+          "webp": "caxitlan-45-1280-8c3b16.webp"
+        },
+        {
+          "w": 1512,
+          "avif": "caxitlan-45-1512-de0cf3.avif",
+          "webp": "caxitlan-45-1512-c759fc.webp"
+        }
+      ]
+    },
+    "files": [
+      "caxitlan-45-1280-1f82db.avif",
+      "caxitlan-45-1280-8c3b16.webp",
+      "caxitlan-45-1512-c759fc.webp",
+      "caxitlan-45-1512-de0cf3.avif",
+      "caxitlan-45-320-42b166.webp",
+      "caxitlan-45-320-e45fdd.avif",
+      "caxitlan-45-480-35c097.avif",
+      "caxitlan-45-480-abddaf.webp",
+      "caxitlan-45-640-3f0ec7.webp",
+      "caxitlan-45-640-c3295e.avif",
+      "caxitlan-45-960-271f90.webp",
+      "caxitlan-45-960-5b776d.avif"
+    ]
+  },
+  "46": {
+    "ancho": 1210,
+    "alto": 1512,
+    "color": "#8b797a",
+    "sizes": {
+      "grid": [
+        {
+          "w": 320,
+          "avif": "caxitlan-46-320-0bed58.avif",
+          "webp": "caxitlan-46-320-824fe1.webp"
+        },
+        {
+          "w": 480,
+          "avif": "caxitlan-46-480-becc7b.avif",
+          "webp": "caxitlan-46-480-c976b2.webp"
+        },
+        {
+          "w": 640,
+          "avif": "caxitlan-46-640-182c9a.avif",
+          "webp": "caxitlan-46-640-ecc30a.webp"
+        }
+      ],
+      "sequence": [
+        {
+          "w": 960,
+          "avif": "caxitlan-46-960-e32dc5.avif",
+          "webp": "caxitlan-46-960-07dbbd.webp"
+        },
+        {
+          "w": 1280,
+          "avif": "caxitlan-46-1280-54ed6a.avif",
+          "webp": "caxitlan-46-1280-e7187f.webp"
+        },
+        {
+          "w": 1512,
+          "avif": "caxitlan-46-1512-87529c.avif",
+          "webp": "caxitlan-46-1512-078f39.webp"
+        }
+      ]
+    },
+    "files": [
+      "caxitlan-46-1280-54ed6a.avif",
+      "caxitlan-46-1280-e7187f.webp",
+      "caxitlan-46-1512-078f39.webp",
+      "caxitlan-46-1512-87529c.avif",
+      "caxitlan-46-320-0bed58.avif",
+      "caxitlan-46-320-824fe1.webp",
+      "caxitlan-46-480-becc7b.avif",
+      "caxitlan-46-480-c976b2.webp",
+      "caxitlan-46-640-182c9a.avif",
+      "caxitlan-46-640-ecc30a.webp",
+      "caxitlan-46-960-07dbbd.webp",
+      "caxitlan-46-960-e32dc5.avif"
+    ]
+  },
+  "47": {
+    "ancho": 1512,
+    "alto": 1209,
+    "color": "#797970",
+    "sizes": {
+      "grid": [
+        {
+          "w": 320,
+          "avif": "caxitlan-47-320-b2ca48.avif",
+          "webp": "caxitlan-47-320-633f5b.webp"
+        },
+        {
+          "w": 480,
+          "avif": "caxitlan-47-480-883579.avif",
+          "webp": "caxitlan-47-480-2cd2fb.webp"
+        },
+        {
+          "w": 640,
+          "avif": "caxitlan-47-640-a86cf3.avif",
+          "webp": "caxitlan-47-640-673776.webp"
+        }
+      ],
+      "sequence": [
+        {
+          "w": 960,
+          "avif": "caxitlan-47-960-da28ef.avif",
+          "webp": "caxitlan-47-960-b2f47a.webp"
+        },
+        {
+          "w": 1280,
+          "avif": "caxitlan-47-1280-fa3746.avif",
+          "webp": "caxitlan-47-1280-06fb50.webp"
+        },
+        {
+          "w": 1512,
+          "avif": "caxitlan-47-1512-17eb8d.avif",
+          "webp": "caxitlan-47-1512-72235f.webp"
+        }
+      ]
+    },
+    "files": [
+      "caxitlan-47-1280-06fb50.webp",
+      "caxitlan-47-1280-fa3746.avif",
+      "caxitlan-47-1512-17eb8d.avif",
+      "caxitlan-47-1512-72235f.webp",
+      "caxitlan-47-320-633f5b.webp",
+      "caxitlan-47-320-b2ca48.avif",
+      "caxitlan-47-480-2cd2fb.webp",
+      "caxitlan-47-480-883579.avif",
+      "caxitlan-47-640-673776.webp",
+      "caxitlan-47-640-a86cf3.avif",
+      "caxitlan-47-960-b2f47a.webp",
+      "caxitlan-47-960-da28ef.avif"
+    ]
+  },
+  "48": {
+    "ancho": 1512,
+    "alto": 1209,
+    "color": "#73736b",
+    "sizes": {
+      "grid": [
+        {
+          "w": 320,
+          "avif": "caxitlan-48-320-34f928.avif",
+          "webp": "caxitlan-48-320-96e2a0.webp"
+        },
+        {
+          "w": 480,
+          "avif": "caxitlan-48-480-7fe414.avif",
+          "webp": "caxitlan-48-480-254df3.webp"
+        },
+        {
+          "w": 640,
+          "avif": "caxitlan-48-640-7d8c2f.avif",
+          "webp": "caxitlan-48-640-77482c.webp"
+        }
+      ],
+      "sequence": [
+        {
+          "w": 960,
+          "avif": "caxitlan-48-960-6d09f2.avif",
+          "webp": "caxitlan-48-960-17d592.webp"
+        },
+        {
+          "w": 1280,
+          "avif": "caxitlan-48-1280-cc602c.avif",
+          "webp": "caxitlan-48-1280-2c7736.webp"
+        },
+        {
+          "w": 1512,
+          "avif": "caxitlan-48-1512-a5aeab.avif",
+          "webp": "caxitlan-48-1512-d3c2b8.webp"
+        }
+      ]
+    },
+    "files": [
+      "caxitlan-48-1280-2c7736.webp",
+      "caxitlan-48-1280-cc602c.avif",
+      "caxitlan-48-1512-a5aeab.avif",
+      "caxitlan-48-1512-d3c2b8.webp",
+      "caxitlan-48-320-34f928.avif",
+      "caxitlan-48-320-96e2a0.webp",
+      "caxitlan-48-480-254df3.webp",
+      "caxitlan-48-480-7fe414.avif",
+      "caxitlan-48-640-77482c.webp",
+      "caxitlan-48-640-7d8c2f.avif",
+      "caxitlan-48-960-17d592.webp",
+      "caxitlan-48-960-6d09f2.avif"
+    ]
+  },
+  "49": {
+    "ancho": 1512,
+    "alto": 1209,
+    "color": "#c2bcac",
+    "sizes": {
+      "grid": [
+        {
+          "w": 320,
+          "avif": "caxitlan-49-320-1a1b1a.avif",
+          "webp": "caxitlan-49-320-2a3a0b.webp"
+        },
+        {
+          "w": 480,
+          "avif": "caxitlan-49-480-93f2c4.avif",
+          "webp": "caxitlan-49-480-7937a3.webp"
+        },
+        {
+          "w": 640,
+          "avif": "caxitlan-49-640-c87c6f.avif",
+          "webp": "caxitlan-49-640-1607e9.webp"
+        }
+      ],
+      "sequence": [
+        {
+          "w": 960,
+          "avif": "caxitlan-49-960-6eac2e.avif",
+          "webp": "caxitlan-49-960-f72402.webp"
+        },
+        {
+          "w": 1280,
+          "avif": "caxitlan-49-1280-7115a6.avif",
+          "webp": "caxitlan-49-1280-3fe7e8.webp"
+        },
+        {
+          "w": 1512,
+          "avif": "caxitlan-49-1512-33580e.avif",
+          "webp": "caxitlan-49-1512-e21860.webp"
+        }
+      ]
+    },
+    "files": [
+      "caxitlan-49-1280-3fe7e8.webp",
+      "caxitlan-49-1280-7115a6.avif",
+      "caxitlan-49-1512-33580e.avif",
+      "caxitlan-49-1512-e21860.webp",
+      "caxitlan-49-320-1a1b1a.avif",
+      "caxitlan-49-320-2a3a0b.webp",
+      "caxitlan-49-480-7937a3.webp",
+      "caxitlan-49-480-93f2c4.avif",
+      "caxitlan-49-640-1607e9.webp",
+      "caxitlan-49-640-c87c6f.avif",
+      "caxitlan-49-960-6eac2e.avif",
+      "caxitlan-49-960-f72402.webp"
+    ]
+  },
+  "50": {
+    "ancho": 1210,
+    "alto": 1512,
+    "color": "#8b8369",
+    "sizes": {
+      "grid": [
+        {
+          "w": 320,
+          "avif": "caxitlan-50-320-371d1d.avif",
+          "webp": "caxitlan-50-320-8b7257.webp"
+        },
+        {
+          "w": 480,
+          "avif": "caxitlan-50-480-373ced.avif",
+          "webp": "caxitlan-50-480-5c15dc.webp"
+        },
+        {
+          "w": 640,
+          "avif": "caxitlan-50-640-3b1428.avif",
+          "webp": "caxitlan-50-640-70f40e.webp"
+        }
+      ],
+      "sequence": [
+        {
+          "w": 960,
+          "avif": "caxitlan-50-960-4952b1.avif",
+          "webp": "caxitlan-50-960-f5f7bb.webp"
+        },
+        {
+          "w": 1280,
+          "avif": "caxitlan-50-1280-0a9f59.avif",
+          "webp": "caxitlan-50-1280-ec22ae.webp"
+        },
+        {
+          "w": 1512,
+          "avif": "caxitlan-50-1512-00aff1.avif",
+          "webp": "caxitlan-50-1512-c6e09b.webp"
+        }
+      ]
+    },
+    "files": [
+      "caxitlan-50-1280-0a9f59.avif",
+      "caxitlan-50-1280-ec22ae.webp",
+      "caxitlan-50-1512-00aff1.avif",
+      "caxitlan-50-1512-c6e09b.webp",
+      "caxitlan-50-320-371d1d.avif",
+      "caxitlan-50-320-8b7257.webp",
+      "caxitlan-50-480-373ced.avif",
+      "caxitlan-50-480-5c15dc.webp",
+      "caxitlan-50-640-3b1428.avif",
+      "caxitlan-50-640-70f40e.webp",
+      "caxitlan-50-960-4952b1.avif",
+      "caxitlan-50-960-f5f7bb.webp"
+    ]
+  },
+  "51": {
+    "ancho": 1512,
+    "alto": 1209,
+    "color": "#93988b",
+    "sizes": {
+      "grid": [
+        {
+          "w": 320,
+          "avif": "caxitlan-51-320-1ec761.avif",
+          "webp": "caxitlan-51-320-0c4e35.webp"
+        },
+        {
+          "w": 480,
+          "avif": "caxitlan-51-480-2efd81.avif",
+          "webp": "caxitlan-51-480-e39dde.webp"
+        },
+        {
+          "w": 640,
+          "avif": "caxitlan-51-640-5cb590.avif",
+          "webp": "caxitlan-51-640-1dd55b.webp"
+        }
+      ],
+      "sequence": [
+        {
+          "w": 960,
+          "avif": "caxitlan-51-960-2912d7.avif",
+          "webp": "caxitlan-51-960-c38cd1.webp"
+        },
+        {
+          "w": 1280,
+          "avif": "caxitlan-51-1280-7aebf7.avif",
+          "webp": "caxitlan-51-1280-ec51fd.webp"
+        },
+        {
+          "w": 1512,
+          "avif": "caxitlan-51-1512-8d1154.avif",
+          "webp": "caxitlan-51-1512-922480.webp"
+        }
+      ]
+    },
+    "files": [
+      "caxitlan-51-1280-7aebf7.avif",
+      "caxitlan-51-1280-ec51fd.webp",
+      "caxitlan-51-1512-8d1154.avif",
+      "caxitlan-51-1512-922480.webp",
+      "caxitlan-51-320-0c4e35.webp",
+      "caxitlan-51-320-1ec761.avif",
+      "caxitlan-51-480-2efd81.avif",
+      "caxitlan-51-480-e39dde.webp",
+      "caxitlan-51-640-1dd55b.webp",
+      "caxitlan-51-640-5cb590.avif",
+      "caxitlan-51-960-2912d7.avif",
+      "caxitlan-51-960-c38cd1.webp"
+    ]
+  },
+  "52": {
+    "ancho": 1210,
+    "alto": 1512,
+    "color": "#a8aeac",
+    "sizes": {
+      "grid": [
+        {
+          "w": 320,
+          "avif": "caxitlan-52-320-d40e8c.avif",
+          "webp": "caxitlan-52-320-907352.webp"
+        },
+        {
+          "w": 480,
+          "avif": "caxitlan-52-480-004d7b.avif",
+          "webp": "caxitlan-52-480-1eecec.webp"
+        },
+        {
+          "w": 640,
+          "avif": "caxitlan-52-640-781650.avif",
+          "webp": "caxitlan-52-640-7378ac.webp"
+        }
+      ],
+      "sequence": [
+        {
+          "w": 960,
+          "avif": "caxitlan-52-960-f8b487.avif",
+          "webp": "caxitlan-52-960-970c2b.webp"
+        },
+        {
+          "w": 1280,
+          "avif": "caxitlan-52-1280-23206c.avif",
+          "webp": "caxitlan-52-1280-cb726c.webp"
+        },
+        {
+          "w": 1512,
+          "avif": "caxitlan-52-1512-488ff3.avif",
+          "webp": "caxitlan-52-1512-655c37.webp"
+        }
+      ]
+    },
+    "files": [
+      "caxitlan-52-1280-23206c.avif",
+      "caxitlan-52-1280-cb726c.webp",
+      "caxitlan-52-1512-488ff3.avif",
+      "caxitlan-52-1512-655c37.webp",
+      "caxitlan-52-320-907352.webp",
+      "caxitlan-52-320-d40e8c.avif",
+      "caxitlan-52-480-004d7b.avif",
+      "caxitlan-52-480-1eecec.webp",
+      "caxitlan-52-640-7378ac.webp",
+      "caxitlan-52-640-781650.avif",
+      "caxitlan-52-960-970c2b.webp",
+      "caxitlan-52-960-f8b487.avif"
+    ]
+  },
+  "53": {
+    "ancho": 1512,
+    "alto": 1209,
+    "color": "#939697",
+    "sizes": {
+      "grid": [
+        {
+          "w": 320,
+          "avif": "caxitlan-53-320-8bdad9.avif",
+          "webp": "caxitlan-53-320-4bf5a4.webp"
+        },
+        {
+          "w": 480,
+          "avif": "caxitlan-53-480-2d4f16.avif",
+          "webp": "caxitlan-53-480-a85a8c.webp"
+        },
+        {
+          "w": 640,
+          "avif": "caxitlan-53-640-75d10d.avif",
+          "webp": "caxitlan-53-640-7c69b1.webp"
+        }
+      ],
+      "sequence": [
+        {
+          "w": 960,
+          "avif": "caxitlan-53-960-857f8c.avif",
+          "webp": "caxitlan-53-960-dcfbe8.webp"
+        },
+        {
+          "w": 1280,
+          "avif": "caxitlan-53-1280-860dab.avif",
+          "webp": "caxitlan-53-1280-96c157.webp"
+        },
+        {
+          "w": 1512,
+          "avif": "caxitlan-53-1512-d8212a.avif",
+          "webp": "caxitlan-53-1512-cf60d5.webp"
+        }
+      ]
+    },
+    "files": [
+      "caxitlan-53-1280-860dab.avif",
+      "caxitlan-53-1280-96c157.webp",
+      "caxitlan-53-1512-cf60d5.webp",
+      "caxitlan-53-1512-d8212a.avif",
+      "caxitlan-53-320-4bf5a4.webp",
+      "caxitlan-53-320-8bdad9.avif",
+      "caxitlan-53-480-2d4f16.avif",
+      "caxitlan-53-480-a85a8c.webp",
+      "caxitlan-53-640-75d10d.avif",
+      "caxitlan-53-640-7c69b1.webp",
+      "caxitlan-53-960-857f8c.avif",
+      "caxitlan-53-960-dcfbe8.webp"
+    ]
+  },
+  "54": {
+    "ancho": 1210,
+    "alto": 1512,
+    "color": "#8e8e88",
+    "sizes": {
+      "grid": [
+        {
+          "w": 320,
+          "avif": "caxitlan-54-320-9fc507.avif",
+          "webp": "caxitlan-54-320-1a8713.webp"
+        },
+        {
+          "w": 480,
+          "avif": "caxitlan-54-480-30017b.avif",
+          "webp": "caxitlan-54-480-684a72.webp"
+        },
+        {
+          "w": 640,
+          "avif": "caxitlan-54-640-ea23ad.avif",
+          "webp": "caxitlan-54-640-4b83c2.webp"
+        }
+      ],
+      "sequence": [
+        {
+          "w": 960,
+          "avif": "caxitlan-54-960-1e556d.avif",
+          "webp": "caxitlan-54-960-0064c3.webp"
+        },
+        {
+          "w": 1280,
+          "avif": "caxitlan-54-1280-765211.avif",
+          "webp": "caxitlan-54-1280-e864f1.webp"
+        },
+        {
+          "w": 1512,
+          "avif": "caxitlan-54-1512-7d00c4.avif",
+          "webp": "caxitlan-54-1512-e44937.webp"
+        }
+      ]
+    },
+    "files": [
+      "caxitlan-54-1280-765211.avif",
+      "caxitlan-54-1280-e864f1.webp",
+      "caxitlan-54-1512-7d00c4.avif",
+      "caxitlan-54-1512-e44937.webp",
+      "caxitlan-54-320-1a8713.webp",
+      "caxitlan-54-320-9fc507.avif",
+      "caxitlan-54-480-30017b.avif",
+      "caxitlan-54-480-684a72.webp",
+      "caxitlan-54-640-4b83c2.webp",
+      "caxitlan-54-640-ea23ad.avif",
+      "caxitlan-54-960-0064c3.webp",
+      "caxitlan-54-960-1e556d.avif"
+    ]
+  },
+  "55": {
+    "ancho": 1512,
+    "alto": 1209,
+    "color": "#8c969a",
+    "sizes": {
+      "grid": [
+        {
+          "w": 320,
+          "avif": "caxitlan-55-320-a2a64a.avif",
+          "webp": "caxitlan-55-320-9c4ade.webp"
+        },
+        {
+          "w": 480,
+          "avif": "caxitlan-55-480-a36a86.avif",
+          "webp": "caxitlan-55-480-c9cecf.webp"
+        },
+        {
+          "w": 640,
+          "avif": "caxitlan-55-640-aaa948.avif",
+          "webp": "caxitlan-55-640-8c21b8.webp"
+        }
+      ],
+      "sequence": [
+        {
+          "w": 960,
+          "avif": "caxitlan-55-960-fbe7b7.avif",
+          "webp": "caxitlan-55-960-db3001.webp"
+        },
+        {
+          "w": 1280,
+          "avif": "caxitlan-55-1280-701485.avif",
+          "webp": "caxitlan-55-1280-e1564f.webp"
+        },
+        {
+          "w": 1512,
+          "avif": "caxitlan-55-1512-758dc4.avif",
+          "webp": "caxitlan-55-1512-463e43.webp"
+        }
+      ]
+    },
+    "files": [
+      "caxitlan-55-1280-701485.avif",
+      "caxitlan-55-1280-e1564f.webp",
+      "caxitlan-55-1512-463e43.webp",
+      "caxitlan-55-1512-758dc4.avif",
+      "caxitlan-55-320-9c4ade.webp",
+      "caxitlan-55-320-a2a64a.avif",
+      "caxitlan-55-480-a36a86.avif",
+      "caxitlan-55-480-c9cecf.webp",
+      "caxitlan-55-640-8c21b8.webp",
+      "caxitlan-55-640-aaa948.avif",
+      "caxitlan-55-960-db3001.webp",
+      "caxitlan-55-960-fbe7b7.avif"
+    ]
+  },
+  "56": {
+    "ancho": 1210,
+    "alto": 1512,
+    "color": "#918e8b",
+    "sizes": {
+      "grid": [
+        {
+          "w": 320,
+          "avif": "caxitlan-56-320-f28bc6.avif",
+          "webp": "caxitlan-56-320-2b4878.webp"
+        },
+        {
+          "w": 480,
+          "avif": "caxitlan-56-480-53fcc7.avif",
+          "webp": "caxitlan-56-480-c751ad.webp"
+        },
+        {
+          "w": 640,
+          "avif": "caxitlan-56-640-d98b47.avif",
+          "webp": "caxitlan-56-640-f26271.webp"
+        }
+      ],
+      "sequence": [
+        {
+          "w": 960,
+          "avif": "caxitlan-56-960-a97beb.avif",
+          "webp": "caxitlan-56-960-9e06c6.webp"
+        },
+        {
+          "w": 1280,
+          "avif": "caxitlan-56-1280-f8d17c.avif",
+          "webp": "caxitlan-56-1280-d44a7e.webp"
+        },
+        {
+          "w": 1512,
+          "avif": "caxitlan-56-1512-ab73bd.avif",
+          "webp": "caxitlan-56-1512-6a9f4b.webp"
+        }
+      ]
+    },
+    "files": [
+      "caxitlan-56-1280-d44a7e.webp",
+      "caxitlan-56-1280-f8d17c.avif",
+      "caxitlan-56-1512-6a9f4b.webp",
+      "caxitlan-56-1512-ab73bd.avif",
+      "caxitlan-56-320-2b4878.webp",
+      "caxitlan-56-320-f28bc6.avif",
+      "caxitlan-56-480-53fcc7.avif",
+      "caxitlan-56-480-c751ad.webp",
+      "caxitlan-56-640-d98b47.avif",
+      "caxitlan-56-640-f26271.webp",
+      "caxitlan-56-960-9e06c6.webp",
+      "caxitlan-56-960-a97beb.avif"
+    ]
+  },
+  "57": {
+    "ancho": 1210,
+    "alto": 1512,
+    "color": "#6c665a",
+    "sizes": {
+      "grid": [
+        {
+          "w": 320,
+          "avif": "caxitlan-57-320-92cd61.avif",
+          "webp": "caxitlan-57-320-0f0d63.webp"
+        },
+        {
+          "w": 480,
+          "avif": "caxitlan-57-480-bfd7de.avif",
+          "webp": "caxitlan-57-480-3ddabe.webp"
+        },
+        {
+          "w": 640,
+          "avif": "caxitlan-57-640-a1aa9b.avif",
+          "webp": "caxitlan-57-640-2c51ea.webp"
+        }
+      ],
+      "sequence": [
+        {
+          "w": 960,
+          "avif": "caxitlan-57-960-43b04c.avif",
+          "webp": "caxitlan-57-960-04f65b.webp"
+        },
+        {
+          "w": 1280,
+          "avif": "caxitlan-57-1280-97dfbc.avif",
+          "webp": "caxitlan-57-1280-ca5d31.webp"
+        },
+        {
+          "w": 1512,
+          "avif": "caxitlan-57-1512-0def6c.avif",
+          "webp": "caxitlan-57-1512-82854f.webp"
+        }
+      ]
+    },
+    "files": [
+      "caxitlan-57-1280-97dfbc.avif",
+      "caxitlan-57-1280-ca5d31.webp",
+      "caxitlan-57-1512-0def6c.avif",
+      "caxitlan-57-1512-82854f.webp",
+      "caxitlan-57-320-0f0d63.webp",
+      "caxitlan-57-320-92cd61.avif",
+      "caxitlan-57-480-3ddabe.webp",
+      "caxitlan-57-480-bfd7de.avif",
+      "caxitlan-57-640-2c51ea.webp",
+      "caxitlan-57-640-a1aa9b.avif",
+      "caxitlan-57-960-04f65b.webp",
+      "caxitlan-57-960-43b04c.avif"
+    ]
+  },
+  "58": {
+    "ancho": 1210,
+    "alto": 1512,
+    "color": "#757d81",
+    "sizes": {
+      "grid": [
+        {
+          "w": 320,
+          "avif": "caxitlan-58-320-a6f19d.avif",
+          "webp": "caxitlan-58-320-ae5806.webp"
+        },
+        {
+          "w": 480,
+          "avif": "caxitlan-58-480-1d642d.avif",
+          "webp": "caxitlan-58-480-4ea5aa.webp"
+        },
+        {
+          "w": 640,
+          "avif": "caxitlan-58-640-09acf6.avif",
+          "webp": "caxitlan-58-640-c72fa1.webp"
+        }
+      ],
+      "sequence": [
+        {
+          "w": 960,
+          "avif": "caxitlan-58-960-eae4d4.avif",
+          "webp": "caxitlan-58-960-c6f131.webp"
+        },
+        {
+          "w": 1280,
+          "avif": "caxitlan-58-1280-1afa02.avif",
+          "webp": "caxitlan-58-1280-bbd9cf.webp"
+        },
+        {
+          "w": 1512,
+          "avif": "caxitlan-58-1512-1197ca.avif",
+          "webp": "caxitlan-58-1512-8d9849.webp"
+        }
+      ]
+    },
+    "files": [
+      "caxitlan-58-1280-1afa02.avif",
+      "caxitlan-58-1280-bbd9cf.webp",
+      "caxitlan-58-1512-1197ca.avif",
+      "caxitlan-58-1512-8d9849.webp",
+      "caxitlan-58-320-a6f19d.avif",
+      "caxitlan-58-320-ae5806.webp",
+      "caxitlan-58-480-1d642d.avif",
+      "caxitlan-58-480-4ea5aa.webp",
+      "caxitlan-58-640-09acf6.avif",
+      "caxitlan-58-640-c72fa1.webp",
+      "caxitlan-58-960-c6f131.webp",
+      "caxitlan-58-960-eae4d4.avif"
+    ]
+  },
+  "59": {
+    "ancho": 1210,
+    "alto": 1512,
+    "color": "#7b4f41",
+    "sizes": {
+      "grid": [
+        {
+          "w": 320,
+          "avif": "caxitlan-59-320-3bf933.avif",
+          "webp": "caxitlan-59-320-b731cf.webp"
+        },
+        {
+          "w": 480,
+          "avif": "caxitlan-59-480-b9b7f3.avif",
+          "webp": "caxitlan-59-480-ea3702.webp"
+        },
+        {
+          "w": 640,
+          "avif": "caxitlan-59-640-73db20.avif",
+          "webp": "caxitlan-59-640-f3649a.webp"
+        }
+      ],
+      "sequence": [
+        {
+          "w": 960,
+          "avif": "caxitlan-59-960-ba56d0.avif",
+          "webp": "caxitlan-59-960-673e89.webp"
+        },
+        {
+          "w": 1280,
+          "avif": "caxitlan-59-1280-f40b0e.avif",
+          "webp": "caxitlan-59-1280-416f3a.webp"
+        },
+        {
+          "w": 1512,
+          "avif": "caxitlan-59-1512-ba5850.avif",
+          "webp": "caxitlan-59-1512-1a22eb.webp"
+        }
+      ]
+    },
+    "files": [
+      "caxitlan-59-1280-416f3a.webp",
+      "caxitlan-59-1280-f40b0e.avif",
+      "caxitlan-59-1512-1a22eb.webp",
+      "caxitlan-59-1512-ba5850.avif",
+      "caxitlan-59-320-3bf933.avif",
+      "caxitlan-59-320-b731cf.webp",
+      "caxitlan-59-480-b9b7f3.avif",
+      "caxitlan-59-480-ea3702.webp",
+      "caxitlan-59-640-73db20.avif",
+      "caxitlan-59-640-f3649a.webp",
+      "caxitlan-59-960-673e89.webp",
+      "caxitlan-59-960-ba56d0.avif"
+    ]
+  },
+  "60": {
+    "ancho": 1512,
+    "alto": 1209,
+    "color": "#6b6a52",
+    "sizes": {
+      "grid": [
+        {
+          "w": 320,
+          "avif": "caxitlan-60-320-7b097f.avif",
+          "webp": "caxitlan-60-320-1b0c91.webp"
+        },
+        {
+          "w": 480,
+          "avif": "caxitlan-60-480-82cecb.avif",
+          "webp": "caxitlan-60-480-97213c.webp"
+        },
+        {
+          "w": 640,
+          "avif": "caxitlan-60-640-b6e4a1.avif",
+          "webp": "caxitlan-60-640-1d103e.webp"
+        }
+      ],
+      "sequence": [
+        {
+          "w": 960,
+          "avif": "caxitlan-60-960-d66b8c.avif",
+          "webp": "caxitlan-60-960-30db8e.webp"
+        },
+        {
+          "w": 1280,
+          "avif": "caxitlan-60-1280-c72c52.avif",
+          "webp": "caxitlan-60-1280-2e6e39.webp"
+        },
+        {
+          "w": 1512,
+          "avif": "caxitlan-60-1512-e4bc56.avif",
+          "webp": "caxitlan-60-1512-1eef06.webp"
+        }
+      ]
+    },
+    "files": [
+      "caxitlan-60-1280-2e6e39.webp",
+      "caxitlan-60-1280-c72c52.avif",
+      "caxitlan-60-1512-1eef06.webp",
+      "caxitlan-60-1512-e4bc56.avif",
+      "caxitlan-60-320-1b0c91.webp",
+      "caxitlan-60-320-7b097f.avif",
+      "caxitlan-60-480-82cecb.avif",
+      "caxitlan-60-480-97213c.webp",
+      "caxitlan-60-640-1d103e.webp",
+      "caxitlan-60-640-b6e4a1.avif",
+      "caxitlan-60-960-30db8e.webp",
+      "caxitlan-60-960-d66b8c.avif"
+    ]
+  },
+  "61": {
+    "ancho": 1210,
+    "alto": 1512,
+    "color": "#8f938f",
+    "sizes": {
+      "grid": [
+        {
+          "w": 320,
+          "avif": "caxitlan-61-320-8c15c9.avif",
+          "webp": "caxitlan-61-320-bfc61e.webp"
+        },
+        {
+          "w": 480,
+          "avif": "caxitlan-61-480-31b15d.avif",
+          "webp": "caxitlan-61-480-6c74f3.webp"
+        },
+        {
+          "w": 640,
+          "avif": "caxitlan-61-640-533462.avif",
+          "webp": "caxitlan-61-640-b97b36.webp"
+        }
+      ],
+      "sequence": [
+        {
+          "w": 960,
+          "avif": "caxitlan-61-960-9ff2c0.avif",
+          "webp": "caxitlan-61-960-f1e97d.webp"
+        },
+        {
+          "w": 1280,
+          "avif": "caxitlan-61-1280-bf23f3.avif",
+          "webp": "caxitlan-61-1280-0b72ae.webp"
+        },
+        {
+          "w": 1512,
+          "avif": "caxitlan-61-1512-4f4692.avif",
+          "webp": "caxitlan-61-1512-914778.webp"
+        }
+      ]
+    },
+    "files": [
+      "caxitlan-61-1280-0b72ae.webp",
+      "caxitlan-61-1280-bf23f3.avif",
+      "caxitlan-61-1512-4f4692.avif",
+      "caxitlan-61-1512-914778.webp",
+      "caxitlan-61-320-8c15c9.avif",
+      "caxitlan-61-320-bfc61e.webp",
+      "caxitlan-61-480-31b15d.avif",
+      "caxitlan-61-480-6c74f3.webp",
+      "caxitlan-61-640-533462.avif",
+      "caxitlan-61-640-b97b36.webp",
+      "caxitlan-61-960-9ff2c0.avif",
+      "caxitlan-61-960-f1e97d.webp"
+    ]
+  },
+  "62": {
+    "ancho": 1210,
+    "alto": 1512,
+    "color": "#828078",
+    "sizes": {
+      "grid": [
+        {
+          "w": 320,
+          "avif": "caxitlan-62-320-02ef91.avif",
+          "webp": "caxitlan-62-320-91bcc7.webp"
+        },
+        {
+          "w": 480,
+          "avif": "caxitlan-62-480-04d15e.avif",
+          "webp": "caxitlan-62-480-061db3.webp"
+        },
+        {
+          "w": 640,
+          "avif": "caxitlan-62-640-0d1f69.avif",
+          "webp": "caxitlan-62-640-73a406.webp"
+        }
+      ],
+      "sequence": [
+        {
+          "w": 960,
+          "avif": "caxitlan-62-960-538f0e.avif",
+          "webp": "caxitlan-62-960-47338b.webp"
+        },
+        {
+          "w": 1280,
+          "avif": "caxitlan-62-1280-f79b62.avif",
+          "webp": "caxitlan-62-1280-922c1b.webp"
+        },
+        {
+          "w": 1512,
+          "avif": "caxitlan-62-1512-d71a70.avif",
+          "webp": "caxitlan-62-1512-5d24cc.webp"
+        }
+      ]
+    },
+    "files": [
+      "caxitlan-62-1280-922c1b.webp",
+      "caxitlan-62-1280-f79b62.avif",
+      "caxitlan-62-1512-5d24cc.webp",
+      "caxitlan-62-1512-d71a70.avif",
+      "caxitlan-62-320-02ef91.avif",
+      "caxitlan-62-320-91bcc7.webp",
+      "caxitlan-62-480-04d15e.avif",
+      "caxitlan-62-480-061db3.webp",
+      "caxitlan-62-640-0d1f69.avif",
+      "caxitlan-62-640-73a406.webp",
+      "caxitlan-62-960-47338b.webp",
+      "caxitlan-62-960-538f0e.avif"
+    ]
+  },
+  "63": {
+    "ancho": 1210,
+    "alto": 1512,
+    "color": "#ababa8",
+    "sizes": {
+      "grid": [
+        {
+          "w": 320,
+          "avif": "caxitlan-63-320-47233d.avif",
+          "webp": "caxitlan-63-320-18197f.webp"
+        },
+        {
+          "w": 480,
+          "avif": "caxitlan-63-480-f9db49.avif",
+          "webp": "caxitlan-63-480-4431f4.webp"
+        },
+        {
+          "w": 640,
+          "avif": "caxitlan-63-640-3e172e.avif",
+          "webp": "caxitlan-63-640-efa2e6.webp"
+        }
+      ],
+      "sequence": [
+        {
+          "w": 960,
+          "avif": "caxitlan-63-960-6bf812.avif",
+          "webp": "caxitlan-63-960-acf0c1.webp"
+        },
+        {
+          "w": 1280,
+          "avif": "caxitlan-63-1280-7feb72.avif",
+          "webp": "caxitlan-63-1280-e3bc2d.webp"
+        },
+        {
+          "w": 1512,
+          "avif": "caxitlan-63-1512-49daa1.avif",
+          "webp": "caxitlan-63-1512-1b0b0f.webp"
+        }
+      ]
+    },
+    "files": [
+      "caxitlan-63-1280-7feb72.avif",
+      "caxitlan-63-1280-e3bc2d.webp",
+      "caxitlan-63-1512-1b0b0f.webp",
+      "caxitlan-63-1512-49daa1.avif",
+      "caxitlan-63-320-18197f.webp",
+      "caxitlan-63-320-47233d.avif",
+      "caxitlan-63-480-4431f4.webp",
+      "caxitlan-63-480-f9db49.avif",
+      "caxitlan-63-640-3e172e.avif",
+      "caxitlan-63-640-efa2e6.webp",
+      "caxitlan-63-960-6bf812.avif",
+      "caxitlan-63-960-acf0c1.webp"
+    ]
+  },
+  "64": {
+    "ancho": 1210,
+    "alto": 1512,
+    "color": "#a4a19b",
+    "sizes": {
+      "grid": [
+        {
+          "w": 320,
+          "avif": "caxitlan-64-320-e16c45.avif",
+          "webp": "caxitlan-64-320-c05e6d.webp"
+        },
+        {
+          "w": 480,
+          "avif": "caxitlan-64-480-4de6ea.avif",
+          "webp": "caxitlan-64-480-56ae77.webp"
+        },
+        {
+          "w": 640,
+          "avif": "caxitlan-64-640-a8048c.avif",
+          "webp": "caxitlan-64-640-817841.webp"
+        }
+      ],
+      "sequence": [
+        {
+          "w": 960,
+          "avif": "caxitlan-64-960-07ee92.avif",
+          "webp": "caxitlan-64-960-a95d87.webp"
+        },
+        {
+          "w": 1280,
+          "avif": "caxitlan-64-1280-178bf3.avif",
+          "webp": "caxitlan-64-1280-6a485c.webp"
+        },
+        {
+          "w": 1512,
+          "avif": "caxitlan-64-1512-5cf9f4.avif",
+          "webp": "caxitlan-64-1512-aa11f5.webp"
+        }
+      ]
+    },
+    "files": [
+      "caxitlan-64-1280-178bf3.avif",
+      "caxitlan-64-1280-6a485c.webp",
+      "caxitlan-64-1512-5cf9f4.avif",
+      "caxitlan-64-1512-aa11f5.webp",
+      "caxitlan-64-320-c05e6d.webp",
+      "caxitlan-64-320-e16c45.avif",
+      "caxitlan-64-480-4de6ea.avif",
+      "caxitlan-64-480-56ae77.webp",
+      "caxitlan-64-640-817841.webp",
+      "caxitlan-64-640-a8048c.avif",
+      "caxitlan-64-960-07ee92.avif",
+      "caxitlan-64-960-a95d87.webp"
+    ]
+  },
+  "65": {
+    "ancho": 1134,
+    "alto": 1512,
+    "color": "#8d908a",
+    "sizes": {
+      "grid": [
+        {
+          "w": 320,
+          "avif": "caxitlan-65-320-5e9dd9.avif",
+          "webp": "caxitlan-65-320-baf216.webp"
+        },
+        {
+          "w": 480,
+          "avif": "caxitlan-65-480-89ab77.avif",
+          "webp": "caxitlan-65-480-635f31.webp"
+        },
+        {
+          "w": 640,
+          "avif": "caxitlan-65-640-76be0b.avif",
+          "webp": "caxitlan-65-640-2eb1fc.webp"
+        }
+      ],
+      "sequence": [
+        {
+          "w": 960,
+          "avif": "caxitlan-65-960-1708f8.avif",
+          "webp": "caxitlan-65-960-9cfa9d.webp"
+        },
+        {
+          "w": 1280,
+          "avif": "caxitlan-65-1280-1ab2d1.avif",
+          "webp": "caxitlan-65-1280-d36358.webp"
+        },
+        {
+          "w": 1512,
+          "avif": "caxitlan-65-1512-0f52ae.avif",
+          "webp": "caxitlan-65-1512-d01d78.webp"
+        }
+      ]
+    },
+    "files": [
+      "caxitlan-65-1280-1ab2d1.avif",
+      "caxitlan-65-1280-d36358.webp",
+      "caxitlan-65-1512-0f52ae.avif",
+      "caxitlan-65-1512-d01d78.webp",
+      "caxitlan-65-320-5e9dd9.avif",
+      "caxitlan-65-320-baf216.webp",
+      "caxitlan-65-480-635f31.webp",
+      "caxitlan-65-480-89ab77.avif",
+      "caxitlan-65-640-2eb1fc.webp",
+      "caxitlan-65-640-76be0b.avif",
+      "caxitlan-65-960-1708f8.avif",
+      "caxitlan-65-960-9cfa9d.webp"
+    ]
+  },
+  "66": {
+    "ancho": 1210,
+    "alto": 1512,
+    "color": "#c3bfb5",
+    "sizes": {
+      "grid": [
+        {
+          "w": 320,
+          "avif": "caxitlan-66-320-1b8421.avif",
+          "webp": "caxitlan-66-320-9ba3f3.webp"
+        },
+        {
+          "w": 480,
+          "avif": "caxitlan-66-480-30fbe0.avif",
+          "webp": "caxitlan-66-480-f12c15.webp"
+        },
+        {
+          "w": 640,
+          "avif": "caxitlan-66-640-a50038.avif",
+          "webp": "caxitlan-66-640-88473d.webp"
+        }
+      ],
+      "sequence": [
+        {
+          "w": 960,
+          "avif": "caxitlan-66-960-551c80.avif",
+          "webp": "caxitlan-66-960-dfbe29.webp"
+        },
+        {
+          "w": 1280,
+          "avif": "caxitlan-66-1280-dbbcd2.avif",
+          "webp": "caxitlan-66-1280-9cdb3a.webp"
+        },
+        {
+          "w": 1512,
+          "avif": "caxitlan-66-1512-d10575.avif",
+          "webp": "caxitlan-66-1512-4a97f2.webp"
+        }
+      ]
+    },
+    "files": [
+      "caxitlan-66-1280-9cdb3a.webp",
+      "caxitlan-66-1280-dbbcd2.avif",
+      "caxitlan-66-1512-4a97f2.webp",
+      "caxitlan-66-1512-d10575.avif",
+      "caxitlan-66-320-1b8421.avif",
+      "caxitlan-66-320-9ba3f3.webp",
+      "caxitlan-66-480-30fbe0.avif",
+      "caxitlan-66-480-f12c15.webp",
+      "caxitlan-66-640-88473d.webp",
+      "caxitlan-66-640-a50038.avif",
+      "caxitlan-66-960-551c80.avif",
+      "caxitlan-66-960-dfbe29.webp"
+    ]
+  },
+  "67": {
+    "ancho": 1512,
+    "alto": 1134,
+    "color": "#706a5c",
+    "sizes": {
+      "grid": [
+        {
+          "w": 320,
+          "avif": "caxitlan-67-320-8ea6b3.avif",
+          "webp": "caxitlan-67-320-1d5154.webp"
+        },
+        {
+          "w": 480,
+          "avif": "caxitlan-67-480-ad4863.avif",
+          "webp": "caxitlan-67-480-b2baf0.webp"
+        },
+        {
+          "w": 640,
+          "avif": "caxitlan-67-640-812863.avif",
+          "webp": "caxitlan-67-640-579249.webp"
+        }
+      ],
+      "sequence": [
+        {
+          "w": 960,
+          "avif": "caxitlan-67-960-52c256.avif",
+          "webp": "caxitlan-67-960-eb840c.webp"
+        },
+        {
+          "w": 1280,
+          "avif": "caxitlan-67-1280-51fc98.avif",
+          "webp": "caxitlan-67-1280-50464a.webp"
+        },
+        {
+          "w": 1512,
+          "avif": "caxitlan-67-1512-476f84.avif",
+          "webp": "caxitlan-67-1512-44512e.webp"
+        }
+      ]
+    },
+    "og": {
+      "src": "caxitlan-67-og-bf25b8.jpg",
+      "width": 1200,
+      "height": 630
+    },
+    "files": [
+      "caxitlan-67-1280-50464a.webp",
+      "caxitlan-67-1280-51fc98.avif",
+      "caxitlan-67-1512-44512e.webp",
+      "caxitlan-67-1512-476f84.avif",
+      "caxitlan-67-320-1d5154.webp",
+      "caxitlan-67-320-8ea6b3.avif",
+      "caxitlan-67-480-ad4863.avif",
+      "caxitlan-67-480-b2baf0.webp",
+      "caxitlan-67-640-579249.webp",
+      "caxitlan-67-640-812863.avif",
+      "caxitlan-67-960-52c256.avif",
+      "caxitlan-67-960-eb840c.webp",
+      "caxitlan-67-og-bf25b8.jpg"
+    ]
+  },
+  "68": {
+    "ancho": 1210,
+    "alto": 1512,
+    "color": "#313420",
+    "sizes": {
+      "grid": [
+        {
+          "w": 320,
+          "avif": "caxitlan-68-320-805d64.avif",
+          "webp": "caxitlan-68-320-cc6c87.webp"
+        },
+        {
+          "w": 480,
+          "avif": "caxitlan-68-480-cfaeaf.avif",
+          "webp": "caxitlan-68-480-86c404.webp"
+        },
+        {
+          "w": 640,
+          "avif": "caxitlan-68-640-0d7034.avif",
+          "webp": "caxitlan-68-640-beea22.webp"
+        }
+      ],
+      "sequence": [
+        {
+          "w": 960,
+          "avif": "caxitlan-68-960-c1e332.avif",
+          "webp": "caxitlan-68-960-c414d6.webp"
+        },
+        {
+          "w": 1280,
+          "avif": "caxitlan-68-1280-fefd29.avif",
+          "webp": "caxitlan-68-1280-e5a30e.webp"
+        },
+        {
+          "w": 1512,
+          "avif": "caxitlan-68-1512-edaa7e.avif",
+          "webp": "caxitlan-68-1512-ad29f9.webp"
+        }
+      ]
+    },
+    "files": [
+      "caxitlan-68-1280-e5a30e.webp",
+      "caxitlan-68-1280-fefd29.avif",
+      "caxitlan-68-1512-ad29f9.webp",
+      "caxitlan-68-1512-edaa7e.avif",
+      "caxitlan-68-320-805d64.avif",
+      "caxitlan-68-320-cc6c87.webp",
+      "caxitlan-68-480-86c404.webp",
+      "caxitlan-68-480-cfaeaf.avif",
+      "caxitlan-68-640-0d7034.avif",
+      "caxitlan-68-640-beea22.webp",
+      "caxitlan-68-960-c1e332.avif",
+      "caxitlan-68-960-c414d6.webp"
+    ]
+  },
+  "69": {
+    "ancho": 1512,
+    "alto": 1209,
+    "color": "#7f7d71",
+    "sizes": {
+      "grid": [
+        {
+          "w": 320,
+          "avif": "caxitlan-69-320-8f9c78.avif",
+          "webp": "caxitlan-69-320-9e7288.webp"
+        },
+        {
+          "w": 480,
+          "avif": "caxitlan-69-480-8ce4fb.avif",
+          "webp": "caxitlan-69-480-5c5008.webp"
+        },
+        {
+          "w": 640,
+          "avif": "caxitlan-69-640-08cec3.avif",
+          "webp": "caxitlan-69-640-b8775f.webp"
+        }
+      ],
+      "sequence": [
+        {
+          "w": 960,
+          "avif": "caxitlan-69-960-75f117.avif",
+          "webp": "caxitlan-69-960-01e674.webp"
+        },
+        {
+          "w": 1280,
+          "avif": "caxitlan-69-1280-2c38a5.avif",
+          "webp": "caxitlan-69-1280-47d4fb.webp"
+        },
+        {
+          "w": 1512,
+          "avif": "caxitlan-69-1512-cf8023.avif",
+          "webp": "caxitlan-69-1512-c121b0.webp"
+        }
+      ]
+    },
+    "files": [
+      "caxitlan-69-1280-2c38a5.avif",
+      "caxitlan-69-1280-47d4fb.webp",
+      "caxitlan-69-1512-c121b0.webp",
+      "caxitlan-69-1512-cf8023.avif",
+      "caxitlan-69-320-8f9c78.avif",
+      "caxitlan-69-320-9e7288.webp",
+      "caxitlan-69-480-5c5008.webp",
+      "caxitlan-69-480-8ce4fb.avif",
+      "caxitlan-69-640-08cec3.avif",
+      "caxitlan-69-640-b8775f.webp",
+      "caxitlan-69-960-01e674.webp",
+      "caxitlan-69-960-75f117.avif"
+    ]
+  },
+  "70": {
+    "ancho": 1512,
+    "alto": 1209,
+    "color": "#8d8b78",
+    "sizes": {
+      "grid": [
+        {
+          "w": 320,
+          "avif": "caxitlan-70-320-63fa18.avif",
+          "webp": "caxitlan-70-320-524a18.webp"
+        },
+        {
+          "w": 480,
+          "avif": "caxitlan-70-480-0a0a88.avif",
+          "webp": "caxitlan-70-480-50f0d7.webp"
+        },
+        {
+          "w": 640,
+          "avif": "caxitlan-70-640-25fc96.avif",
+          "webp": "caxitlan-70-640-6ab2d6.webp"
+        }
+      ],
+      "sequence": [
+        {
+          "w": 960,
+          "avif": "caxitlan-70-960-b481cc.avif",
+          "webp": "caxitlan-70-960-c1f820.webp"
+        },
+        {
+          "w": 1280,
+          "avif": "caxitlan-70-1280-8be24a.avif",
+          "webp": "caxitlan-70-1280-89623a.webp"
+        },
+        {
+          "w": 1512,
+          "avif": "caxitlan-70-1512-e9ee32.avif",
+          "webp": "caxitlan-70-1512-6c0759.webp"
+        }
+      ]
+    },
+    "files": [
+      "caxitlan-70-1280-89623a.webp",
+      "caxitlan-70-1280-8be24a.avif",
+      "caxitlan-70-1512-6c0759.webp",
+      "caxitlan-70-1512-e9ee32.avif",
+      "caxitlan-70-320-524a18.webp",
+      "caxitlan-70-320-63fa18.avif",
+      "caxitlan-70-480-0a0a88.avif",
+      "caxitlan-70-480-50f0d7.webp",
+      "caxitlan-70-640-25fc96.avif",
+      "caxitlan-70-640-6ab2d6.webp",
+      "caxitlan-70-960-b481cc.avif",
+      "caxitlan-70-960-c1f820.webp"
+    ]
+  },
+  "71": {
+    "ancho": 1210,
+    "alto": 1512,
+    "color": "#88867a",
+    "sizes": {
+      "grid": [
+        {
+          "w": 320,
+          "avif": "caxitlan-71-320-f4acfb.avif",
+          "webp": "caxitlan-71-320-88dece.webp"
+        },
+        {
+          "w": 480,
+          "avif": "caxitlan-71-480-018eb9.avif",
+          "webp": "caxitlan-71-480-f565db.webp"
+        },
+        {
+          "w": 640,
+          "avif": "caxitlan-71-640-187e6b.avif",
+          "webp": "caxitlan-71-640-562a51.webp"
+        }
+      ],
+      "sequence": [
+        {
+          "w": 960,
+          "avif": "caxitlan-71-960-7819dd.avif",
+          "webp": "caxitlan-71-960-eabf7a.webp"
+        },
+        {
+          "w": 1280,
+          "avif": "caxitlan-71-1280-437e70.avif",
+          "webp": "caxitlan-71-1280-80f85f.webp"
+        },
+        {
+          "w": 1512,
+          "avif": "caxitlan-71-1512-1d36f5.avif",
+          "webp": "caxitlan-71-1512-47a611.webp"
+        }
+      ]
+    },
+    "files": [
+      "caxitlan-71-1280-437e70.avif",
+      "caxitlan-71-1280-80f85f.webp",
+      "caxitlan-71-1512-1d36f5.avif",
+      "caxitlan-71-1512-47a611.webp",
+      "caxitlan-71-320-88dece.webp",
+      "caxitlan-71-320-f4acfb.avif",
+      "caxitlan-71-480-018eb9.avif",
+      "caxitlan-71-480-f565db.webp",
+      "caxitlan-71-640-187e6b.avif",
+      "caxitlan-71-640-562a51.webp",
+      "caxitlan-71-960-7819dd.avif",
+      "caxitlan-71-960-eabf7a.webp"
+    ]
+  },
+  "72": {
+    "ancho": 1512,
+    "alto": 1209,
+    "color": "#7b774e",
+    "sizes": {
+      "grid": [
+        {
+          "w": 320,
+          "avif": "caxitlan-72-320-fd6ad5.avif",
+          "webp": "caxitlan-72-320-a831ef.webp"
+        },
+        {
+          "w": 480,
+          "avif": "caxitlan-72-480-bc24b0.avif",
+          "webp": "caxitlan-72-480-3c9e19.webp"
+        },
+        {
+          "w": 640,
+          "avif": "caxitlan-72-640-c6bf9c.avif",
+          "webp": "caxitlan-72-640-449530.webp"
+        }
+      ],
+      "sequence": [
+        {
+          "w": 960,
+          "avif": "caxitlan-72-960-a263f9.avif",
+          "webp": "caxitlan-72-960-934c3c.webp"
+        },
+        {
+          "w": 1280,
+          "avif": "caxitlan-72-1280-61e669.avif",
+          "webp": "caxitlan-72-1280-c7fbf7.webp"
+        },
+        {
+          "w": 1512,
+          "avif": "caxitlan-72-1512-099948.avif",
+          "webp": "caxitlan-72-1512-8ea1d4.webp"
+        }
+      ]
+    },
+    "files": [
+      "caxitlan-72-1280-61e669.avif",
+      "caxitlan-72-1280-c7fbf7.webp",
+      "caxitlan-72-1512-099948.avif",
+      "caxitlan-72-1512-8ea1d4.webp",
+      "caxitlan-72-320-a831ef.webp",
+      "caxitlan-72-320-fd6ad5.avif",
+      "caxitlan-72-480-3c9e19.webp",
+      "caxitlan-72-480-bc24b0.avif",
+      "caxitlan-72-640-449530.webp",
+      "caxitlan-72-640-c6bf9c.avif",
+      "caxitlan-72-960-934c3c.webp",
+      "caxitlan-72-960-a263f9.avif"
+    ]
+  }
+}

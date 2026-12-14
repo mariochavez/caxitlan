@@ -1,9 +1,20 @@
 <!doctype html>
 <html lang="<%= site.locale %>">
   <%= render "head" %>
-  <body class="<%= page.data.body_class %>">
-    <main>
+  <body class="flex min-h-dvh flex-col bg-bg text-ink <%= resource.data.body_class %>">
+    <a class="skip-link" href="#contenido" data-turbo="false"><%= t "site.skip" %></a>
+    <%= render "notice" %>
+    <%= render "header" %>
+    <main id="contenido" class="flex-1" tabindex="-1">
       <%= yield %>
     </main>
+    <%= render "footer" %>
+    <button type="button" class="back-to-top" aria-label="<%= t "site.arriba" %>" title="<%= t "site.arriba" %>"
+            data-controller="back-to-top" data-back-to-top-target-value="contenido" data-back-to-top-state="hidden" inert
+            data-action="scroll@window->back-to-top#update:passive resize@window->back-to-top#update:passive back-to-top#up">
+      <svg aria-hidden="true" width="18" height="18" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="square">
+        <path d="M9 15V3.5M4 8.5l5-5 5 5"/>
+      </svg>
+    </button>
   </body>
 </html>

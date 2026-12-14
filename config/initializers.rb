@@ -29,6 +29,11 @@ Bridgetown.configure do |config|
   # timezone "America/Los_Angeles"
   timezone "America/Mexico_City"
 
+  # Spanish is the site; English mirrors it under /en/
+  available_locales [:es, :en]
+  default_locale :es
+  prefix_default_locale false
+
   # Add collection pagination features to your site. Documentation here:
   # https://www.bridgetownrb.com/docs/content/pagination
   #
@@ -78,12 +83,6 @@ Bridgetown.configure do |config|
   #
   # init :"bridgetown-routes"
   #
-
-  # SEO plugin
-  init :"bridgetown-seo-tag"
-
-  # Sitemap plugin
-  init :"bridgetown-sitemap"
 
   # We also recommend that if you're using Roda routes you include this plugin
   # so you can get a generated routes list in `.routes.json`. You can then run

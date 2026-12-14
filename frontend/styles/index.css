@@ -1,226 +1,430 @@
-@import "../fonts/fonts.css";
+@import "./fonts.css";
 
 @import "tailwindcss" source("../../src") source("../javascript/controllers/");
 @plugin "@tailwindcss/typography";
 
+/* Palette: "Blanco y negro". Swap these values to try Noche or Sal
+   (see the spec's color table); everything else reads from them. */
+:root {
+  --bg: #ffffff;
+  --band: #f4f4f4;
+  --slot: #eeeeee;
+  --rule: #e2e2e2;
+  --ink: #111111;
+  --quiet: #666666;
+  --soft: #555555;
+}
+
+@theme inline {
+  --color-bg: var(--bg);
+  --color-band: var(--band);
+  --color-slot: var(--slot);
+  --color-rule: var(--rule);
+  --color-ink: var(--ink);
+  --color-quiet: var(--quiet);
+  --color-soft: var(--soft);
+}
+
 @theme {
-  --font-sora: "Sora", var(--font-serif);
-  --font-manrope: "Manrope", var(--font-sans);
+  --font-serif: "Newsreader", "Newsreader Fallback", Georgia, serif;
+  --font-mono: "IBM Plex Mono", "IBM Plex Mono Fallback", ui-monospace, Menlo, monospace;
+
+  /* Type scale (spec: Typography). clamp() floors are the phone sizes. */
+  --text-display: clamp(64px, 12vw, 132px);
+  --text-display--line-height: 0.95;
+  --text-display--letter-spacing: -0.02em;
+  --text-h1: clamp(44px, 11vw, 80px);
+  --text-h1--line-height: 1;
+  --text-title: 44px;
+  --text-title--line-height: 1;
+  --text-feature: clamp(34px, 6vw, 64px);
+  --text-feature--line-height: 1;
+  --text-h2: 28px;
+  --text-h2--line-height: 1.2;
+  --text-menu: 28px;
+  --text-menu--line-height: 1.2;
+  --text-long: clamp(19px, 1.4vw + 12px, 21px);
+  --text-long--line-height: 1.6;
+  --text-body: clamp(17px, 0.6vw + 14px, 20px);
+  --text-body--line-height: 1.5;
+  --text-eyebrow: 12.5px;
+  --text-eyebrow--line-height: 1.6;
+  --text-eyebrow--letter-spacing: 0.06em;
+  --text-wordmark: 13px;
+  --text-wordmark--line-height: 1;
+  --text-wordmark--letter-spacing: 0.24em;
+  --text-nav: 13px;
+  --text-nav--line-height: 1;
+  --text-nav--letter-spacing: 0.04em;
+  --text-data: 12.5px;
+  --text-data--line-height: 1.65;
+  --text-action: 14px;
+  --text-action--line-height: 1;
+  --text-footer: clamp(11px, 0.3vw + 10px, 12px);
+  --text-footer--line-height: 1.7;
+
+  /* Layout */
+  --container-page: 1280px;
+  --container-reading: 760px;
+  --spacing-gutter: clamp(20px, 5vw, 40px);
+  --spacing-section: clamp(64px, 10vw, 104px);
+  --spacing-target: 44px;
+  --spacing-target-phone: 48px;
+
+  --ease-out-soft: cubic-bezier(0.2, 0.7, 0.2, 1);
 }
 
-body {
-  @apply font-sora;
+@layer base {
+  html {
+    background: var(--bg);
+    color: var(--ink);
+    -webkit-text-size-adjust: 100%;
+    text-rendering: optimizeLegibility;
+  }
+
+  body {
+    @apply font-serif text-body antialiased;
+    font-optical-sizing: auto;
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--ink);
+    outline-offset: 3px;
+  }
+
+  html.lightbox-open {
+    overflow: hidden;
+  }
+
+  ::selection {
+    background: var(--ink);
+    color: var(--bg);
+  }
 }
 
-/* Custom utility for hiding scrollbars */
-@utility scrollbar-hide {
-  scrollbar-width: none;
-  -ms-overflow-style: none;
-  
-  &::-webkit-scrollbar {
+@layer components {
+  /* Page frame: 1280 max, fluid side padding */
+  .frame {
+    @apply mx-auto w-full px-gutter;
+    max-width: calc(var(--container-page) + 2 * var(--spacing-gutter));
+  }
+
+  .eyebrow {
+    @apply font-mono text-eyebrow uppercase text-quiet;
+  }
+
+  .data {
+    @apply font-mono text-data;
+  }
+
+  /* "Ver la exposición →" style links: mono, underlined by a rule, 44px+ tall */
+  .action {
+    @apply inline-flex min-h-target-phone items-center gap-2 border-b border-ink font-mono text-action md:min-h-target;
+    transition: opacity 200ms var(--ease-out-soft);
+  }
+  .action:hover {
+    opacity: 0.6;
+  }
+
+  .link-rule {
+    @apply underline decoration-1 underline-offset-4;
+    text-decoration-color: color-mix(in srgb, currentColor 45%, transparent);
+    transition: text-decoration-color 200ms var(--ease-out-soft);
+  }
+  .link-rule:hover {
+    text-decoration-color: currentColor;
+  }
+
+  .skip-link {
+    @apply absolute left-gutter top-2 z-50 flex min-h-target-phone -translate-y-24 items-center bg-ink px-4 font-mono text-action text-bg;
+  }
+  .skip-link:focus {
+    @apply translate-y-0;
+  }
+
+  /* Floating back-to-top button (back-to-top controller) */
+  .back-to-top {
+    @apply fixed right-4 bottom-4 z-40 flex size-target-phone items-center justify-center bg-ink text-bg md:right-8 md:bottom-8 md:size-target;
+    transition:
+      opacity 240ms var(--ease-out-soft),
+      transform 240ms var(--ease-out-soft);
+  }
+  .back-to-top:hover {
+    @apply bg-soft;
+  }
+  .back-to-top[data-back-to-top-state="hidden"] {
+    @apply pointer-events-none translate-y-2 opacity-0;
+  }
+
+  /* Lightbox (lightbox controller): white like the page, ink square
+     controls; the page behind doesn't scroll while it is open. */
+  .lightbox-trigger {
+    cursor: zoom-in;
+  }
+  .lightbox {
+    @apply fixed inset-0 z-[100] flex items-center justify-center bg-bg;
+    padding: 64px clamp(56px, 7vw, 96px);
+  }
+  .lightbox[hidden] {
     display: none;
   }
-}
+  .lightbox-stage {
+    @apply m-0 flex size-full items-center justify-center;
+  }
+  .lightbox-stage img {
+    @apply h-auto max-h-full w-auto max-w-full object-contain;
+  }
+  .lightbox-counter {
+    @apply absolute top-5 m-0 font-mono text-data tabular-nums text-quiet;
+    left: clamp(20px, 5vw, 40px);
+    line-height: 44px;
+  }
+  .lightbox-close,
+  .lightbox-prev,
+  .lightbox-next {
+    @apply absolute grid size-target place-items-center border border-ink bg-bg font-mono text-ink;
+    font-size: 18px;
+    line-height: 1;
+    cursor: pointer;
+  }
+  .lightbox-close {
+    @apply top-5;
+    right: clamp(20px, 5vw, 40px);
+  }
+  .lightbox-prev,
+  .lightbox-next {
+    top: 50%;
+    translate: 0 -50%;
+  }
+  .lightbox-prev {
+    left: clamp(6px, 2vw, 24px);
+  }
+  .lightbox-next {
+    right: clamp(6px, 2vw, 24px);
+  }
+  .lightbox-close:hover,
+  .lightbox-prev:hover,
+  .lightbox-next:hover {
+    @apply bg-ink text-bg;
+  }
+  /* Phones: the photo takes the width; the arrows sit at the bottom corners. */
+  @media (max-width: 640px) {
+    .lightbox {
+      padding: 72px 12px 76px;
+    }
+    .lightbox-prev,
+    .lightbox-next {
+      top: auto;
+      bottom: 16px;
+      translate: none;
+    }
+    .lightbox-prev {
+      left: 20px;
+    }
+    .lightbox-next {
+      right: 20px;
+    }
+  }
 
-/* Viewport container - minimal styles that can't be inline */
-.viewport-container {
-  -webkit-overflow-scrolling: touch;
-  overscroll-behavior: contain;
-}
-
-/* Viewport canvas - prevent drag */
-.viewport-canvas {
-  -webkit-user-drag: none;
-  user-drag: none;
-}
-
-/* Image protection styles */
-.no-drag {
-  -webkit-user-select: none;
-  -webkit-user-drag: none;
-  user-select: none;
-  user-drag: none;
-}
-
-/* Turbo progress bar z-index */
-.turbo-progress-bar {
-  z-index: 60;
-}
-
-/* Loading shimmer animation */
-.loading-shimmer {
-  @apply hidden;
-}
-
-.loading .loading-shimmer {
-  @apply block;
-  background: linear-gradient(
-    90deg,
-    transparent,
-    rgba(255, 255, 255, 0.4),
-    transparent
-  );
-  animation: shimmer 1.5s infinite;
-}
-
-/* Wave animation for overlay text */
-.wave-text span {
-  @apply inline-block;
-  animation: wave 2s ease-in-out infinite;
-}
-
-/* Keyframe animations */
-@keyframes shimmer {
-  0% { transform: translateX(-100%); }
-  100% { transform: translateX(100%); }
-}
-
-@keyframes wave {
-  0%, 100% { transform: translateY(0); }
-  50% { transform: translateY(-30px); }
-}
-
-/* Performance optimizations */
-@media (prefers-reduced-motion: no-preference) {
-  .viewport-container * {
-    will-change: transform;
+  /* Image box: shows the photo's dominant color until the file arrives */
+  .photo-box {
+    @apply block overflow-hidden bg-slot;
+  }
+  .photo-box img {
+    @apply block h-auto w-full;
   }
 }
 
-/* Reduced motion support */
+/* --- Motion ------------------------------------------------------------- */
+
+/* Turbo view transitions: header and notice line stay put, content fades in
+   with a slight rise. */
+.site-header {
+  view-transition-name: site-header;
+}
+.notice-line {
+  view-transition-name: notice-line;
+}
+
+::view-transition-old(root) {
+  animation: 220ms var(--ease-out-soft) both vt-fade-out;
+}
+::view-transition-new(root) {
+  animation: 460ms var(--ease-out-soft) 60ms both vt-rise-in;
+}
+::view-transition-group(foto) {
+  animation-duration: 560ms;
+  animation-timing-function: var(--ease-out-soft);
+}
+
+@keyframes vt-fade-out {
+  to { opacity: 0; transform: translateY(-6px); }
+}
+@keyframes vt-rise-in {
+  from { opacity: 0; transform: translateY(18px); }
+}
+
+/* reveal controller: items start hidden only once JS has connected */
+[data-reveal-state="hidden"] {
+  opacity: 0;
+  transform: translateY(8px);
+}
+[data-reveal-state="shown"] {
+  opacity: 1;
+  transform: none;
+  transition:
+    opacity 400ms var(--ease-out-soft) var(--reveal-delay, 0ms),
+    transform 400ms var(--ease-out-soft) var(--reveal-delay, 0ms);
+}
+
+/* image-fade controller */
+[data-image-fade-state-value="loading"] {
+  opacity: 0;
+}
+[data-image-fade-state-value="loaded"] {
+  opacity: 1;
+  transition: opacity 400ms var(--ease-out-soft);
+}
+
 @media (prefers-reduced-motion: reduce) {
-  .viewport-container {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
     scroll-behavior: auto !important;
   }
-  
-  .viewport-box,
-  .lazy-image img {
-    transition: none !important;
-  }
-  
-  .wave-text span {
+  ::view-transition-group(*),
+  ::view-transition-old(*),
+  ::view-transition-new(*) {
     animation: none !important;
   }
-}
-
-/* High DPI optimizations */
-@media (-webkit-min-device-pixel-ratio: 2), (min-resolution: 192dpi) {
-  .lazy-image img {
-    image-rendering: -webkit-optimize-contrast;
-    image-rendering: crisp-edges;
+  [data-reveal-state="hidden"] {
+    opacity: 1;
+    transform: none;
   }
 }
 
-/* Mobile improvements for exploration pages */
-@media (max-width: 640px) {
-  /* Make the container taller on mobile to better use screen space */
-  [data-controller*="scroll-highlight"] .h-full.md\:h-4\/5 {
-    height: 75vh !important;
+.turbo-progress-bar {
+  height: 2px;
+  background-color: var(--ink);
+}
+
+/* --- Photo grid (home) -------------------------------------------------- */
+/* Each photo at its own proportion, bottom-aligned, no crops or captions. */
+.photo-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 12px 8px;
+  align-items: end;
+}
+@media (min-width: 768px) {
+  .photo-grid {
+    grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+    gap: 32px 24px;
   }
-  
-  /* Adjust gaps for mobile */
-  [data-controller*="scroll-highlight"] .flex.gap-4 {
-    gap: 0.5rem;
-    align-items: center !important; /* Keep horizontal centering */
+}
+/* Phones show the first photos; "Ver las 72" (#fotografias) opens the rest
+   without JavaScript. */
+@media (max-width: 767.98px) {
+  .photo-grid-extra { display: none; }
+  #fotografias:target .photo-grid-extra { display: list-item; }
+  #fotografias:target .photo-grid-more { display: none; }
+}
+.photo-grid a {
+  transition: opacity 200ms var(--ease-out-soft);
+}
+.photo-grid a:hover {
+  opacity: 0.85;
+}
+
+/* --- Sequence: one photo per screen ------------------------------------ */
+/* Each photo as large as the window allows, inside 24–40px of margin with
+   room for the caption line, up to 1600px wide; vertical photos are limited
+   by height. Off-screen figures skip layout (content-visibility). */
+.sequence-figure {
+  --edge: clamp(24px, 3vw, 40px);
+  --caption: 2.5rem;
+  display: grid;
+  place-items: center;
+  min-height: 100svh;
+  padding-block: var(--edge);
+  scroll-margin-top: 0;
+  content-visibility: auto;
+  contain-intrinsic-size: auto 100svh; /* every figure is one screen tall */
+}
+.sequence-photo {
+  width: min(100%, 1600px, calc((100svh - 2 * var(--edge) - var(--caption)) * var(--ratio)));
+}
+
+/* --- Split sections: heading left, reading column right ----------------- */
+@layer components {
+  .split {
+    display: grid;
+    gap: 1.5rem;
   }
-  
-  /* Make images larger on mobile */
-  [data-scroll-highlight-target="item"] {
-    min-width: 85vw;
-    max-width: 85vw;
+  @media (min-width: 768px) {
+    .split {
+      grid-template-columns: minmax(0, 1fr) minmax(0, 760px);
+      gap: 3rem;
+    }
   }
-  
-  /* For portrait images, ensure they use available height */
-  [data-scroll-highlight-target="item"] .aspect-\[4\/5\] {
-    max-height: 70vh; /* Increased from 55vh */
-    height: 70vh;
+
+  .prose-reading {
+    @apply text-long;
   }
-  
-  /* For landscape images, let them size naturally */
-  [data-scroll-highlight-target="item"] .aspect-\[5\/4\] {
-    height: auto;
-    max-height: 70vh;
+  .prose-reading > * + *,
+  .prose-body > * + * {
+    margin-top: 1em;
   }
-  
-  /* Remove side spacers on mobile */
-  [data-controller*="scroll-highlight"] .w-\[calc\(50\%-2rem\)\] {
-    width: 1rem;
+  .prose-body {
+    @apply text-body;
+    line-height: 1.6;
   }
-  
-  /* Hide project title on very small screens */
-  .exploration .absolute.top-4 {
-    display: none;
+}
+
+/* --- Exhibition: visits ------------------------------------------------- */
+/* One large photo with two stacked beside it, then a row of three. */
+.visit-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 2rem 1.5rem;
+}
+.visit-lead {
+  grid-column: 1 / -1;
+}
+.visit-lead > div {
+  aspect-ratio: 4 / 3 !important;
+}
+@media (min-width: 768px) {
+  .visit-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
   }
-  
-  /* Remove shadow on mobile for cleaner look */
-  [data-scroll-highlight-target="item"] {
-    box-shadow: none !important;
-  }
-  
-  /* Ensure landscape images show complete without cropping */
-  [data-scroll-highlight-target="item"] img {
-    object-fit: contain !important;
-  }
-  
-  /* For mobile, adjust the container background */
-  [data-scroll-highlight-target="item"] [data-controller="lazy-image"] {
-    background-color: white !important;
-  }
-  
-  /* Ensure the image placeholder is subtle */
-  [data-scroll-highlight-target="item"] [data-lazy-image-target="placeholder"] svg {
-    opacity: 0.3;
-  }
-  
-  /* Adjust aspect ratio containers for better mobile viewing */
-  [data-scroll-highlight-target="item"] .aspect-\[5\/4\] {
-    aspect-ratio: unset;
-    height: 100%;
+  .visit-lead {
+    grid-column: span 2;
+    grid-row: span 2;
     display: flex;
-    align-items: center;
-    justify-content: center;
+    flex-direction: column;
   }
-  
-  /* Ensure portrait images also fit well */
-  [data-scroll-highlight-target="item"] .aspect-\[4\/5\] {
-    max-height: 55vh;
+  .visit-lead > div {
+    aspect-ratio: auto !important;
+    flex: 1;
   }
 }
 
-/* Improve scroll snap on mobile */
-@media (max-width: 640px) {
-  [data-scroll-highlight-target="scrollContainer"] {
-    scroll-snap-type: x mandatory;
-    -webkit-overflow-scrolling: touch;
+/* --- Press kit (unlinked page) ------------------------------------------ */
+@layer components {
+  .kit {
+    @apply text-body;
+    line-height: 1.6;
   }
-  
-  [data-scroll-highlight-target="item"] {
-    scroll-snap-align: center;
-    scroll-snap-stop: always;
-  }
-}
-
-/* Add mobile-specific navigation hint */
-@media (max-width: 640px) {
-  .exploration::before {
-    content: "Desliza para navegar";
-    position: fixed;
-    bottom: 2rem;
-    left: 50%;
-    transform: translateX(-50%);
-    background: rgba(255, 255, 255, 0.9);
-    padding: 0.5rem 1rem;
-    border-radius: 2rem;
-    font-size: 0.75rem;
-    color: #374151;
-    z-index: 10;
-    animation: fadeInOut 5s ease-in-out;
-  }
-}
-
-@keyframes fadeInOut {
-  0% { opacity: 0; }
-  20% { opacity: 1; }
-  80% { opacity: 1; }
-  100% { opacity: 0; }
+  .kit h1 { @apply mb-8 text-h2 font-light; }
+  .kit h2 { @apply mb-4 mt-12 font-mono text-eyebrow uppercase text-quiet; }
+  .kit h3 { @apply mb-3 mt-8 text-h2; }
+  .kit p, .kit ul { @apply mb-4; }
+  .kit ul { @apply list-disc pl-5; }
+  .kit li + li { @apply mt-2; }
+  .kit hr { @apply my-10 border-rule; }
+  .kit a { @apply underline decoration-1 underline-offset-4 break-words; }
+  .kit img { @apply my-4 h-auto w-full; }
+  .kit strong { font-weight: 400; @apply text-ink; }
 }

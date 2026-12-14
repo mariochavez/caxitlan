@@ -1,0 +1,51 @@
+<%
+  fotos = fotografias
+  total = fotos.size
+  estado = exposicion_estado
+  secuencia_url = t("nav.secuencia.url")
+  texto_url = t("nav.texto.url")
+  phone_limit = 15
+%>
+<section class="frame grid gap-8 pb-section pt-6 md:grid-cols-[minmax(0,1fr)_minmax(0,27rem)] md:items-start md:gap-16 md:pt-10"
+         data-controller="reveal">
+  <div data-reveal-target="item">
+    <h1 class="text-display font-light"><%= t "site.wordmark" %></h1>
+    <p class="eyebrow mt-8"><%= t "home.eyebrow", count: total %></p>
+  </div>
+  <div class="flex flex-col gap-6 md:pt-4" data-reveal-target="item">
+    <p class="text-body leading-[1.55]"><%= t "home.lede" %></p>
+    <p class="flex flex-wrap gap-x-7 gap-y-2 max-md:hidden">
+      <a href="<%= secuencia_url %>" class="action"><%= t "home.secuencia" %> →</a>
+      <a href="<%= texto_url %>" class="action"><%= t "home.texto" %> →</a>
+    </p>
+    <%# Closed: always shown. Open: rendered hidden, for the browser to reveal
+        if the show closes before the next build. %>
+    <p <% unless estado == :cerrada %>hidden data-controller="exhibition-state" data-exhibition-state-end-value="<%= exposicion_fin.iso8601 %>" data-exhibition-state-target="closed"<% end %>>
+      <a href="<%= t "nav.exposicion.url" %>" class="action"><%= t "exposicion.expuesto", festival: exposicion.dig("festival", "nombre") %> →</a>
+    </p>
+  </div>
+</section>
+
+<% unless estado == :cerrada %>
+  <%= render "exposicion_bloque" %>
+<% end %>
+
+<section id="fotografias" class="frame scroll-mt-6 pt-section" aria-label="<%= t "home.grid_label" %>">
+  <ol class="photo-grid" data-controller="reveal">
+    <% fotos.each_with_index do |foto, index| %>
+      <li class="<%= "photo-grid-extra" if index >= phone_limit %>" data-reveal-target="item">
+        <a href="<%= secuencia_url %>#<%= foto["id"] %>" class="block" data-foto="<%= foto["id"] %>"
+           data-action="click->photo-transition#name" data-controller="photo-transition">
+          <%= render Picture.new(foto:, perfil: :grid, posicion: index,
+                sizes: "(min-width: 1280px) 160px, (min-width: 768px) 22vw, 33vw") %>
+        </a>
+      </li>
+    <% end %>
+  </ol>
+
+  <nav class="mt-10 border-t border-rule font-mono text-action md:hidden">
+    <a href="#fotografias" data-turbo="false" class="photo-grid-more flex min-h-target-phone items-center justify-between border-b border-rule"><%= t "home.todas", count: total %> <span aria-hidden="true">→</span></a>
+    <a href="<%= secuencia_url %>" class="flex min-h-target-phone items-center justify-between border-b border-rule"><%= t "home.secuencia" %> <span aria-hidden="true">→</span></a>
+    <a href="<%= texto_url %>" class="flex min-h-target-phone items-center justify-between border-b border-rule"><%= t "home.texto" %> <span aria-hidden="true">→</span></a>
+  </nav>
+</section>

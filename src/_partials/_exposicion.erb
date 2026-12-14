@@ -1,0 +1,131 @@
+<%
+  e = exposicion
+  estado = exposicion_estado
+  locale = site.locale.to_s
+  festival = e.dig("festival", "nombre")
+  sede = e["sede"]
+  vistas = e["vistas_sala"]
+  visitas = e["visitas"]
+  texto_sala = localized(e, "texto_sala")
+  total = fotografias.size
+%>
+<article>
+  <header class="frame pt-10 md:pt-16" data-controller="reveal">
+    <div data-reveal-target="item">
+      <p class="eyebrow">
+        <%= t("sala.eyebrow", festival:, edicion: localized(e["festival"], "edicion")).sub("Caxitlán", %(<a href="#{t "home_url"}" class="link-rule">Caxitlán</a>)).html_safe %>
+      </p>
+      <h1 class="mt-4 max-w-[12ch] text-h1 font-light" lang="es"><%= e["titulo"] %></h1>
+      <% if locale == "en" %>
+        <p class="mt-4 text-body italic text-soft"><%= e["titulo_glosa_en"] %></p>
+      <% end %>
+    </div>
+
+    <dl class="data mt-10 grid gap-x-12 gap-y-4 border-t border-rule pt-6 sm:grid-cols-2 lg:flex lg:flex-wrap" data-reveal-target="item">
+      <div>
+        <dt class="text-quiet"><%= t "exposicion.curaduria" %></dt>
+        <dd><%= e["curaduria"] %></dd>
+      </div>
+      <div>
+        <dt class="text-quiet"><%= t "exposicion.fechas" %></dt>
+        <dd><%= estado == :cerrada ? t("sala.expuesto_del", fechas: exposicion_fechas) : exposicion_fechas %></dd>
+      </div>
+      <div>
+        <dt class="text-quiet"><%= t "exposicion.sede" %></dt>
+        <dd><%= sede["nombre"] %>, <%= sede["institucion"] %></dd>
+      </div>
+      <% unless estado == :cerrada %>
+        <div data-controller="exhibition-state" data-exhibition-state-end-value="<%= exposicion_fin.iso8601 %>" data-exhibition-state-target="open">
+          <dt class="text-quiet"><%= t "exposicion.horario" %></dt>
+          <dd><%= localized(e, "horario_corto") %> · <%= localized(e, "entrada_larga") %></dd>
+        </div>
+      <% end %>
+    </dl>
+  </header>
+
+  <section class="frame pt-12" aria-labelledby="la-sala" data-controller="reveal">
+    <h2 id="la-sala" class="eyebrow font-medium text-soft"><%= t "sala.la_sala" %></h2>
+    <figure class="mt-6" data-reveal-target="item">
+      <%= render "vista_sala", vista: vistas.first, aspect: "16 / 7", etiqueta: localized(vistas.first, "etiqueta") %>
+      <figcaption class="data mt-2 text-quiet"><%= localized(vistas.first, "etiqueta") %></figcaption>
+    </figure>
+    <div class="mt-8 grid grid-cols-2 gap-x-6 gap-y-8 lg:grid-cols-4">
+      <% vistas.drop(1).each do |vista| %>
+        <figure data-reveal-target="item">
+          <%= render "vista_sala", vista:, aspect: "4 / 3", etiqueta: localized(vista, "etiqueta") %>
+          <figcaption class="data mt-2 text-quiet"><%= localized(vista, "etiqueta") %></figcaption>
+        </figure>
+      <% end %>
+    </div>
+  </section>
+
+  <section class="mt-section border-t border-rule" aria-labelledby="texto-sala">
+    <div class="split frame py-section" data-controller="reveal">
+      <h2 id="texto-sala" class="text-h2" data-reveal-target="item"><%= t "sala.texto_de_sala" %></h2>
+      <div data-reveal-target="item">
+        <div class="prose-reading">
+          <% texto_sala.each do |parrafo| %><p><%= parrafo %></p><% end %>
+        </div>
+        <p class="data mt-6 text-quiet"><%= t "sala.firma", curaduria: e["curaduria"] %></p>
+        <p class="mt-8"><a href="<%= t "nav.secuencia.url" %>" class="action"><%= t "sala.ver_proyecto", count: total %> →</a></p>
+      </div>
+    </div>
+  </section>
+
+  <section class="border-t border-rule" aria-labelledby="visitas">
+    <div class="frame py-section" data-controller="reveal">
+      <div class="split items-baseline" data-reveal-target="item">
+        <h2 id="visitas" class="text-h2"><%= t "sala.visitas" %></h2>
+        <p class="text-body text-soft"><%= localized(e, "visitas_intro") %></p>
+      </div>
+      <div class="visit-grid mt-10">
+        <% visitas.each_with_index do |visita, index| %>
+          <figure class="<%= "visit-lead" if index.zero? %>" data-reveal-target="item">
+            <%= render "vista_sala", vista: visita, aspect: index.zero? ? "auto" : "4 / 3", etiqueta: t("sala.visitantes") %>
+            <figcaption class="data mt-2 text-quiet"><%= visita["actividad"] %></figcaption>
+          </figure>
+        <% end %>
+      </div>
+    </div>
+  </section>
+
+  <section class="border-t border-rule" aria-labelledby="programa">
+    <div class="split frame py-section" data-controller="reveal">
+      <h2 id="programa" class="text-h2" data-reveal-target="item"><%= t "sala.programa", festival: e.dig("festival", "nombre") %></h2>
+      <ol class="border-t border-rule" data-reveal-target="item">
+        <% e["programa"].each do |item| %>
+          <%
+            titulo = locale == "en" ? (item["titulo_en"].to_s.empty? ? t("sala.pendiente_en") : item["titulo_en"]) : item["titulo"]
+            hasta = item["hasta"]
+          %>
+          <li class="grid gap-1 border-b border-rule py-4 md:grid-cols-[10rem_1fr] md:gap-4">
+            <time class="font-mono text-eyebrow uppercase" datetime="<%= item["fecha"] %>"><%= fecha_corta(item["fecha"], hasta) %></time>
+            <p class="text-body leading-snug"><%= titulo %> · <%= item["lugar"] %></p>
+          </li>
+        <% end %>
+      </ol>
+    </div>
+  </section>
+
+  <section class="border-t border-rule" aria-labelledby="prensa">
+    <div class="split frame py-section" data-controller="reveal">
+      <h2 id="prensa" class="text-h2" data-reveal-target="item"><%= t "sala.prensa" %></h2>
+      <div data-reveal-target="item">
+        <ul class="flex flex-col gap-3">
+          <% e["prensa"].each do |nota| %>
+            <li class="text-body">
+              <% if nota["url"].to_s.empty? %>
+                <span><%= nota["titulo"] %></span>
+              <% else %>
+                <a href="<%= nota["url"] %>" class="link-rule" data-turbo="false" rel="noopener"><%= nota["titulo"] %></a>
+              <% end %>
+              <span class="font-mono text-data text-quiet"> · <%= nota["medio"] %></span>
+            </li>
+          <% end %>
+        </ul>
+        <p class="data mt-10 text-soft"><%= e["creditos"].join(" · ") %></p>
+        <p class="data text-soft"><%= t "sala.con_apoyo", nombres: [e["apoyos"][0..-2].join(", "), e["apoyos"].last].join(locale == "es" ? " y " : " and ") %></p>
+      </div>
+    </div>
+  </section>
+</article>

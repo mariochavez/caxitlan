@@ -1,0 +1,58 @@
+{
+  "home": {
+    "es": {
+      "src": "home-es-050801.jpg",
+      "width": 1200,
+      "height": 630,
+      "foto": "01"
+    },
+    "en": {
+      "src": "home-en-ad7eae.jpg",
+      "width": 1200,
+      "height": 630,
+      "foto": "01"
+    }
+  },
+  "secuencia": {
+    "es": {
+      "src": "secuencia-es-ab9354.jpg",
+      "width": 1200,
+      "height": 630,
+      "foto": "01"
+    },
+    "en": {
+      "src": "secuencia-en-9729d7.jpg",
+      "width": 1200,
+      "height": 630,
+      "foto": "01"
+    }
+  },
+  "texto": {
+    "es": {
+      "src": "texto-es-5f2176.jpg",
+      "width": 1200,
+      "height": 630,
+      "foto": "67"
+    },
+    "en": {
+      "src": "texto-en-95d879.jpg",
+      "width": 1200,
+      "height": 630,
+      "foto": "67"
+    }
+  },
+  "exposicion": {
+    "es": {
+      "src": "exposicion-es-2af830.jpg",
+      "width": 1200,
+      "height": 630,
+      "foto": "01"
+    },
+    "en": {
+      "src": "exposicion-en-d644cf.jpg",
+      "width": 1200,
+      "height": 630,
+      "foto": "01"
+    }
+  }
+}

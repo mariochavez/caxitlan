@@ -1,0 +1,122 @@
+es:
+  site:
+    skip: Saltar al contenido
+    arriba: Volver arriba
+    wordmark: Caxitlán
+    menu: Menú
+    close: Cerrar
+    nav_label: Principal
+    language_label: Idioma
+  nav:
+    fotografias: { label: Fotografías, url: "/#fotografias" }
+    secuencia: { label: Secuencia, url: /secuencia/ }
+    texto: { label: Texto, url: /sobre-el-proyecto/ }
+    exposicion: { label: Exposición, url: /exposicion/aquello-que-permanece-en-la-tierra/ }
+  home_url: /
+  footer:
+    apoyo: Proyecto apoyado por el Sistema de Apoyos a la Creación y Proyectos Culturales (PECDA 2024)
+  home:
+    eyebrow: "Colima · 2023 — 2025 · %{count} fotografías"
+    lede: "Más que buscar respuestas, Caxitlán es una meditación visual sobre el complejo tejido que nos conforma."
+    secuencia: Ver en secuencia
+    texto: Leer el texto
+    todas: "Ver las %{count}"
+    grid_label: Fotografías del proyecto
+  exposicion:
+    eyebrow_en_sala: "En sala · %{festival}"
+    eyebrow_proxima: "Próximamente en sala · %{festival}"
+    ver: Ver la exposición
+    expuesto: "Expuesto en %{festival}"
+    vista_de_sala: Vista de sala
+    fechas: Fechas
+    horario: Horario
+    direccion: Dirección
+    entrada: Entrada
+    curaduria: Curaduría
+    sede: Sede
+  notice:
+    en_sala: "En sala: «%{titulo}», una selección de Caxitlán · %{sede} · %{festival}"
+    en_sala_corto: "En sala hasta %{mes}: «%{titulo}» · %{sede} · %{festival}"
+    hasta: "Hasta %{mes}"
+    proxima: "Próximamente en sala: «%{titulo}», una selección de Caxitlán · %{sede} · %{festival}"
+    desde: "Desde el %{fecha}"
+  secuencia:
+    titulo: "Caxitlán · %{count} fotografías"
+    desliza: Desliza hacia abajo
+    teclas: "↓ ↑ o J K para avanzar"
+  texto:
+    eyebrow: Sobre el proyecto
+    ficha: Ficha
+    autor: Autor
+    periodo: Periodo
+    fotografias: Fotografías
+    fotografias_valor: "%{count} en este sitio"
+    territorio: Territorio
+    territorio_valor: "La ruta de la conquista de 1523: costa del Pacífico y valle de Colima"
+    tecnica: Técnica
+    tecnica_valor: "Retrato ambiental, paisaje y vida cotidiana. Fotografía digital."
+    exposicion: Exposición
+    exposicion_valor: "«%{titulo}», %{sede}, Colima, 2026. Curaduría de %{curaduria}. %{festival}."
+    seleccion: Selección
+    seleccion_valor: "Premio Nacional de Fotografía Javier Ramírez Limón, Museo de las Artes, Hermosillo, 2024"
+    apoyo: Apoyo
+    apoyo_valor: "Sistema de Apoyos a la Creación y Proyectos Culturales (PECDA 2024)"
+  sala:
+    eyebrow: "Caxitlán en %{festival} · %{edicion}"
+    la_sala: La sala
+    texto_de_sala: Texto de sala
+    firma: "— %{curaduria}, curaduría"
+    ver_proyecto: "Ver el proyecto completo, %{count} fotografías"
+    visitas: Visitas
+    visitantes: Visitantes en sala
+    programa: "Programa Nacional de Actividades %{festival}"
+    prensa: Prensa
+    con_apoyo: "Con el apoyo de %{nombres}"
+    expuesto_del: "Expuesto del %{fechas}"
+    pendiente_en: ""
+  seo:
+    home:
+      title: "Caxitlán · Fotografías de Colima · Mario Alberto Chávez Cárdenas"
+      description: "Más que buscar respuestas, Caxitlán es una meditación visual sobre Colima: %{count} fotografías de Mario Alberto Chávez Cárdenas, de 2023 a 2025."
+    secuencia:
+      title: "Secuencia · Caxitlán"
+      description: "Las %{count} fotografías de Caxitlán, una por pantalla: retrato, paisaje y vida cotidiana en Colima, de 2023 a 2025."
+    texto:
+      title: "Sobre el proyecto · Caxitlán"
+      description: "Caxitlán nace de una toma de conciencia: a 500 años de la conquista, Mario Alberto Chávez Cárdenas fotografía Colima entre historia, memoria e identidad."
+    exposicion:
+      title: "Aquello que permanece en la tierra · Exposición en Colima"
+      description: "Fotografías de Caxitlán en la %{sede}, Colima, %{fechas}. %{festival}, con curaduría de %{curaduria}."
+      title_en_sala: "En sala: Aquello que permanece en la tierra · Pinacoteca Universitaria, Colima"
+    kit:
+      title: "Kit de prensa · Caxitlán"
+      description: "Kit de prensa de Caxitlán: nota de prensa, datos del proyecto, semblanza e imágenes de Mario Alberto Chávez Cárdenas."
+    error404:
+      title: "Página no encontrada · Caxitlán"
+    error500:
+      title: "Error del servidor · Caxitlán"
+    default:
+      title: "Caxitlán"
+    tarjeta_alt: "Caxitlán, de Mario Alberto Chávez Cárdenas: una fotografía de Colima junto al título"
+    imagen_alt: "Caxitlán: fotografía de Mario Alberto Chávez Cárdenas en Colima"
+    foto_caption: "Caxitlán, fotografía %{numero} de %{total}"
+    genero: "Fotografía documental"
+  # Texto de las tarjetas para compartir (bin/bridgetown tarjetas:build)
+  tarjetas:
+    firma: Mario Alberto Chávez Cárdenas
+    sitio: caxitlan.org
+    home:
+      eyebrow: "Colima · 2023 — 2025 · %{count} fotografías"
+      titulo: Caxitlán
+      texto: "Más que buscar respuestas, Caxitlán es una meditación visual sobre el complejo tejido que nos conforma."
+    secuencia:
+      eyebrow: "Secuencia · %{count} fotografías"
+      titulo: Caxitlán
+      texto: "Una fotografía por pantalla: retrato, paisaje y vida cotidiana en Colima, de 2023 a 2025."
+    texto:
+      eyebrow: Sobre el proyecto
+      titulo: Caxitlán
+      texto: "Caxitlán nace de una toma de conciencia personal."
+    exposicion:
+      eyebrow: "%{festival} · Exposición"
+      lugar: "%{sede}, Colima"

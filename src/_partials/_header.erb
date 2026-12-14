@@ -1,0 +1,50 @@
+<%
+  sections = %w[fotografias secuencia texto exposicion]
+  current = resource.data.section
+  other_locale = site.locale.to_s == "es" ? "en" : "es"
+  counterpart = resource.data.translation || (other_locale == "en" ? "/en/" : "/")
+%>
+<header class="site-header relative" data-controller="menu" data-menu-closed-class="max-md:hidden"
+        data-action="keydown.esc@document->menu#close turbo:visit@document->menu#close turbo:before-cache@document->menu#close">
+  <div class="frame flex items-center justify-between py-6 md:py-8">
+    <a href="<%= t "home_url" %>" class="flex min-h-target-phone items-center font-mono text-wordmark font-medium uppercase md:min-h-target">
+      <%= t "site.wordmark" %>
+    </a>
+
+    <button type="button" class="flex min-h-target-phone items-center font-mono text-nav md:hidden"
+            aria-expanded="false" aria-controls="menu-principal"
+            data-menu-target="button" data-action="menu#toggle">
+      <%= t "site.menu" %>
+    </button>
+
+    <nav id="menu-principal" aria-label="<%= t "site.nav_label" %>" data-menu-target="panel"
+         class="max-md:hidden max-md:absolute max-md:inset-x-0 max-md:top-full max-md:z-40 max-md:border-b max-md:border-rule max-md:bg-bg">
+      <ul class="frame flex flex-col pb-6 md:flex-row md:items-center md:gap-8 md:p-0">
+        <% sections.each do |section| %>
+          <li>
+            <a href="<%= t "nav.#{section}.url" %>"
+               class="flex min-h-target-phone items-center font-serif text-menu font-light md:min-h-target md:font-mono md:text-nav md:font-normal"
+               <% if current == section %>aria-current="page"<% end %>>
+              <span class="<%= current == section ? "underline decoration-1 underline-offset-[7px]" : "decoration-1 underline-offset-[7px] hover:underline hover:decoration-rule" %>">
+                <%= t "nav.#{section}.label" %>
+              </span>
+            </a>
+          </li>
+        <% end %>
+        <li class="max-md:mt-4 md:ml-0">
+          <p class="flex min-h-target-phone items-center gap-2 font-mono text-nav md:min-h-target" aria-label="<%= t "site.language_label" %>">
+            <% if site.locale.to_s == "es" %>
+              <span aria-current="true">ES</span>
+              <span class="text-quiet" aria-hidden="true">/</span>
+              <a href="<%= counterpart %>" hreflang="en" lang="en" class="relative text-quiet hover:text-ink after:absolute after:-inset-x-4 after:-inset-y-[18px] after:content-['']">EN</a>
+            <% else %>
+              <a href="<%= counterpart %>" hreflang="es" lang="es" class="relative text-quiet hover:text-ink after:absolute after:-inset-x-4 after:-inset-y-[18px] after:content-['']">ES</a>
+              <span class="text-quiet" aria-hidden="true">/</span>
+              <span aria-current="true">EN</span>
+            <% end %>
+          </p>
+        </li>
+      </ul>
+    </nav>
+  </div>
+</header>

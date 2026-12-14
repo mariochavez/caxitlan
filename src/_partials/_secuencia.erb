@@ -1,0 +1,31 @@
+<%
+  fotos = fotografias
+  total = fotos.size
+%>
+<section class="frame" data-controller="sequence lightbox" aria-labelledby="secuencia-titulo"
+         data-lightbox-selector-value="figure img"
+         data-action="keydown@window->sequence#navigate click->lightbox#openFrom keydown->lightbox#openFromKey">
+  <header class="flex items-baseline justify-between gap-6 pb-4 pt-6 font-mono text-data text-quiet md:pt-10">
+    <h1 id="secuencia-titulo"><%= t "secuencia.titulo", count: total %></h1>
+    <p class="max-md:hidden"><%= t "secuencia.desliza" %></p>
+  </header>
+
+  <div>
+    <% fotos.each_with_index do |foto, index| %>
+      <%
+        ratio = foto["ancho"].to_f / foto["alto"]
+        vertical = ratio < 1
+        sizes = vertical ? "calc((100vh - 160px) * #{ratio.round(3)})" : "min(100vw - 80px, 1600px)"
+      %>
+      <figure id="<%= foto["id"] %>" class="sequence-figure" style="--ratio: <%= ratio.round(4) %>"
+              data-sequence-target="figure">
+        <div class="sequence-photo">
+          <%= render Picture.new(foto:, perfil: :sequence, posicion: index, sizes:) %>
+          <figcaption class="mt-3 text-right font-mono text-data tabular-nums text-quiet">
+            <%= foto["id"] %> / <%= total %>
+          </figcaption>
+        </div>
+      </figure>
+    <% end %>
+  </div>
+</section>

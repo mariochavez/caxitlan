@@ -24,13 +24,6 @@ node_modules
 # Mac files
 .DS_Store
 
-# Yarn
-yarn-error.log
-yarn-debug.log*
-.pnp/
-.pnp.js
-# Yarn Integrity file
-.yarn-integrity
 
 # Ignore all tempfiles.
 /tmp/*
@@ -42,3 +35,6 @@ yarn-debug.log*
 !/tmp/pids/.keep
 
 frontend/styles/jit-refresh.css
+
+# Spec-driven development notes
+/sdd/

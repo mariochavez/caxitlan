@@ -1,25 +1,8 @@
 ---
 layout: default
-image: /images/caxitlan-cover.jpg
+seo: home
+section: fotografias
+translation: /en/
 ---
 
-<header
-  class="
-    fixed top-4 right-4 z-40 bg-white bg-opacity-80 p-2 rounded shadow text-xs
-  "
->
-  <a
-    href="/sobre-el-proyecto"
-    class="
-      text-gray-800 hover:text-gray-600 no-underline hover:underline
-      hover:underline-offset-4
-    "
-  >Acerca del proyecto</a>
-</header>
-
-<%= render Viewport.new(
-  boxes: site.data.home.boxes,
-  viewport: site.data.home.viewport,
-) %>
-
-<%= render FooterCredit.new %>
+<%= render "inicio" %>
