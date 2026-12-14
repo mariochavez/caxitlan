@@ -1,22 +1,25 @@
-# Deploy: Cloudflare Pages
+# Deploy: Cloudflare Workers
 
-caxitlan.org is built and served by Cloudflare Pages. Every push to `main`
-starts a production build; nothing else deploys the site.
+caxitlan.org is built by Cloudflare Workers Builds and served as a Worker
+with Static Assets (`wrangler.jsonc`: the `output/` folder, no Worker code,
+`404.html` for unknown addresses). Every push to `main` builds and deploys;
+nothing else deploys the site.
 
-## Pages project settings
+## Build settings
 
 | Setting | Value |
 | --- | --- |
 | Production branch | `main` |
 | Build command | `npm ci && bin/bridgetown deploy` |
-| Build output directory | `output` |
+| Deploy command | `npx wrangler deploy` |
 | Environment variable | `BRIDGETOWN_ENV=production` |
 | Environment variable | `BUNDLE_WITHOUT=development` (skips ruby-vips; images are prebuilt) |
-| Preview deployments | None, if only `main` should build |
 
-Ruby comes from `.ruby-version` and Node from `.nvmrc`; the build image
-installs both. If a preview build is ever enabled, Pages serves it under its
-own URL with `noindex`.
+The Worker's name in the dashboard must match `name` in `wrangler.jsonc`
+(`caxitlan`). Ruby comes from `.ruby-version` and Node from `.nvmrc`; the
+build image installs both. The image sets no locale, so
+`config/initializers.rb` makes Ruby read files as UTF-8; without it the
+first template with an accent fails ("not valid US-ASCII").
 
 ## What the build writes
 

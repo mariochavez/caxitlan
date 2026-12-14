@@ -14,6 +14,12 @@
 # For reloadable site metadata like title, SEO description, social media
 # handles, etc., take a look at `src/_data/site_metadata.yml`
 
+# Read every template as UTF-8 whatever the machine's locale. Cloudflare's
+# build image has none set, so Ruby defaulted to US-ASCII and the first
+# partial with an accent (_seo.erb) failed to load.
+Encoding.default_external = Encoding::UTF_8
+Encoding.default_internal = Encoding::UTF_8
+
 Bridgetown.configure do |config|
   # The base hostname & protocol for your site, e.g. https://example.com
   url "https://caxitlan.org"
