@@ -16,7 +16,7 @@
     "postcss-preset-env": "^11.6.3",
     "read-cache": "^1.0.2",
     "tailwindcss": "^4.3.5",
-    "wrangler": "^4.173.1"
+    "wrangler": "^4.177.0"
   },
   "dependencies": {
     "@hotwired/stimulus": "^3.2.2",
